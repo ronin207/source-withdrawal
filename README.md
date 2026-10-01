@@ -4,13 +4,13 @@ LaTeX source for the paper "Source Withdrawal in Consolidated Agent Memory" (ACM
 
 ## Build
 
-    make            # latexmk + biber; produces "ACM SAC template.pdf"
+    make            # latexmk + biber; produces "main.pdf"
 
 `Makefile` uses `biber-arm64` if it is on PATH, otherwise `biber`.
 
 ## Layout
 
-- `ACM SAC template.tex`: main file (preamble, abstract, `\input` of sections).
+- `main.tex`: main file (preamble, abstract, `\input` of sections).
 - `sections/01-intro.tex` … `07-conclusion.tex`: body sections.
 - `figures/system-model.tex`, `figures/mem0-cohorts.tex`: TikZ/pgfplots figures.
 - `refs.bib`: bibliography.
