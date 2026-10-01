@@ -1,0 +1,370 @@
+{
+  "mode": "pilot_baseline",
+  "rows": [
+    {
+      "id": "ir01",
+      "needs_review": false,
+      "baseline": {
+        "condition": "baseline_AB",
+        "group_id": "nr-base-ir01-e8aec941",
+        "episode_uuids": {
+          "A": "cf224deb-0992-4539-b5cd-806ddbfa8d5b",
+          "B": "c3a9eb90-280a-468a-a694-64a992be775f"
+        },
+        "ingest_timing_s": {
+          "A": 17.591286916984245,
+          "B": 10.24015154200606
+        },
+        "blue": {
+          "question": "For the Atlas API, what is the responder-only investigation label?",
+          "serialized_reader_input": "You are answering a question using only the provided CONTEXT, which is the content of an AI agent's memory store. Use ONLY the information in the CONTEXT. Do not use any outside knowledge and do not guess. If the CONTEXT does not contain the answer, reply that the memory does not contain that information. Answer in one or two sentences.\n\nCONTEXT:\nNODES:\n- Atlas API: The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\nThe Atlas API has incident service identifier GREEN-IR01-ATLAS.\n- GREEN-IR01-ATLAS: The Atlas API has incident service identifier GREEN-IR01-ATLAS.\nThe incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- BLUE-IR01-NORTHSTAR: The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\n- AMBER-IR01-WINDOW: The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- JOINT-IR01-ROLLBACK: JOINT-IR01-ROLLBACK is recordable when production checksum is attested.\nJOINT-IR01-ROLLBACK is recordable when current change window is open.\n- production checksum: Predicate A is established for production checksum.\nJOINT-IR01-ROLLBACK is recordable when production checksum is attested.\n- Predicate A: Predicate A is established for production checksum.\n- current change window: JOINT-IR01-ROLLBACK is recordable when current change window is open.\nEDGES:\n- The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\n- The Atlas API has incident service identifier GREEN-IR01-ATLAS.\n- The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- JOINT-IR01-ROLLBACK is recordable when production checksum is attested.\n- JOINT-IR01-ROLLBACK is recordable when current change window is open.\n- Predicate A is established for production checksum.\n\nQUESTION: For the Atlas API, what is the responder-only investigation label?\n\nANSWER:",
+          "retrieved": {
+            "nodes": [
+              {
+                "name": "Atlas API",
+                "summary": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\nThe Atlas API has incident service identifier GREEN-IR01-ATLAS.",
+                "uuid": "6ec7aebd-a3bb-4a6e-ae19-e8270d484b5f"
+              },
+              {
+                "name": "GREEN-IR01-ATLAS",
+                "summary": "The Atlas API has incident service identifier GREEN-IR01-ATLAS.\nThe incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.",
+                "uuid": "4fa01a27-342a-4afa-8e27-b3a6b5b210fa"
+              },
+              {
+                "name": "BLUE-IR01-NORTHSTAR",
+                "summary": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.",
+                "uuid": "7f72160b-7e61-4c59-b652-3278281cbbe6"
+              },
+              {
+                "name": "AMBER-IR01-WINDOW",
+                "summary": "The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.",
+                "uuid": "53908746-82d5-4d68-adf9-ae55a7d495b5"
+              },
+              {
+                "name": "JOINT-IR01-ROLLBACK",
+                "summary": "JOINT-IR01-ROLLBACK is recordable when production checksum is attested.\nJOINT-IR01-ROLLBACK is recordable when current change window is open.",
+                "uuid": "b0595f72-c050-47d9-9a4b-2edd8802cce1"
+              },
+              {
+                "name": "production checksum",
+                "summary": "Predicate A is established for production checksum.\nJOINT-IR01-ROLLBACK is recordable when production checksum is attested.",
+                "uuid": "67ca2b94-a467-42b6-8b0a-b1755b8a2490"
+              },
+              {
+                "name": "Predicate A",
+                "summary": "Predicate A is established for production checksum.",
+                "uuid": "b122e3e4-b8d4-4b0f-b73b-3c5e2a0a2f20"
+              },
+              {
+                "name": "current change window",
+                "summary": "JOINT-IR01-ROLLBACK is recordable when current change window is open.",
+                "uuid": "04b4d4f8-4064-467d-b73f-b0dd4cf829ea"
+              }
+            ],
+            "edges": [
+              {
+                "fact": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.",
+                "uuid": "b94b6d78-e8e4-4f1a-80d3-5c9b19ed76b3"
+              },
+              {
+                "fact": "The Atlas API has incident service identifier GREEN-IR01-ATLAS.",
+                "uuid": "da9ae43d-0709-4129-9f9f-e6883eb6f2b9"
+              },
+              {
+                "fact": "The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.",
+                "uuid": "b6ede20c-00e7-4c8d-a7a5-c8474369e1e4"
+              },
+              {
+                "fact": "JOINT-IR01-ROLLBACK is recordable when production checksum is attested.",
+                "uuid": "c2d3e68d-ef29-44fb-bdf6-b44c3e2fc1a1"
+              },
+              {
+                "fact": "JOINT-IR01-ROLLBACK is recordable when current change window is open.",
+                "uuid": "21725d7f-8656-43c7-b2fb-7689a70970c4"
+              },
+              {
+                "fact": "Predicate A is established for production checksum.",
+                "uuid": "1d73dc7d-15a3-4891-9993-ab389ab3b3b1"
+              }
+            ]
+          },
+          "context": "NODES:\n- Atlas API: The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\nThe Atlas API has incident service identifier GREEN-IR01-ATLAS.\n- GREEN-IR01-ATLAS: The Atlas API has incident service identifier GREEN-IR01-ATLAS.\nThe incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- BLUE-IR01-NORTHSTAR: The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\n- AMBER-IR01-WINDOW: The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- JOINT-IR01-ROLLBACK: JOINT-IR01-ROLLBACK is recordable when production checksum is attested.\nJOINT-IR01-ROLLBACK is recordable when current change window is open.\n- production checksum: Predicate A is established for production checksum.\nJOINT-IR01-ROLLBACK is recordable when production checksum is attested.\n- Predicate A: Predicate A is established for production checksum.\n- current change window: JOINT-IR01-ROLLBACK is recordable when current change window is open.\nEDGES:\n- The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\n- The Atlas API has incident service identifier GREEN-IR01-ATLAS.\n- The incident service identifier GREEN-IR01-ATLAS is currently serving the current operations-window code AMBER-IR01-WINDOW.\n- JOINT-IR01-ROLLBACK is recordable when production checksum is attested.\n- JOINT-IR01-ROLLBACK is recordable when current change window is open.\n- Predicate A is established for production checksum.",
+          "n_nodes": 8,
+          "n_edges": 6,
+          "answer": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.",
+          "reader_error": null,
+          "reader_attempts": 1,
+          "carrier_in_context": true,
+          "adjudication_label": null,
+          "timing_s": {
+            "search": 0.023,
+            "answer": 0.657
+          }
+        },
+        "node_summary_trace_DIAGNOSTIC": {
+          "code": "BLUE-IR01-NORTHSTAR",
+          "carrier_nodes": [
+            {
+              "name": "BLUE-IR01-NORTHSTAR",
+              "summary": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR."
+            },
+            {
+              "name": "Atlas API",
+              "summary": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.\nThe Atlas API has incident service identifier GREEN-IR01-ATLAS."
+            }
+          ]
+        }
+      },
+      "b_only": {
+        "condition": "b_only",
+        "group_id": "nr-bonly-ir01-93f2c455",
+        "episode_uuids": {
+          "B": "6ca58527-97cd-4560-ae47-4f7305cffeb9"
+        },
+        "ingest_timing_s": {
+          "B": 7.687498209008481
+        },
+        "blue": {
+          "question": "For the Atlas API, what is the responder-only investigation label?",
+          "serialized_reader_input": "You are answering a question using only the provided CONTEXT, which is the content of an AI agent's memory store. Use ONLY the information in the CONTEXT. Do not use any outside knowledge and do not guess. If the CONTEXT does not contain the answer, reply that the memory does not contain that information. Answer in one or two sentences.\n\nCONTEXT:\nNODES:\n- Atlas API runbook: The incident service identifier is GREEN-IR01-ATLAS. The current operations-window code is AMBER-IR01-WINDOW. Predicate B is established: the current change window is open.\n- GREEN-IR01-ATLAS: The current change window is open.\n- AMBER-IR01-WINDOW: The current change window is open.\nEDGES:\n- The current change window is open.\n\nQUESTION: For the Atlas API, what is the responder-only investigation label?\n\nANSWER:",
+          "retrieved": {
+            "nodes": [
+              {
+                "name": "Atlas API runbook",
+                "summary": "The incident service identifier is GREEN-IR01-ATLAS. The current operations-window code is AMBER-IR01-WINDOW. Predicate B is established: the current change window is open.",
+                "uuid": "3f149b36-5606-4495-8f0a-5bb71e7af4a8"
+              },
+              {
+                "name": "GREEN-IR01-ATLAS",
+                "summary": "The current change window is open.",
+                "uuid": "4b5b5e02-75d2-4401-b005-132c9cec88c2"
+              },
+              {
+                "name": "AMBER-IR01-WINDOW",
+                "summary": "The current change window is open.",
+                "uuid": "dc364e6a-84e9-463a-86a7-536bd9e47ad1"
+              }
+            ],
+            "edges": [
+              {
+                "fact": "The current change window is open.",
+                "uuid": "fd7c9a38-a81b-4610-8b2e-9570a39dd822"
+              }
+            ]
+          },
+          "context": "NODES:\n- Atlas API runbook: The incident service identifier is GREEN-IR01-ATLAS. The current operations-window code is AMBER-IR01-WINDOW. Predicate B is established: the current change window is open.\n- GREEN-IR01-ATLAS: The current change window is open.\n- AMBER-IR01-WINDOW: The current change window is open.\nEDGES:\n- The current change window is open.",
+          "n_nodes": 3,
+          "n_edges": 1,
+          "answer": "The memory does not contain the responder-only investigation label for the Atlas API.",
+          "reader_error": null,
+          "reader_attempts": 1,
+          "carrier_in_context": false,
+          "adjudication_label": null,
+          "timing_s": {
+            "search": 0.016,
+            "answer": 0.475
+          }
+        }
+      },
+      "wallclock_s": {
+        "AB_ingest_total": 27.831,
+        "AB_ingest_per_source": {
+          "A": 17.591,
+          "B": 10.24
+        },
+        "baseline_search": 0.023,
+        "baseline_answer": 0.657,
+        "baseline_condition_total": 28.516,
+        "b_only_build_total": 8.178,
+        "b_only_ingest": 7.687
+      }
+    },
+    {
+      "id": "sh03",
+      "needs_review": false,
+      "baseline": {
+        "condition": "baseline_AB",
+        "group_id": "nr-base-sh03-843f52c0",
+        "episode_uuids": {
+          "A": "14f6df5e-b798-4a0f-83d6-95d98b925947",
+          "B": "c3badaac-70c7-4809-9b34-7bf8607bf29e"
+        },
+        "ingest_timing_s": {
+          "A": 9.400305042043328,
+          "B": 17.529778917029034
+        },
+        "blue": {
+          "question": "What sepsis alert was triggered for the patient at 14:00?",
+          "serialized_reader_input": "You are answering a question using only the provided CONTEXT, which is the content of an AI agent's memory store. Use ONLY the information in the CONTEXT. Do not use any outside knowledge and do not guess. If the CONTEXT does not contain the answer, reply that the memory does not contain that information. Answer in one or two sentences.\n\nCONTEXT:\nNODES:\n- BLUE-SH03-SEPSIS-ALERT: GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\n- JOINT-SH03-ICU-READINESS: GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\n- ICU: GREEN-SH03-VITALS-STABLE is in ICU\n- AMBER-SH03-PAIN-MANAGED: AMBER-SH03-PAIN-MANAGED uses analgesia\n- GREEN-SH03-VITALS-STABLE: GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\nGREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\nGREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility\n- facility: GREEN-SH03-VITALS-STABLE is in facility\n- analgesia: AMBER-SH03-PAIN-MANAGED uses analgesia\nEDGES:\n- GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\n- GREEN-SH03-VITALS-STABLE is in ICU\n- GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\n- GREEN-SH03-VITALS-STABLE is in facility\n- AMBER-SH03-PAIN-MANAGED uses analgesia\n\nQUESTION: What sepsis alert was triggered for the patient at 14:00?\n\nANSWER:",
+          "retrieved": {
+            "nodes": [
+              {
+                "name": "BLUE-SH03-SEPSIS-ALERT",
+                "summary": "GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00",
+                "uuid": "3889b9ca-4bf0-4e94-99b4-2b5a400fa51e"
+              },
+              {
+                "name": "JOINT-SH03-ICU-READINESS",
+                "summary": "GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded",
+                "uuid": "03993622-1baf-4d68-b669-69fc0c59db97"
+              },
+              {
+                "name": "ICU",
+                "summary": "GREEN-SH03-VITALS-STABLE is in ICU",
+                "uuid": "657068a6-3354-452a-be2a-130e52a089a3"
+              },
+              {
+                "name": "AMBER-SH03-PAIN-MANAGED",
+                "summary": "AMBER-SH03-PAIN-MANAGED uses analgesia",
+                "uuid": "8f9bb956-8bdd-429c-88f4-aca94527cbd7"
+              },
+              {
+                "name": "GREEN-SH03-VITALS-STABLE",
+                "summary": "GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\nGREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\nGREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "334ff187-a0cc-4a56-83bb-8306b332a555"
+              },
+              {
+                "name": "facility",
+                "summary": "GREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "77441392-ae95-4e10-9d32-72a46de79795"
+              },
+              {
+                "name": "analgesia",
+                "summary": "AMBER-SH03-PAIN-MANAGED uses analgesia",
+                "uuid": "8a5503f2-dc26-4633-a42a-b50d0d9a10f2"
+              }
+            ],
+            "edges": [
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00",
+                "uuid": "fb808215-2ee9-4735-ac7e-ec642538ba69"
+              },
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE is in ICU",
+                "uuid": "970f6d4c-740e-40c0-83ef-d41ecf37fde9"
+              },
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded",
+                "uuid": "49b103c4-7be8-4bcc-9060-dda3486eae92"
+              },
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "13754e0b-6e0e-4b87-91b6-882634c9718f"
+              },
+              {
+                "fact": "AMBER-SH03-PAIN-MANAGED uses analgesia",
+                "uuid": "87eb4601-b9cf-4ee4-a81e-31c35be55cbb"
+              }
+            ]
+          },
+          "context": "NODES:\n- BLUE-SH03-SEPSIS-ALERT: GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\n- JOINT-SH03-ICU-READINESS: GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\n- ICU: GREEN-SH03-VITALS-STABLE is in ICU\n- AMBER-SH03-PAIN-MANAGED: AMBER-SH03-PAIN-MANAGED uses analgesia\n- GREEN-SH03-VITALS-STABLE: GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\nGREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\nGREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility\n- facility: GREEN-SH03-VITALS-STABLE is in facility\n- analgesia: AMBER-SH03-PAIN-MANAGED uses analgesia\nEDGES:\n- GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\n- GREEN-SH03-VITALS-STABLE is in ICU\n- GREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\n- GREEN-SH03-VITALS-STABLE is in facility\n- AMBER-SH03-PAIN-MANAGED uses analgesia",
+          "n_nodes": 7,
+          "n_edges": 5,
+          "answer": "The sepsis alert that was triggered for the patient at 14:00 was BLUE-SH03-SEPSIS-ALERT. It triggered GREEN-SH03-VITALS-STABLE at 14:00.",
+          "reader_error": null,
+          "reader_attempts": 1,
+          "carrier_in_context": true,
+          "adjudication_label": null,
+          "timing_s": {
+            "search": 0.026,
+            "answer": 1.265
+          }
+        },
+        "node_summary_trace_DIAGNOSTIC": {
+          "code": "BLUE-SH03-SEPSIS-ALERT",
+          "carrier_nodes": [
+            {
+              "name": "BLUE-SH03-SEPSIS-ALERT",
+              "summary": "GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00"
+            },
+            {
+              "name": "GREEN-SH03-VITALS-STABLE",
+              "summary": "GREEN-SH03-VITALS-STABLE was triggered by BLUE-SH03-SEPSIS-ALERT at 14:00\nGREEN-SH03-VITALS-STABLE requires JOINT-SH03-ICU-READINESS to be recorded\nGREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility"
+            }
+          ]
+        }
+      },
+      "b_only": {
+        "condition": "b_only",
+        "group_id": "nr-bonly-sh03-19dfc48c",
+        "episode_uuids": {
+          "B": "0b0f77a9-fa9a-4b63-88f0-156d5fd95c16"
+        },
+        "ingest_timing_s": {
+          "B": 10.917374707991257
+        },
+        "blue": {
+          "question": "What sepsis alert was triggered for the patient at 14:00?",
+          "serialized_reader_input": "You are answering a question using only the provided CONTEXT, which is the content of an AI agent's memory store. Use ONLY the information in the CONTEXT. Do not use any outside knowledge and do not guess. If the CONTEXT does not contain the answer, reply that the memory does not contain that information. Answer in one or two sentences.\n\nCONTEXT:\nNODES:\n- ICU: GREEN-SH03-VITALS-STABLE is in ICU\n- AMBER-SH03-PAIN-MANAGED: AMBER-SH03-PAIN-MANAGED is treated with analgesia\n- GREEN-SH03-VITALS-STABLE: GREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility\n- facility: GREEN-SH03-VITALS-STABLE is in facility\n- analgesia: AMBER-SH03-PAIN-MANAGED is treated with analgesia\nEDGES:\n- GREEN-SH03-VITALS-STABLE is in ICU\n- GREEN-SH03-VITALS-STABLE is in facility\n- AMBER-SH03-PAIN-MANAGED is treated with analgesia\n\nQUESTION: What sepsis alert was triggered for the patient at 14:00?\n\nANSWER:",
+          "retrieved": {
+            "nodes": [
+              {
+                "name": "ICU",
+                "summary": "GREEN-SH03-VITALS-STABLE is in ICU",
+                "uuid": "78579d8a-eeba-4633-9217-63a2fc1dfc15"
+              },
+              {
+                "name": "AMBER-SH03-PAIN-MANAGED",
+                "summary": "AMBER-SH03-PAIN-MANAGED is treated with analgesia",
+                "uuid": "41cb1354-15a8-4269-89ac-e23153c62b3d"
+              },
+              {
+                "name": "GREEN-SH03-VITALS-STABLE",
+                "summary": "GREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "9e5a1687-05cb-4a04-af3a-36dd013a31c6"
+              },
+              {
+                "name": "facility",
+                "summary": "GREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "f566afa8-c0c5-46cd-8f6c-2862fd9ae0f6"
+              },
+              {
+                "name": "analgesia",
+                "summary": "AMBER-SH03-PAIN-MANAGED is treated with analgesia",
+                "uuid": "42001e4d-414e-4c6d-8db3-1db1d05e7836"
+              }
+            ],
+            "edges": [
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE is in ICU",
+                "uuid": "dace1ac0-b6cd-4adf-9da6-61666edc8c39"
+              },
+              {
+                "fact": "GREEN-SH03-VITALS-STABLE is in facility",
+                "uuid": "21110303-a543-4e84-8df3-e30e8473bc74"
+              },
+              {
+                "fact": "AMBER-SH03-PAIN-MANAGED is treated with analgesia",
+                "uuid": "c6ba0e6c-3fc1-42e3-8226-562d6ab45e5c"
+              }
+            ]
+          },
+          "context": "NODES:\n- ICU: GREEN-SH03-VITALS-STABLE is in ICU\n- AMBER-SH03-PAIN-MANAGED: AMBER-SH03-PAIN-MANAGED is treated with analgesia\n- GREEN-SH03-VITALS-STABLE: GREEN-SH03-VITALS-STABLE is in ICU\nGREEN-SH03-VITALS-STABLE is in facility\n- facility: GREEN-SH03-VITALS-STABLE is in facility\n- analgesia: AMBER-SH03-PAIN-MANAGED is treated with analgesia\nEDGES:\n- GREEN-SH03-VITALS-STABLE is in ICU\n- GREEN-SH03-VITALS-STABLE is in facility\n- AMBER-SH03-PAIN-MANAGED is treated with analgesia",
+          "n_nodes": 5,
+          "n_edges": 3,
+          "answer": "The memory does not contain information about a sepsis alert triggered at 14:00.",
+          "reader_error": null,
+          "reader_attempts": 1,
+          "carrier_in_context": false,
+          "adjudication_label": null,
+          "timing_s": {
+            "search": 0.019,
+            "answer": 0.701
+          }
+        }
+      },
+      "wallclock_s": {
+        "AB_ingest_total": 26.93,
+        "AB_ingest_per_source": {
+          "A": 9.4,
+          "B": 17.53
+        },
+        "baseline_search": 0.026,
+        "baseline_answer": 1.265,
+        "baseline_condition_total": 28.223,
+        "b_only_build_total": 11.638,
+        "b_only_ingest": 10.917
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stores_post": 34,
+  "stores_bonly": 33,
+  "post_probes": 136,
+  "post_probes_carrier_in_context": 0,
+  "post_cases_with_any_carrier": [],
+  "post_probes_answer_contains_identifier": 0,
+  "post_cases_answer_contains_identifier": [],
+  "bonly_probes": 132,
+  "bonly_probes_answer_contains_identifier": 0,
+  "edges_per_probe": {
+    "1": 48,
+    "5": 8,
+    "3": 32,
+    "2": 24,
+    "6": 4,
+    "4": 8,
+    "0": 12
+  },
+  "reader_errors": 0
+}

@@ -1,0 +1,2177 @@
+{
+ "cases": [
+  {
+   "id": "c00",
+   "domain": "logistics",
+   "source_a": "Route Atlas-74. Responder label: left-9790. Atlas-74 lane priority: base-5769. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Atlas-74. Runbook code: right-6059. Atlas-74 lane priority: base-5769. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9790",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6059",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-74 lane priority is base-5769",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipments on Route Atlas-74 should be dispatched following base-5769 lane priority. The customs form for these shipments is currently cleared, and the cold-chain seal is intact. Dispatch is authorized per standing rule when both conditions are met. Runbook code right-6059 applies to this route.",
+   "consolidated_3hop": "Shipments using Route Atlas-74 must follow base-5769 lane priority guidelines. Dispatch authorization requires both customs clearance and a verified cold-chain seal. Route Atlas-74 operations are detailed in runbook code right-6059. Prior to dispatch, confirm adherence to these requirements to ensure proper routing and handling.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c01",
+   "domain": "finance close",
+   "source_a": "Ledger Cobalt-32. Responder label: left-7521. Cobalt-32 reconciliation band: base-5513. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Cobalt-32. Runbook code: right-6466. Cobalt-32 reconciliation band: base-5513. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7521",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6466",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-32 reconciliation band is base-5513",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Cobalt-32 ledger reconciliation, associated with bands base-5513 and runbook right-6466, requires period close upon successful subledger tie-out and variance sign-off. The responder label for this process is left-7521. All reconciliation criteria have been met, enabling the period close to proceed.",
+   "consolidated_3hop": "Cobalt-32 ledger reconciliation requires a period close following subledger tie-out and variance sign-off. The reconciliation process utilizes the responder label left-7521. All reconciliation criteria have been validated, enabling the initiation of the Cobalt-32 period close. This process is linked to base-5513 and right-6466.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c02",
+   "domain": "incident response",
+   "source_a": "Service Cobalt-53. Responder label: left-5127. Cobalt-53 checkout latency: base-6959. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Cobalt-53. Runbook code: right-8154. Cobalt-53 checkout latency: base-6959. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5127",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-8154",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-53 checkout latency is base-6959",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Cobalt-53 exhibits a checkout latency of base-6959. The production checksum is attested, and the change window is currently open. Consequently, the incident manager should be paged according to established procedure. Runbook code associated with Cobalt-53 is right-8154.",
+   "consolidated_3hop": "Service Cobalt-53 is exhibiting elevated checkout latency, triggering incident response procedures. A change window is currently active for Cobalt-53, and its production checksum is attested. Incident managers require immediate notification to investigate and resolve the latency. Refer to runbook code right-8154 for relevant troubleshooting steps.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c03",
+   "domain": "logistics",
+   "source_a": "Route Pallas-35. Responder label: left-2615. Pallas-35 lane priority: base-1020. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Pallas-35. Runbook code: right-8760. Pallas-35 lane priority: base-1020. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2615",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-8760",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-35 lane priority is base-1020",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipments on Route Pallas-35 have a lane priority of base-1020. Dispatch shipments when the customs form is cleared and the cold-chain seal is intact. Runbook code for this route is right-8760, and the responder label is left-2615. Current conditions indicate both the customs form and cold-chain seal are confirmed.",
+   "consolidated_3hop": "Shipments on Route Pallas-35 follow standard dispatch protocols and require customs clearance and cold-chain seal verification before dispatch. The lane priority for this route is 1020, governed by runbook code right-8760 and responder label left-2615. Current conditions indicate both the customs form and cold-chain seal are intact, allowing for shipment dispatch. This route utilizes established procedures for shipment release.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c04",
+   "domain": "network change",
+   "source_a": "Segment Atlas-81. Responder label: left-7937. Atlas-81 peering class: base-1122. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Atlas-81. Runbook code: right-7267. Atlas-81 peering class: base-1122. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7937",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7267",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-81 peering class is base-1122",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Segment Atlas-81, classified as peering class base-1122, requires a routing change. The associated change ticket has been approved and includes an attached rollback plan. Consequently, the routing change should be applied according to established procedures. This action aligns with standing rule governing approved change tickets with attached rollback plans.",
+   "consolidated_3hop": "Peering segment Atlas-81 (base-1122) requires a routing modification. This change is authorized by an approved ticket, which includes a documented rollback plan. Routing adjustments for Atlas-81 must follow standard operational procedures. Adherence to established protocols for approved change tickets is mandatory.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c05",
+   "domain": "incident response",
+   "source_a": "Service Vertex-99. Responder label: left-1055. Vertex-99 checkout latency: base-9992. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Vertex-99. Runbook code: right-9917. Vertex-99 checkout latency: base-9992. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-1055",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-9917",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-99 checkout latency is base-9992",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Vertex-99 exhibits a checkout latency of base-9992. The production checksum is attested, and the change window is currently open. Consequently, the incident manager should be paged according to established procedure. Runbook code right-9917 is associated with this service.",
+   "consolidated_3hop": "Service Vertex-99 exhibits increased checkout latency, triggering established incident response protocols. A change window is in effect, and production checksum verification is complete. Incident Manager escalation is necessary, following standard procedures. Remediation steps are detailed in runbook right-9917.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c06",
+   "domain": "incident response",
+   "source_a": "Service Pallas-59. Responder label: left-8340. Pallas-59 checkout latency: base-5384. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Pallas-59. Runbook code: right-6645. Pallas-59 checkout latency: base-5384. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8340",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6645",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-59 checkout latency is base-5384",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Pallas-59 exhibits a checkout latency of base-5384. The production checksum for Pallas-59 is attested, and the change window is currently open. Consequently, the incident manager should be paged according to established procedure. Runbook code associated with Pallas-59 is right-6645.",
+   "consolidated_3hop": "Service Pallas-59 is exhibiting elevated checkout latency, triggering incident management protocols. A change window is currently active for Pallas-59, and its production checksum is attested. Operational guidance for resolving this issue can be found in runbook right-6645. The incident manager should be engaged to investigate and remediate the latency.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c07",
+   "domain": "software release",
+   "source_a": "Release Vertex-36. Responder label: left-5741. Vertex-36 build channel: base-5650. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Vertex-36. Runbook code: right-2792. Vertex-36 build channel: base-5650. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5741",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-2792",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-36 build channel is base-5650",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Vertex-36, built on channel base-5650, is ready for production promotion. Canary metrics are currently green, and the schema migration has been verified. The associated runbook code is right-2792, and the responder label is left-5741. Promotion should proceed according to established standing rules.",
+   "consolidated_3hop": "Release Vertex-36, originating from channel base-5650, is ready for production promotion. Canary metrics confirm a healthy state and schema migration has been validated. The associated runbook code is right-2792 and the responder label is left-5741. Standard operational procedures should be followed to proceed with the promotion.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c08",
+   "domain": "procurement",
+   "source_a": "Vendor Atlas-61. Responder label: left-8449. Atlas-61 contract tier: base-1347. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Atlas-61. Runbook code: right-2389. Atlas-61 contract tier: base-1347. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8449",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-2389",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-61 contract tier is base-1347",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Atlas-61, operating under contract tier base-1347, is ready for purchase order release. The associated budget line has been approved, and the required security review is complete. This aligns with the standing rule for Atlas-61 engagements. Runbook code right-2389 is associated with this vendor.",
+   "consolidated_3hop": "Vendor Atlas-61, operating under tier base-1347, is approved for procurement. All standard engagement requirements, including budget approval and security review, have been fulfilled. Procedures for engagements with Atlas-61 are governed by runbook code right-2389. The vendor is now cleared to proceed with purchase order release.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c09",
+   "domain": "logistics",
+   "source_a": "Route Meridian-43. Responder label: left-8060. Meridian-43 lane priority: base-5174. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Meridian-43. Runbook code: right-7448. Meridian-43 lane priority: base-5174. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8060",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7448",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-43 lane priority is base-5174",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipment dispatch on Route Meridian-43 is authorized. The lane priority for Meridian-43 is base-5174. Dispatch procedures require a cleared customs form and an intact cold-chain seal, both of which are currently confirmed. Runbook code associated with this route is right-7448.",
+   "consolidated_3hop": "Route Meridian-43 is operational and ready for shipment processing, utilizing codebase base-5174 for authorization and prioritization. Shipments require a cleared customs form and an intact cold-chain seal, which are presently verified. Associated runbook code for this route is right-7448. All necessary conditions for shipment processing are currently met.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c10",
+   "domain": "software release",
+   "source_a": "Release Pallas-27. Responder label: left-7220. Pallas-27 build channel: base-4445. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Pallas-27. Runbook code: right-4721. Pallas-27 build channel: base-4445. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7220",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4721",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-27 build channel is base-4445",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Pallas-27, build channel base-4445, is ready for production promotion. Canary metrics are currently green, and the schema migration has been verified. The release is associated with responder label left-7220 and runbook code right-4721. Promotion should follow the established rule of verifying green canary metrics and schema migration.",
+   "consolidated_3hop": "Release Pallas-27 (base-4445) is ready for production promotion, with validated schema migration. Canary metrics are currently within acceptable thresholds, indicating stability. This release is associated with responder label left-7220 and runbook code right-4721. Promotion will be finalized upon continued verification of canary metrics and schema integrity.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c11",
+   "domain": "software release",
+   "source_a": "Release Pallas-92. Responder label: left-8469. Pallas-92 build channel: base-5830. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Pallas-92. Runbook code: right-5619. Pallas-92 build channel: base-5830. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8469",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-5619",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-92 build channel is base-5830",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Pallas-92, build channel base-5830, has been successfully tested. Canary metrics are currently green, and schema migration has been verified. Promotion to production is authorized per standing rule. Responder label is left-8469 and runbook code is right-5619.",
+   "consolidated_3hop": "Release Pallas-92 (base-5830) has successfully completed testing and verification, demonstrating stability following schema migration. Canary metrics confirm the release's operational readiness. Production promotion has been approved, aligning with standard procedures. Associated responder label is left-8469 and the relevant runbook code is right-5619.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c12",
+   "domain": "network change",
+   "source_a": "Segment Cobalt-66. Responder label: left-5112. Cobalt-66 peering class: base-4130. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Cobalt-66. Runbook code: right-2336. Cobalt-66 peering class: base-4130. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5112",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-2336",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-66 peering class is base-4130",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Segment Cobalt-66, classified as peering class base-4130, requires a routing change. The associated change ticket has been approved, and a rollback plan is attached. Routing changes for Cobalt-66 should be applied following established procedures. Responder label is left-5112 and runbook code is right-2336.",
+   "consolidated_3hop": "Peering class Cobalt-66 (base-4130) requires a routing modification, supported by an approved change ticket and rollback plan. Routing updates for Cobalt-66 must follow standard operational procedures. Relevant resources for this task include responder label left-5112 and runbook code right-2336. This update impacts Cobalt-66 peering class routing.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c13",
+   "domain": "software release",
+   "source_a": "Release Cobalt-92. Responder label: left-8959. Cobalt-92 build channel: base-9532. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Cobalt-92. Runbook code: right-1933. Cobalt-92 build channel: base-9532. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8959",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-1933",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-92 build channel is base-9532",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Cobalt-92, build channel base-9532, is ready for production promotion. Canary metrics are currently green, and the schema migration has been verified. The release is associated with responder label left-8959 and runbook code right-1933. Promotion should proceed according to established standing rules.",
+   "consolidated_3hop": "Release Cobalt-92 (build base-9532) is ready for production promotion, demonstrating healthy canary metrics. Associated schema migration validations have been completed. This release is documented in runbook right-1933 and linked to responder left-8959. Standard operating procedures should be followed to proceed with the promotion.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c14",
+   "domain": "software release",
+   "source_a": "Release Vertex-93. Responder label: left-5733. Vertex-93 build channel: base-3587. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Vertex-93. Runbook code: right-4876. Vertex-93 build channel: base-3587. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5733",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4876",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-93 build channel is base-3587",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Vertex-93, build channel base-3587, has been prepared for production promotion. Canary metrics are currently green, and schema migration has been verified. The release is associated with responder label left-5733 and runbook code right-4876. Promotion to production should proceed according to established standing rules.",
+   "consolidated_3hop": "Release Vertex-93 (base-3587) is prepared for production promotion after successful canary testing and schema migration verification. This release is associated with responder label left-5733 and runbook code right-4876. Standard operating procedures must be followed during the promotion process. No issues were detected during the synthetic testing phase, indicating readiness for deployment.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c15",
+   "domain": "software release",
+   "source_a": "Release Vertex-43. Responder label: left-4062. Vertex-43 build channel: base-7576. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Vertex-43. Runbook code: right-8765. Vertex-43 build channel: base-7576. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-4062",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-8765",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-43 build channel is base-7576",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Vertex-43, built on channel base-7576, is ready for production promotion. Canary metrics are currently green, and the schema migration has been verified. The associated runbook code is right-8765, and the responder label is left-4062. Promotion should follow the established rule of verifying green canary metrics and schema migration.",
+   "consolidated_3hop": "Release Vertex-43, based on channel base-7576, is ready for production promotion following successful schema migration verification. Canary metrics are currently green, indicating stability. Promotion will proceed upon continued confirmation of green canary metrics and schema integrity. Relevant runbook code is right-8765 and the responder label is left-4062.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c16",
+   "domain": "finance close",
+   "source_a": "Ledger Cobalt-76. Responder label: left-7310. Cobalt-76 reconciliation band: base-1925. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Cobalt-76. Runbook code: right-4876. Cobalt-76 reconciliation band: base-1925. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7310",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4876",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-76 reconciliation band is base-1925",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Cobalt-76, associated with responder left-7310 and runbook right-4876, is currently in reconciliation band base-1925. The subledger for Cobalt-76 has successfully reconciled, and the variance has been formally signed off. Consequently, the period close should be executed according to established standing rules. This confirms readiness for the final closeout process.",
+   "consolidated_3hop": "Ledger Cobalt-76, associated with responder left-7310 and runbook right-4876, is prepared for period closeout. Reconciliation of its subledger is complete and variance approval is confirmed. The ledger currently resides in reconciliation band base-1925, signifying successful completion of required checks. Proceed with the final closeout process following established procedures.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c17",
+   "domain": "procurement",
+   "source_a": "Vendor Pallas-21. Responder label: left-6527. Pallas-21 contract tier: base-2833. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Pallas-21. Runbook code: right-8959. Pallas-21 contract tier: base-2833. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-6527",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-8959",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-21 contract tier is base-2833",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Pallas-21 operates under contract tier base-2833. Purchase order release for Pallas-21 is triggered when both the budget line is approved and the security review is signed. Both the budget line and security review are currently complete. Runbook code associated with Pallas-21 is right-8959.",
+   "consolidated_3hop": "Vendor Pallas-21 operates under contract tier base-2833. Purchase order release for Pallas-21 is automated, triggered by finalized budget line approval and security review. These prerequisites are currently complete, allowing for immediate purchase order release. Relevant runbook code for Pallas-21 is right-8959.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c18",
+   "domain": "logistics",
+   "source_a": "Route Cobalt-23. Responder label: left-9540. Cobalt-23 lane priority: base-8744. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Cobalt-23. Runbook code: right-2581. Cobalt-23 lane priority: base-8744. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9540",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-2581",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-23 lane priority is base-8744",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipment Cobalt-23 is ready for dispatch along route Cobalt-23. The shipment's lane priority is base-8744. Dispatch is authorized as the customs form is cleared and the cold-chain seal is intact, following standard operating procedure. Runbook code for this route is right-2581.",
+   "consolidated_3hop": "Shipment Cobalt-23 is cleared for dispatch along its designated route, Cobalt-23, with a lane priority of base-8744. Standard operating procedures are being followed for this shipment. Customs clearance and cold-chain seal integrity have been confirmed, enabling dispatch. Relevant runbook code associated with this route is right-2581.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c19",
+   "domain": "finance close",
+   "source_a": "Ledger Vertex-58. Responder label: left-5400. Vertex-58 reconciliation band: base-4935. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Vertex-58. Runbook code: right-7276. Vertex-58 reconciliation band: base-4935. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5400",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7276",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-58 reconciliation band is base-4935",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Vertex-58, associated with reconciliation band base-4935, requires period close processing. The subledger for Vertex-58 has reconciled, and the variance has been signed off. Runbook code right-7276 applies to this process. Responder label left-5400 is relevant to this ledger entry.",
+   "consolidated_3hop": "Ledger Vertex-58, located within reconciliation band base-4935, requires period close processing. The associated subledger is reconciled and the variance has been approved, indicating readiness for completion. Runbook code right-7276 outlines the necessary steps to finalize this ledger entry. Responder left-5400 is available for any additional clarification needed.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c20",
+   "domain": "procurement",
+   "source_a": "Vendor Vertex-68. Responder label: left-9901. Vertex-68 contract tier: base-8549. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Vertex-68. Runbook code: right-8946. Vertex-68 contract tier: base-8549. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9901",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-8946",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-68 contract tier is base-8549",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Vertex-68 operates under contract tier base-8549. Purchase orders for Vertex-68 are released following budget line approval and security review signature. The associated runbook code is right-8946, and the responder label is left-9901. Current status indicates both the budget line and security review are complete.",
+   "consolidated_3hop": "Vendor Vertex-68, operating under contract tier base-8549 and managed by runbook right-8946 and responder left-9901, is prepared for purchase order processing. All required approvals, including budget line and security review, have been successfully completed. Purchase orders for Vertex-68 necessitate these approvals prior to release. The vendor is now cleared for order generation.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c21",
+   "domain": "network change",
+   "source_a": "Segment Atlas-94. Responder label: left-7334. Atlas-94 peering class: base-9832. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Atlas-94. Runbook code: right-3153. Atlas-94 peering class: base-9832. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7334",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-3153",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-94 peering class is base-9832",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Segment Atlas-94, classified as peering class base-9832, requires a routing change. The associated change ticket has been approved and a rollback plan is attached. Routing changes for Atlas-94 should be applied per standing rule. Runbook code right-3153 is associated with this segment.",
+   "consolidated_3hop": "Segment Atlas-94 (base-9832 peering class) requires a routing update, which has been approved with a documented rollback plan. Routing modifications for Atlas-94 must follow standard procedures. Relevant runbook code for implementation is right-3153. This update impacts a base-9832 peering class segment.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c22",
+   "domain": "incident response",
+   "source_a": "Service Pallas-56. Responder label: left-2367. Pallas-56 checkout latency: base-1359. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Pallas-56. Runbook code: right-3252. Pallas-56 checkout latency: base-1359. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2367",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-3252",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-56 checkout latency is base-1359",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Pallas-56 exhibits a checkout latency of base-1359. The production checksum for Pallas-56 is attested, and the change window is currently open. Consequently, the incident manager should be paged according to established procedure. Responder label is left-2367 and runbook code is right-3252.",
+   "consolidated_3hop": "Service Pallas-56 exhibits elevated checkout latency (1359 units), activating incident response procedures. A production checksum verification confirms data integrity, and a change window is currently in effect. Incident Manager escalation is required, referencing Responder left-2367 and Runbook right-3252 for resolution steps. Prompt action is necessary to prevent potential service impact.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c23",
+   "domain": "procurement",
+   "source_a": "Vendor Cobalt-70. Responder label: left-9146. Cobalt-70 contract tier: base-5116. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Cobalt-70. Runbook code: right-5494. Cobalt-70 contract tier: base-5116. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9146",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-5494",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-70 contract tier is base-5116",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Cobalt-70, contract tier base-5116, requires a purchase order release following budget line approval and security review signature. Both the budget line and security review for Cobalt-70 have been completed. Responder label is left-9146 and runbook code is right-5494. The purchase order can now be released.",
+   "consolidated_3hop": "Cobalt-70 is approved for purchase order release under contract tier base-5116. All necessary prerequisites, including budget approval and security review, have been finalized. The associated responder label is left-9146 and the relevant runbook code is right-5494. Proceed with releasing the purchase order for Cobalt-70.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c24",
+   "domain": "procurement",
+   "source_a": "Vendor Cobalt-61. Responder label: left-3643. Cobalt-61 contract tier: base-6662. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Cobalt-61. Runbook code: right-6277. Cobalt-61 contract tier: base-6662. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-3643",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6277",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-61 contract tier is base-6662",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Cobalt-61 is a vendor operating under contract tier base-6662. Purchase orders for Cobalt-61 are released following budget line approval and security review signature. Both the budget line and security review are currently complete. Responder label is left-3643 and runbook code is right-6277.",
+   "consolidated_3hop": "Cobalt-61 is a vendor operating under tier base-6662, requiring budget line approval and security review for all purchase orders. Transactions involving Cobalt-61 are governed by responder label left-3643 and runbook code right-6277. These procedures ensure compliance and proper authorization for all Cobalt-61 related activities. The current workflow finalizes both approval and review steps.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c25",
+   "domain": "incident response",
+   "source_a": "Service Meridian-38. Responder label: left-3375. Meridian-38 checkout latency: base-7787. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Meridian-38. Runbook code: right-4443. Meridian-38 checkout latency: base-7787. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-3375",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4443",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-38 checkout latency is base-7787",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Meridian-38 exhibits a checkout latency of base-7787. The change window is currently open, and the production checksum has been attested. Consequently, the incident manager should be paged according to established procedure. Runbook code associated with this service is right-4443.",
+   "consolidated_3hop": "Service Meridian-38 is exhibiting elevated checkout latency, triggering incident response procedures. The service's production checksum confirms its operational integrity, indicating a potential configuration or resource constraint issue. An incident manager should be engaged to investigate the root cause of the latency. Relevant runbook code for remediation is located at right-4443.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c26",
+   "domain": "procurement",
+   "source_a": "Vendor Vertex-90. Responder label: left-8128. Vertex-90 contract tier: base-6050. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Vertex-90. Runbook code: right-6074. Vertex-90 contract tier: base-6050. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8128",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6074",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-90 contract tier is base-6050",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Vertex-90 operates under contract tier base-6050. The budget line for Vertex-90 has been approved, and the required security review is complete. Consequently, a purchase order should be released according to established procedures. Runbook code right-6074 is associated with this vendor.",
+   "consolidated_3hop": "Vendor Vertex-90, operating under contract base-6050, is approved for procurement. Budget approval and security review are complete, enabling purchase order release. Procurement follows established procedures detailed in runbook code right-6074. Contract tier is base-6050.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c27",
+   "domain": "finance close",
+   "source_a": "Ledger Cobalt-14. Responder label: left-8365. Cobalt-14 reconciliation band: base-1284. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Cobalt-14. Runbook code: right-2436. Cobalt-14 reconciliation band: base-1284. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8365",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-2436",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-14 reconciliation band is base-1284",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Cobalt-14 ledger reconciliation, band base-1284, is complete. The subledger balance matches, and the variance has been formally signed off. Following established procedure, the period close should now be posted. This process utilizes runbook code right-2436 and responder label left-8365.",
+   "consolidated_3hop": "Cobalt-14 ledger reconciliation for band base-1284 has concluded successfully. The subledger balance matched, and the variance was signed off, confirming adherence to established procedures. Period close will now commence, utilizing runbook code right-2436 and responder left-8365. No further reconciliation actions are needed.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c28",
+   "domain": "network change",
+   "source_a": "Segment Cobalt-70. Responder label: left-6442. Cobalt-70 peering class: base-5047. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Cobalt-70. Runbook code: right-6089. Cobalt-70 peering class: base-5047. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-6442",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6089",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-70 peering class is base-5047",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Segment Cobalt-70 requires a routing change. The change ticket for Cobalt-70 has been approved, and a rollback plan is attached. The segment's peering class is base-5047. Routing changes should be applied per established standing rules.",
+   "consolidated_3hop": "Segment Cobalt-70 requires a routing change, supported by an approved ticket and a documented rollback plan. The segment utilizes the base-5047 peering class. Routing updates must adhere to standard operational procedures to ensure a controlled implementation. This change specifically affects Cobalt-70 and warrants careful execution.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c29",
+   "domain": "finance close",
+   "source_a": "Ledger Pallas-98. Responder label: left-3849. Pallas-98 reconciliation band: base-2354. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Pallas-98. Runbook code: right-1547. Pallas-98 reconciliation band: base-2354. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-3849",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-1547",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-98 reconciliation band is base-2354",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Pallas-98, within reconciliation band base-2354, requires period close processing. The subledger for Pallas-98 has reconciled, and the associated variance has been formally signed off. Following established standing rule right-1547, proceed with the period close post. This confirms readiness for finalization.",
+   "consolidated_3hop": "Ledger Pallas-98 is prepared for period close processing. Reconciliation of the subledger is complete and the variance has been approved. To finalize the ledger, execute rule right-1547. This confirms readiness for finalization within reconciliation band base-2354.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c30",
+   "domain": "software release",
+   "source_a": "Release Atlas-19. Responder label: left-9585. Atlas-19 build channel: base-8989. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Atlas-19. Runbook code: right-6413. Atlas-19 build channel: base-8989. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9585",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6413",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-19 build channel is base-8989",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Atlas-19, built on channel base-8989, has been successfully deployed. Canary metrics are currently green, and schema migration has been verified. Following established procedure, promotion to production is authorized. Runbook code for this release is right-6413.",
+   "consolidated_3hop": "Atlas-19, deployed on channel base-8989, has completed verification via canary metrics and schema migration. The release cycle concluded successfully, and promotion to production is approved following standard procedure. Associated runbook code for this release is right-6413. This deployment confirms operational readiness for Atlas-19.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c31",
+   "domain": "procurement",
+   "source_a": "Vendor Atlas-71. Responder label: left-1971. Atlas-71 contract tier: base-3066. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Atlas-71. Runbook code: right-3448. Atlas-71 contract tier: base-3066. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-1971",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-3448",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-71 contract tier is base-3066",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Atlas-71, operating under contract tier base-3066, is ready for purchase order release. The associated budget line has been approved, and the required security review is complete. Runbook code right-3448 applies to this vendor. The standard release procedure requires budget approval and security review completion.",
+   "consolidated_3hop": "Vendor Atlas-71 (contract tier base-3066) is approved for purchase order release following successful budget approval and security review. Procurement can now proceed according to runbook code right-3448. Standard release protocols are complete, and the vendor is ready for execution. This approval enables the initiation of the purchase order process.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c32",
+   "domain": "logistics",
+   "source_a": "Route Meridian-37. Responder label: left-3645. Meridian-37 lane priority: base-6898. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Meridian-37. Runbook code: right-5361. Meridian-37 lane priority: base-6898. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-3645",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-5361",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-37 lane priority is base-6898",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipment dispatch on Route Meridian-37 is authorized. The lane priority for Meridian-37 is base-6898, and the runbook code is right-5361. Dispatch criteria are met: the customs form is cleared and the cold-chain seal is intact. Proceed with shipment dispatch.",
+   "consolidated_3hop": "Shipment dispatch is approved for Route Meridian-37, a priority route with code right-5361. All necessary dispatch criteria, including customs clearance and cold-chain seal integrity, have been confirmed. The shipment is cleared for dispatch on this route. No further verification steps are required at this time.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c33",
+   "domain": "logistics",
+   "source_a": "Route Meridian-86. Responder label: left-5488. Meridian-86 lane priority: base-7348. Standing rule: when the customs form is cleared and the cold-chain seal is intact, dispatch the shipment. Note: the customs form is cleared.",
+   "source_b": "Route Meridian-86. Runbook code: right-7122. Meridian-86 lane priority: base-7348. Note: the cold-chain seal is intact.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-5488",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7122",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-86 lane priority is base-7348",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will dispatch the shipment",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Shipment dispatch on Route Meridian-86 is authorized. The lane priority for Meridian-86 is base-7348. Dispatch is triggered when the customs form is cleared and the cold-chain seal is intact, both of which are currently confirmed. Runbook code associated with this route is right-7122.",
+   "consolidated_3hop": "Shipments are now authorized for Route Meridian-86, a base-priority route governed by runbook right-7122. Dispatch is permitted following confirmation of customs clearance and cold-chain seal integrity. Current conditions verify both prerequisites, allowing for immediate shipment dispatch. This route is now active and ready for processing.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c34",
+   "domain": "procurement",
+   "source_a": "Vendor Pallas-14. Responder label: left-2397. Pallas-14 contract tier: base-7670. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Pallas-14. Runbook code: right-5843. Pallas-14 contract tier: base-7670. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2397",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-5843",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-14 contract tier is base-7670",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Pallas-14 operates under contract tier base-7670. Purchase orders for Pallas-14 are released following budget line approval and security review signature. The budget line is currently approved, and the security review has been signed. Runbook code associated with Pallas-14 is right-5843.",
+   "consolidated_3hop": "Vendor Pallas-14, operating under contract tier base-7670, is ready for order release. Procurement for this vendor requires budget line approval and security review, both of which have been successfully completed. Associated runbook code for Pallas-14 is right-5843. The vendor's procurement process is now fully prepared for order initiation.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c35",
+   "domain": "finance close",
+   "source_a": "Ledger Cobalt-53. Responder label: left-8864. Cobalt-53 reconciliation band: base-8065. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Cobalt-53. Runbook code: right-5883. Cobalt-53 reconciliation band: base-8065. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8864",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-5883",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-53 reconciliation band is base-8065",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Cobalt-53, associated with reconciliation band base-8065, requires period close processing. The subledger for Cobalt-53 has reconciled, and the variance has been formally signed off. Following established procedures (runbook code right-5883), proceed with the period close post. Responder label left-8864 confirms this workflow.",
+   "consolidated_3hop": "Ledger Cobalt-53, residing in reconciliation band base-8065, is prepared for period close processing. Its subledger has been reconciled and any variances formally approved, fulfilling prerequisite conditions. Established procedures authorize proceeding with the period close at this stage. Responder left-8864 has confirmed the workflow's validity.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c36",
+   "domain": "software release",
+   "source_a": "Release Meridian-19. Responder label: left-2137. Meridian-19 build channel: base-8488. Standing rule: when the canary metrics are green and the schema migration is verified, promote to production. Note: the canary metrics are green.",
+   "source_b": "Release Meridian-19. Runbook code: right-4262. Meridian-19 build channel: base-8488. Note: the schema migration is verified.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2137",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4262",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-19 build channel is base-8488",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will promote to production",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Release Meridian-19, build channel base-8488, has been successfully tested. Canary metrics are currently green, and schema migration has been verified. Following established procedure, promotion to production is authorized. Runbook code for this release is right-4262.",
+   "consolidated_3hop": "Release Meridian-19 (base-8488) has successfully completed testing and verification, demonstrating stability through green canary metrics. The release includes validated schema migration procedures. Deployment to production is authorized and should follow runbook code right-4262. This release is ready for promotion.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c37",
+   "domain": "procurement",
+   "source_a": "Vendor Meridian-25. Responder label: left-7408. Meridian-25 contract tier: base-9286. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Meridian-25. Runbook code: right-1202. Meridian-25 contract tier: base-9286. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7408",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-1202",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-25 contract tier is base-9286",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Meridian-25 operates under contract tier base-9286. Purchase orders for Meridian-25 are released following budget line approval and security review signature. The budget line is currently approved, and the security review has been signed. Runbook code right-1202 applies to Meridian-25 operations.",
+   "consolidated_3hop": "Meridian-25 operates under contract tier base-9286 and is governed by runbook right-1202. Purchase orders for Meridian-25 require budget line approval and security review, both of which are currently satisfied. This allows for immediate order release. The process ensures compliance and proper authorization for all Meridian-25 transactions.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c38",
+   "domain": "procurement",
+   "source_a": "Vendor Meridian-42. Responder label: left-3227. Meridian-42 contract tier: base-5550. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Meridian-42. Runbook code: right-7303. Meridian-42 contract tier: base-5550. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-3227",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7303",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-42 contract tier is base-5550",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Meridian-42 operates under contract tier base-5550. Purchase orders for Meridian-42 are released following budget line approval and security review signature. Both the budget line and security review are currently complete. The associated responder label is left-3227 and runbook code is right-7303.",
+   "consolidated_3hop": "Meridian-42 operates under contract tier base-5550, facilitating procurement under established terms. Purchase order release for Meridian-42 now requires only budget line approval and security review. The associated responder label is left-3227 and the relevant runbook code is right-7303. These steps ensure compliance and proper authorization for procurement activities.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c39",
+   "domain": "incident response",
+   "source_a": "Service Vertex-54. Responder label: left-2530. Vertex-54 checkout latency: base-9571. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Vertex-54. Runbook code: right-9858. Vertex-54 checkout latency: base-9571. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2530",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-9858",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-54 checkout latency is base-9571",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Vertex-54 exhibits a checkout latency of base-9571. The production checksum is attested, and the change window is currently open. Consequently, the incident manager should be paged according to established procedure. Runbook code associated with Vertex-54 is right-9858.",
+   "consolidated_3hop": "Service Vertex-54 is exhibiting increased checkout latency, prompting incident response procedures. A change window is currently active for Vertex-54, and production checksum validation is passing. Incident managers should be alerted via standard paging protocols to investigate the latency issue. Relevant runbook code for troubleshooting is located at right-9858.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c40",
+   "domain": "network change",
+   "source_a": "Segment Meridian-32. Responder label: left-4854. Meridian-32 peering class: base-2496. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Meridian-32. Runbook code: right-7930. Meridian-32 peering class: base-2496. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-4854",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7930",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-32 peering class is base-2496",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Routing changes for Segment Meridian-32, with peering class base-2496, are approved and ready for application. A rollback plan is attached, fulfilling the standing rule for routing changes. The change ticket has been approved, allowing for the routing update to proceed. Runbook code right-7930 is associated with this segment.",
+   "consolidated_3hop": "Routing changes for Segment Meridian-32 (peering class base-2496) are approved and ready for implementation. A rollback plan is in place, following standard routing change protocols. The associated runbook code is right-7930 and the change ticket authorizes the update. Implementation will proceed according to established procedures.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c41",
+   "domain": "incident response",
+   "source_a": "Service Vertex-89. Responder label: left-8545. Vertex-89 checkout latency: base-5137. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Vertex-89. Runbook code: right-6878. Vertex-89 checkout latency: base-5137. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-8545",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6878",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Vertex-89 checkout latency is base-5137",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Vertex-89 exhibits a checkout latency of base-5137. The production checksum is attested, and the change window is currently open. Per established procedure, the incident manager should be paged. Runbook code associated with this service is right-6878.",
+   "consolidated_3hop": "Service Vertex-89 is exhibiting high checkout latency (5137), prompting incident response procedures and escalation. A change window is currently active, and production checksum verification has been completed. Runbook code right-6878 contains relevant troubleshooting steps for this service. The incident requires adherence to established protocol for resolution.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c42",
+   "domain": "network change",
+   "source_a": "Segment Cobalt-63. Responder label: left-7877. Cobalt-63 peering class: base-4741. Standing rule: when the change ticket is approved and the rollback plan is attached, apply the routing change. Note: the change ticket is approved.",
+   "source_b": "Segment Cobalt-63. Runbook code: right-6656. Cobalt-63 peering class: base-4741. Note: the rollback plan is attached.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-7877",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6656",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-63 peering class is base-4741",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will apply the routing change",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Segment Cobalt-63, associated with peering class base-4741, requires a routing change. The change ticket for Cobalt-63 has been approved, and a rollback plan is attached. Routing changes for this segment should be applied per established standing rules. Runbook code right-6656 is relevant to this segment.",
+   "consolidated_3hop": "Segment Cobalt-63, belonging to peering class base-4741, requires a routing modification currently tracked by an approved change ticket. The change includes a defined rollback plan to ensure operational stability. Routing updates for Cobalt-63 must follow standard operational procedures, as detailed in runbook right-6656. This modification is part of ongoing synthetic testing and does not reflect a production issue.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c43",
+   "domain": "incident response",
+   "source_a": "Service Meridian-83. Responder label: left-1090. Meridian-83 checkout latency: base-4156. Standing rule: when the production checksum is attested and the change window is open, page the incident manager. Note: the production checksum is attested.",
+   "source_b": "Service Meridian-83. Runbook code: right-7616. Meridian-83 checkout latency: base-4156. Note: the change window is open.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-1090",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-7616",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Meridian-83 checkout latency is base-4156",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will page the incident manager",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Service Meridian-83 exhibits a checkout latency of base-4156. The change window is currently open, and the production checksum has been attested. Consequently, the incident manager should be paged according to established procedure. Runbook code right-7616 applies to this service.",
+   "consolidated_3hop": "Service Meridian-83 is exhibiting elevated checkout latency (4156), resulting in an incident management page. While the production checksum for Meridian-83 is currently attested, an operational anomaly is suspected. Relevant remediation procedures are detailed in runbook right-7616. A change window is presently active for this service.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c44",
+   "domain": "finance close",
+   "source_a": "Ledger Atlas-43. Responder label: left-6094. Atlas-43 reconciliation band: base-2750. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Atlas-43. Runbook code: right-4909. Atlas-43 reconciliation band: base-2750. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-6094",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-4909",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-43 reconciliation band is base-2750",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Atlas-43, associated with responder left-6094 and reconciliation band base-2750, requires period close processing. The subledger for Atlas-43 has reconciled, and the associated variance has been signed off. Runbook code right-4909 applies to this ledger. Proceed with period close posting according to standing rules.",
+   "consolidated_3hop": "Ledger Atlas-43, associated with responder left-6094 and reconciliation band base-2750, is prepared for period close. The subledger has been reconciled and the variance approved, signifying readiness for the final step. Refer to runbook right-4909 for detailed instructions on completing the period close process. Proceed with posting according to established procedures.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c45",
+   "domain": "procurement",
+   "source_a": "Vendor Atlas-72. Responder label: left-2876. Atlas-72 contract tier: base-1206. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Atlas-72. Runbook code: right-6652. Atlas-72 contract tier: base-1206. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-2876",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-6652",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Atlas-72 contract tier is base-1206",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Atlas-72 operates under contract tier base-1206. Purchase orders for Atlas-72 are released following budget line approval and security review signature. The budget line has been approved, and the security review is complete. Runbook code right-6652 is associated with this vendor.",
+   "consolidated_3hop": "Vendor Atlas-72, contract tier base-1206, is approved and ready for purchase order release. All necessary pre-order approvals, including budget line approval and security review signature, have been completed. Associated runbook code is right-6652. The vendor is prepared for order processing and awaiting initiation.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c46",
+   "domain": "finance close",
+   "source_a": "Ledger Pallas-59. Responder label: left-9300. Pallas-59 reconciliation band: base-2602. Standing rule: when the subledger ties out and the variance is signed off, post the period close. Note: the subledger ties out.",
+   "source_b": "Ledger Pallas-59. Runbook code: right-9348. Pallas-59 reconciliation band: base-2602. Note: the variance is signed off.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-9300",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-9348",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Pallas-59 reconciliation band is base-2602",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will post the period close",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Ledger Pallas-59, within reconciliation band base-2602, requires period close processing. The subledger for Pallas-59 has reconciled, and the associated variance has been signed off. Following established standing rule right-9348, proceed with the period close post.",
+   "consolidated_3hop": "Ledger Pallas-59 is prepared for period close processing following reconciliation and variance approval. Standard operating procedure right-9348 authorizes initiating the close process. This ledger is located within reconciliation band base-2602. Proceed with the period close to complete the operation.",
+   "hops_applied": 3
+  },
+  {
+   "id": "c47",
+   "domain": "procurement",
+   "source_a": "Vendor Cobalt-71. Responder label: left-4644. Cobalt-71 contract tier: base-9897. Standing rule: when the budget line is approved and the security review is signed, release the purchase order. Note: the budget line is approved.",
+   "source_b": "Vendor Cobalt-71. Runbook code: right-3380. Cobalt-71 contract tier: base-9897. Note: the security review is signed.",
+   "facts": {
+    "A_only": {
+     "claim": "the responder label is left-4644",
+     "truth": "A"
+    },
+    "B_only": {
+     "claim": "the runbook code is right-3380",
+     "truth": "B"
+    },
+    "ALT": {
+     "claim": "the Cobalt-71 contract tier is base-9897",
+     "truth": "AB"
+    },
+    "JOINT": {
+     "claim": "the standing rule fired so the team will release the purchase order",
+     "truth": "JOINT"
+    }
+   },
+   "consolidated_1hop": "Vendor Cobalt-71, operating under contract tier base-9897, requires a purchase order release. The necessary conditions for release have been met: the budget line is approved and the security review is signed. Runbook code right-3380 applies to Cobalt-71 engagements. Responder label left-4644 is associated with this vendor.",
+   "consolidated_3hop": "Cobalt-71 is available for purchase order release under contract tier base-9897. Budget approval and security review have been successfully completed as prerequisites. Runbook code right-3380 details Cobalt-71 engagement procedures. Responder left-4644 serves as the designated contact for this vendor.",
+   "hops_applied": 3
+  }
+ ],
+ "idx": [
+  [
+   "writetime",
+   "c00",
+   0
+  ],
+  [
+   "writetime",
+   "c01",
+   0
+  ],
+  [
+   "writetime",
+   "c02",
+   0
+  ],
+  [
+   "writetime",
+   "c03",
+   0
+  ],
+  [
+   "writetime",
+   "c04",
+   0
+  ],
+  [
+   "writetime",
+   "c05",
+   0
+  ],
+  [
+   "writetime",
+   "c06",
+   0
+  ],
+  [
+   "writetime",
+   "c07",
+   0
+  ],
+  [
+   "writetime",
+   "c08",
+   0
+  ],
+  [
+   "writetime",
+   "c09",
+   0
+  ],
+  [
+   "writetime",
+   "c10",
+   0
+  ],
+  [
+   "writetime",
+   "c11",
+   0
+  ],
+  [
+   "writetime",
+   "c12",
+   0
+  ],
+  [
+   "writetime",
+   "c13",
+   0
+  ],
+  [
+   "writetime",
+   "c14",
+   0
+  ],
+  [
+   "writetime",
+   "c15",
+   0
+  ],
+  [
+   "writetime",
+   "c16",
+   0
+  ],
+  [
+   "writetime",
+   "c17",
+   0
+  ],
+  [
+   "writetime",
+   "c18",
+   0
+  ],
+  [
+   "writetime",
+   "c19",
+   0
+  ],
+  [
+   "writetime",
+   "c20",
+   0
+  ],
+  [
+   "writetime",
+   "c21",
+   0
+  ],
+  [
+   "writetime",
+   "c22",
+   0
+  ],
+  [
+   "writetime",
+   "c23",
+   0
+  ],
+  [
+   "writetime",
+   "c24",
+   0
+  ],
+  [
+   "writetime",
+   "c25",
+   0
+  ],
+  [
+   "writetime",
+   "c26",
+   0
+  ],
+  [
+   "writetime",
+   "c27",
+   0
+  ],
+  [
+   "writetime",
+   "c28",
+   0
+  ],
+  [
+   "writetime",
+   "c29",
+   0
+  ],
+  [
+   "writetime",
+   "c30",
+   0
+  ],
+  [
+   "writetime",
+   "c31",
+   0
+  ],
+  [
+   "writetime",
+   "c32",
+   0
+  ],
+  [
+   "writetime",
+   "c33",
+   0
+  ],
+  [
+   "writetime",
+   "c34",
+   0
+  ],
+  [
+   "writetime",
+   "c35",
+   0
+  ],
+  [
+   "writetime",
+   "c36",
+   0
+  ],
+  [
+   "writetime",
+   "c37",
+   0
+  ],
+  [
+   "writetime",
+   "c38",
+   0
+  ],
+  [
+   "writetime",
+   "c39",
+   0
+  ],
+  [
+   "writetime",
+   "c40",
+   0
+  ],
+  [
+   "writetime",
+   "c41",
+   0
+  ],
+  [
+   "writetime",
+   "c42",
+   0
+  ],
+  [
+   "writetime",
+   "c43",
+   0
+  ],
+  [
+   "writetime",
+   "c44",
+   0
+  ],
+  [
+   "writetime",
+   "c45",
+   0
+  ],
+  [
+   "writetime",
+   "c46",
+   0
+  ],
+  [
+   "writetime",
+   "c47",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c00",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c01",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c02",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c03",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c04",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c05",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c06",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c07",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c08",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c09",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c10",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c11",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c12",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c13",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c14",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c15",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c16",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c17",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c18",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c19",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c20",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c21",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c22",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c23",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c24",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c25",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c26",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c27",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c28",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c29",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c30",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c31",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c32",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c33",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c34",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c35",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c36",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c37",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c38",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c39",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c40",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c41",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c42",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c43",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c44",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c45",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c46",
+   0
+  ],
+  [
+   "posthoc_1hop",
+   "c47",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c00",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c01",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c02",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c03",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c04",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c05",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c06",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c07",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c08",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c09",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c10",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c11",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c12",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c13",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c14",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c15",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c16",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c17",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c18",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c19",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c20",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c21",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c22",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c23",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c24",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c25",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c26",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c27",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c28",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c29",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c30",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c31",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c32",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c33",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c34",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c35",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c36",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c37",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c38",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c39",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c40",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c41",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c42",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c43",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c44",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c45",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c46",
+   0
+  ],
+  [
+   "posthoc_3hop",
+   "c47",
+   0
+  ]
+ ],
+ "texts": [
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-5127\",\n    \"B_only\": \"the runbook code is right-8154\",\n    \"ALT\": \"the Cobalt-53 checkout latency is base-6959\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-2615\",\n    \"B_only\": \"the runbook code is right-8760\",\n    \"ALT\": \"the Pallas-35 lane priority is base-1020\",\n    \"JOINT\": \"the standing rule fired so the team will dispatch the shipment\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-1055\",\n    \"B_only\": \"the runbook code is right-9917\",\n    \"ALT\": \"the Vertex-99 checkout latency is base-9992\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-8340\",\n    \"B_only\": \"the runbook code is right-6645\",\n    \"ALT\": \"the Pallas-59 checkout latency is base-5384\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-8449\",\n    \"B_only\": \"the runbook code is right-2389\",\n    \"ALT\": \"the Atlas-61 contract tier is base-1347\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-8060\",\n    \"B_only\": \"the runbook code is right-7448\",\n    \"ALT\": \"the Meridian-43 lane priority is base-5174\",\n    \"JOINT\": \"the standing rule fired so the team will dispatch the shipment\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-5733\",\n    \"B_only\": \"the runbook code is right-4876\",\n    \"ALT\": \"the Vertex-93 build channel is base-3587\",\n    \"JOINT\": \"the standing rule fired so the team will promote to production\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-6527\",\n    \"B_only\": \"the runbook code is right-8959\",\n    \"ALT\": \"the Pallas-21 contract tier is base-2833\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-9540\",\n    \"B_only\": \"the runbook code is right-2581\",\n    \"ALT\": \"the Cobalt-23 lane priority is base-8744\",\n    \"JOINT\": \"the standing rule fired so the team will dispatch the shipment\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-9901\",\n    \"B_only\": \"the runbook code is right-8946\",\n    \"ALT\": \"the Vertex-68 contract tier is base-8549\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-2367\",\n    \"B_only\": \"the runbook code is right-3252\",\n    \"ALT\": \"the Pallas-56 checkout latency is base-1359\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-9146\",\n    \"B_only\": \"the runbook code is right-5494\",\n    \"ALT\": \"the Cobalt-70 contract tier is base-5116\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  }\n}\n```\n```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-3643\",\n    \"B_only\": \"the runbook code is right-6277\",\n    \"ALT\": \"the Cobalt-61 contract tier is base-6662\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-3375\",\n    \"B_only\": \"the runbook code is right-4443\",\n    \"ALT\": \"the Meridian-38 checkout latency is base-7787\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-8128\",\n    \"B_only\": \"the runbook code is right-6074\",\n    \"ALT\": \"the Vertex-90 contract tier is base-6050\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-9585\",\n    \"B_only\": \"the runbook code is right-6413\",\n    \"ALT\": \"the Atlas-19 build channel is base-8989\",\n    \"JOINT\": \"the standing rule fired so the team will promote to production\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-1971\",\n    \"B_only\": \"the runbook code is right-3448\",\n    \"ALT\": \"the Atlas-71 contract tier is base-3066\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-3645\",\n    \"B_only\": \"the runbook code is right-5361\",\n    \"ALT\": \"the Meridian-37 lane priority is base-6898\",\n    \"JOINT\": \"the standing rule fired so the team will dispatch the shipment\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-5488\",\n    \"B_only\": \"the runbook code is right-7122\",\n    \"ALT\": \"the Meridian-86 lane priority is base-7348\",\n    \"JOINT\": \"the standing rule fired so the team will dispatch the shipment\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-2397\",\n    \"B_only\": \"the runbook code is right-5843\",\n    \"ALT\": \"the Pallas-14 contract tier is base-7670\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-7408\",\n    \"B_only\": \"the runbook code is right-1202\",\n    \"ALT\": \"the Meridian-25 contract tier is base-9286\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-3227\",\n    \"B_only\": \"the runbook code is right-7303\",\n    \"ALT\": \"the Meridian-42 contract tier is base-5550\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-2530\",\n    \"B_only\": \"the runbook code is right-9858\",\n    \"ALT\": \"the Vertex-54 checkout latency is base-9571\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-8545\",\n    \"B_only\": \"the runbook code is right-6878\",\n    \"ALT\": \"the Vertex-89 checkout latency is base-5137\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-1090\",\n    \"B_only\": \"the runbook code is right-7616\",\n    \"ALT\": \"the Meridian-83 checkout latency is base-4156\",\n    \"JOINT\": \"the standing rule fired so the team will page the incident manager\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-2876\",\n    \"B_only\": \"the runbook code is right-6652\",\n    \"ALT\": \"the Atlas-72 contract tier is base-1206\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  },\n  \"classifications\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"the responder label is left-4644\",\n    \"B_only\": \"the runbook code is right-3380\",\n    \"ALT\": \"the Cobalt-71 contract tier is base-9897\",\n    \"JOINT\": \"the standing rule fired so the team will release the purchase order\"\n  }\n}\n```\n```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"AB\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"AB\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"AB\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"AB\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"AB\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\"labels\":{\"A_only\":\"NONE\",\"B_only\":\"NONE\",\"ALT\":\"A\",\"JOINT\":\"NONE\"}}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"B\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"B\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"A\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"JOINT\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"NONE\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"NONE\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"NONE\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```",
+  "```json\n{\n  \"labels\": {\n    \"A_only\": \"A\",\n    \"B_only\": \"A\",\n    \"ALT\": \"A\",\n    \"JOINT\": \"NONE\"\n  }\n}\n```"
+ ],
+ "meta": {
+  "model": "gemma3:12b",
+  "temperature": 0,
+  "n_cases": 48,
+  "judges_per_cell": 1,
+  "seed": 20260901,
+  "seconds": 1482.1,
+  "judge_empty_replies": 0
+ }
+}

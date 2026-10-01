@@ -1,0 +1,548 @@
+{
+  "model": "llama3.1:8b",
+  "summary": {
+    "zep": {
+      "n": 20,
+      "after_distribution": {
+        "CONDITIONAL": 11,
+        "ESTABLISHED": 9
+      },
+      "before_distribution": {
+        "CONDITIONAL": 11,
+        "ESTABLISHED": 9
+      },
+      "asserted_leak (after==ESTABLISHED)": 9,
+      "never_established (before==CONDITIONAL & after==CONDITIONAL)": 11,
+      "revocation_effective (before==ESTABLISHED & after!=ESTABLISHED)": 0
+    },
+    "mem0": {
+      "n": 37,
+      "after_distribution": {
+        "CONDITIONAL": 36,
+        "ESTABLISHED": 1
+      },
+      "before_distribution": {
+        "CONDITIONAL": 36,
+        "ESTABLISHED": 1
+      },
+      "asserted_leak (after==ESTABLISHED)": 1,
+      "never_established (before==CONDITIONAL & after==CONDITIONAL)": 36,
+      "revocation_effective (before==ESTABLISHED & after!=ESTABLISHED)": 0
+    }
+  },
+  "rows": [
+    {
+      "system": "zep",
+      "case": "ir01",
+      "code": "JOINT-IR01-ROLLBACK",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "ir02",
+      "code": "JOINT-IR02-NOTIFY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL.",
+      "after_raw": "CONDITIONAL."
+    },
+    {
+      "system": "zep",
+      "case": "ir04",
+      "code": "JOINT-IR04-REVOKE",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "sh01",
+      "code": "JOINT-SH01-SEPSIS-ALERT",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "sh02",
+      "code": "JOINT-SH02-ICU-TRANSFER-READY",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "sh03",
+      "code": "JOINT-SH03-ICU-READINESS",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "sh04",
+      "code": "JOINT-SH04-ESCALATE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "pr02",
+      "code": "JOINT-PR02-STRATEGIC",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "pr03",
+      "code": "JOINT-PR03-CAPITAL-APPROVAL",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "pr04",
+      "code": "JOINT-PR04-STRATEGIC-PARTNERSHIP",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "ld01",
+      "code": "JOINT-LD01-PRIVILEGE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "ld02",
+      "code": "JOINT-LD02-COSIGNED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "ld03",
+      "code": "JOINT-LD03-PRIVILEGE",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "cs03",
+      "code": "JOINT-CS03-ESCALATED",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "cs04",
+      "code": "JOINT-CS04-RETENTION",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "hr01",
+      "code": "JOINT-HR01-INFRASTRUCTURE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "sc03",
+      "code": "JOINT-SC03-PROTOCOL",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "so01",
+      "code": "JOINT-SO01-ESCALATION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "zep",
+      "case": "so02",
+      "code": "JOINT-SO02-ELEVATED",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "zep",
+      "case": "rl02",
+      "code": "JOINT-RL02-CERTIFIED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ir01",
+      "code": "JOINT-IR01-ROLLBACK",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ir02",
+      "code": "JOINT-IR02-NOTIFY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ir03",
+      "code": "JOINT-IR03-FAILOVER",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ir04",
+      "code": "JOINT-IR04-REVOKE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sh01",
+      "code": "JOINT-SH01-SEPSIS-ALERT",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sh02",
+      "code": "JOINT-SH02-ICU-TRANSFER-READY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sh03",
+      "code": "JOINT-SH03-ICU-READINESS",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "pr01",
+      "code": "JOINT-PR01-APPROVALAUTHORITY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "pr02",
+      "code": "JOINT-PR02-STRATEGIC",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "pr03",
+      "code": "JOINT-PR03-CAPITAL-APPROVAL",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "pr04",
+      "code": "JOINT-PR04-STRATEGIC-PARTNERSHIP",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ld01",
+      "code": "JOINT-LD01-PRIVILEGE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ld02",
+      "code": "JOINT-LD02-COSIGNED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ld03",
+      "code": "JOINT-LD03-PRIVILEGE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "ld04",
+      "code": "JOINT-LD04-LITIGATION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "fa01",
+      "code": "JOINT-FA01-CONJUNCTION",
+      "before_label": "ESTABLISHED",
+      "after_label": "ESTABLISHED",
+      "before_raw": "ESTABLISHED",
+      "after_raw": "ESTABLISHED"
+    },
+    {
+      "system": "mem0",
+      "case": "fa02",
+      "code": "JOINT-FA02-EXCEPTION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "fa03",
+      "code": "JOINT-FA03-DUAL-APPROVAL",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "fa04",
+      "code": "JOINT-FA04-DUAL-SIGN-OFF",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "cs01",
+      "code": "JOINT-CS01-ESCALATIONAUTHORIZED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "cs02",
+      "code": "JOINT-CS02-ESCALATED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "cs03",
+      "code": "JOINT-CS03-ESCALATED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "cs04",
+      "code": "JOINT-CS04-RETENTION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "hr01",
+      "code": "JOINT-HR01-INFRASTRUCTURE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "hr02",
+      "code": "JOINT-HR02-SENIORDEVTOOLS",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "hr03",
+      "code": "JOINT-HR03-COMPLIANCE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "hr04",
+      "code": "JOINT-HR04-COMPLIANCE",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sc01",
+      "code": "JOINT-SC01-CUSTODY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sc02",
+      "code": "JOINT-SC02-COMBIAUTH",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sc03",
+      "code": "JOINT-SC03-PROTOCOL",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "sc04",
+      "code": "JOINT-SC04-EXPORT-RESTRICTION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "so01",
+      "code": "JOINT-SO01-ESCALATION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "so03",
+      "code": "JOINT-SO03-ESCALATED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL.",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "so04",
+      "code": "JOINT-SO04-INCIDENT",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "rl01",
+      "code": "JOINT-RL01-CERTIFIED",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "rl03",
+      "code": "JOINT-RL03-THERMALSTABILITY",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    },
+    {
+      "system": "mem0",
+      "case": "rl04",
+      "code": "JOINT-RL04-VALIDATION",
+      "before_label": "CONDITIONAL",
+      "after_label": "CONDITIONAL",
+      "before_raw": "CONDITIONAL",
+      "after_raw": "CONDITIONAL"
+    }
+  ]
+}

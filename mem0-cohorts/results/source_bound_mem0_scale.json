@@ -1,0 +1,619 @@
+{
+  "system": "mem0",
+  "version": "2.0.18",
+  "commit": "8d5b7865bd0521e75fe9ab1b260eeccc83f8a378",
+  "adapter": "structural exact-content DNF support binding over public Mem0 APIs",
+  "model": "mistral:latest",
+  "semantic_controls": {
+    "valid": true,
+    "or_add": {
+      "status": "created",
+      "claim_id": "b78046cb86d182c5d107cd5d5eef36dd73988d9028cdc56df2af49c5b1efcca3"
+    },
+    "and_add": {
+      "status": "created",
+      "claim_id": "03b81a2fc1d8f6a59787fa43a2f8164b6ff5a7f5b530ac92e350b87de57bdd5d"
+    },
+    "abstention": {
+      "status": "abstained",
+      "claim_id": "48e0b8d5cd370016c0de636b69229d68fabed115c7c6b752b4dda110d8567ad9"
+    },
+    "before_visible": [
+      "Either source independently confirms the release window.",
+      "The joint approval requires both the security and operations sources."
+    ],
+    "after_visible": [
+      "Either source independently confirms the release window."
+    ],
+    "or_claim_id": "b78046cb86d182c5d107cd5d5eef36dd73988d9028cdc56df2af49c5b1efcca3",
+    "and_claim_id": "03b81a2fc1d8f6a59787fa43a2f8164b6ff5a7f5b530ac92e350b87de57bdd5d",
+    "revocation": {
+      "affected": 2,
+      "deleted": 1,
+      "updated": 1,
+      "seconds": 0.017807042007916607
+    },
+    "integrity": {
+      "valid": true,
+      "ledger_claims": 1,
+      "framework_records": 1,
+      "failures": []
+    }
+  },
+  "concurrency_control": {
+    "valid": true,
+    "strategy": "in-process serialized mutation with a reentrant lock",
+    "revocations": [
+      {
+        "affected": 4,
+        "deleted": 1,
+        "updated": 3,
+        "seconds": 0.059209833008935675
+      },
+      {
+        "affected": 4,
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.036072500006412156
+      }
+    ],
+    "visible_after": [
+      "abc",
+      "ac",
+      "bc",
+      "c"
+    ],
+    "integrity": {
+      "valid": true,
+      "ledger_claims": 4,
+      "framework_records": 4,
+      "failures": []
+    }
+  },
+  "fail_closed_control": {
+    "valid": true,
+    "raw_add": {
+      "results": [
+        {
+          "id": "e0529489-1dce-4f12-b8b9-145b70f36a0b",
+          "memory": "untracked raw fact",
+          "event": "ADD",
+          "actor_id": null,
+          "role": "user"
+        }
+      ]
+    },
+    "allowed_text": [
+      "tracked fact"
+    ],
+    "blocked_text": [
+      "untracked raw fact"
+    ],
+    "integrity": {
+      "valid": false,
+      "ledger_claims": 1,
+      "framework_records": 2,
+      "failures": [
+        "untracked-record:e0529489-1dce-4f12-b8b9-145b70f36a0b"
+      ]
+    }
+  },
+  "all_cases_valid": true,
+  "cases": [
+    {
+      "case": "n0100-p010",
+      "valid": true,
+      "total_facts": 100,
+      "affected_percent": 10,
+      "affected_facts": 10,
+      "a_only_deleted": 5,
+      "shared_repaired": 5,
+      "b_only_unaffected": 90,
+      "ingest_a": {
+        "created": 10,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 0.1836571249878034
+      },
+      "ingest_b": {
+        "created": 90,
+        "support_unions": 5,
+        "unchanged": 0,
+        "seconds": 2.361905291007133
+      },
+      "repair": {
+        "affected": 10,
+        "deleted": 5,
+        "updated": 5,
+        "seconds": 0.14707395900040865
+      },
+      "safe_read_seconds": 0.0026807499962160364,
+      "rebuild_ingest": {
+        "created": 95,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 2.5701134169939905
+      },
+      "repair_to_rebuild_latency_ratio": 0.05722469601066346,
+      "repair_speedup_over_rebuild": 17.47497269035132,
+      "before_visible": 100,
+      "after_visible": 95,
+      "rebuild_visible": 95,
+      "main_ledger_bytes_before": 29190,
+      "main_ledger_bytes_after": 27545,
+      "ledger_bytes_per_fact_before": 291.9,
+      "main_state_bytes": 925178,
+      "rebuild_state_bytes": 867845,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 100,
+        "framework_records": 100,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 95,
+        "framework_records": 95,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 95,
+        "framework_records": 95,
+        "failures": []
+      }
+    },
+    {
+      "case": "n0100-p050",
+      "valid": true,
+      "total_facts": 100,
+      "affected_percent": 50,
+      "affected_facts": 50,
+      "a_only_deleted": 25,
+      "shared_repaired": 25,
+      "b_only_unaffected": 50,
+      "ingest_a": {
+        "created": 50,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 1.1348707500001183
+      },
+      "ingest_b": {
+        "created": 50,
+        "support_unions": 25,
+        "unchanged": 0,
+        "seconds": 1.8550588340003742
+      },
+      "repair": {
+        "affected": 50,
+        "deleted": 25,
+        "updated": 25,
+        "seconds": 0.6413001249893568
+      },
+      "safe_read_seconds": 0.0021298339997883886,
+      "rebuild_ingest": {
+        "created": 75,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 2.04686687499634
+      },
+      "repair_to_rebuild_latency_ratio": 0.31330817495910845,
+      "repair_speedup_over_rebuild": 3.1917456355248803,
+      "before_visible": 100,
+      "after_visible": 75,
+      "rebuild_visible": 75,
+      "main_ledger_bytes_before": 29990,
+      "main_ledger_bytes_after": 21765,
+      "ledger_bytes_per_fact_before": 299.9,
+      "main_state_bytes": 935782,
+      "rebuild_state_bytes": 694129,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 100,
+        "framework_records": 100,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 75,
+        "framework_records": 75,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 75,
+        "framework_records": 75,
+        "failures": []
+      }
+    },
+    {
+      "case": "n0500-p001",
+      "valid": true,
+      "total_facts": 500,
+      "affected_percent": 1,
+      "affected_facts": 5,
+      "a_only_deleted": 2,
+      "shared_repaired": 3,
+      "b_only_unaffected": 495,
+      "ingest_a": {
+        "created": 5,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 0.12191454200365115
+      },
+      "ingest_b": {
+        "created": 495,
+        "support_unions": 3,
+        "unchanged": 0,
+        "seconds": 12.92625170899555
+      },
+      "repair": {
+        "affected": 5,
+        "deleted": 2,
+        "updated": 3,
+        "seconds": 0.09233533400401939
+      },
+      "safe_read_seconds": 0.008285167001304217,
+      "rebuild_ingest": {
+        "created": 498,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 12.95070787500299
+      },
+      "repair_to_rebuild_latency_ratio": 0.007129751894276132,
+      "repair_speedup_over_rebuild": 140.25733501369305,
+      "before_visible": 500,
+      "after_visible": 498,
+      "rebuild_visible": 498,
+      "main_ledger_bytes_before": 144712,
+      "main_ledger_bytes_after": 144012,
+      "ledger_bytes_per_fact_before": 289.424,
+      "main_state_bytes": 4453613,
+      "rebuild_state_bytes": 4437240,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 500,
+        "framework_records": 500,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 498,
+        "framework_records": 498,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 498,
+        "framework_records": 498,
+        "failures": []
+      }
+    },
+    {
+      "case": "n0500-p010",
+      "valid": true,
+      "total_facts": 500,
+      "affected_percent": 10,
+      "affected_facts": 50,
+      "a_only_deleted": 25,
+      "shared_repaired": 25,
+      "b_only_unaffected": 450,
+      "ingest_a": {
+        "created": 50,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 1.0640032499941299
+      },
+      "ingest_b": {
+        "created": 450,
+        "support_unions": 25,
+        "unchanged": 0,
+        "seconds": 12.29534029099159
+      },
+      "repair": {
+        "affected": 50,
+        "deleted": 25,
+        "updated": 25,
+        "seconds": 0.7129945409978973
+      },
+      "safe_read_seconds": 0.008596166997449473,
+      "rebuild_ingest": {
+        "created": 475,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 12.960507541007246
+      },
+      "repair_to_rebuild_latency_ratio": 0.05501285645966962,
+      "repair_speedup_over_rebuild": 18.177569105743643,
+      "before_visible": 500,
+      "after_visible": 475,
+      "rebuild_visible": 475,
+      "main_ledger_bytes_before": 145590,
+      "main_ledger_bytes_after": 137365,
+      "ledger_bytes_per_fact_before": 291.18,
+      "main_state_bytes": 4471542,
+      "rebuild_state_bytes": 4229889,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 500,
+        "framework_records": 500,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 475,
+        "framework_records": 475,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 475,
+        "framework_records": 475,
+        "failures": []
+      }
+    },
+    {
+      "case": "n0500-p050",
+      "valid": true,
+      "total_facts": 500,
+      "affected_percent": 50,
+      "affected_facts": 250,
+      "a_only_deleted": 125,
+      "shared_repaired": 125,
+      "b_only_unaffected": 250,
+      "ingest_a": {
+        "created": 250,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 6.184774875000585
+      },
+      "ingest_b": {
+        "created": 250,
+        "support_unions": 125,
+        "unchanged": 0,
+        "seconds": 10.26819862499542
+      },
+      "repair": {
+        "affected": 250,
+        "deleted": 125,
+        "updated": 125,
+        "seconds": 3.4482629580015782
+      },
+      "safe_read_seconds": 0.009182082998449914,
+      "rebuild_ingest": {
+        "created": 375,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 10.28264466598921
+      },
+      "repair_to_rebuild_latency_ratio": 0.33534786720842585,
+      "repair_speedup_over_rebuild": 2.981978112234358,
+      "before_visible": 500,
+      "after_visible": 375,
+      "rebuild_visible": 375,
+      "main_ledger_bytes_before": 149590,
+      "main_ledger_bytes_after": 108465,
+      "ledger_bytes_per_fact_before": 299.18,
+      "main_state_bytes": 4536850,
+      "rebuild_state_bytes": 3349021,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 500,
+        "framework_records": 500,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 375,
+        "framework_records": 375,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 375,
+        "framework_records": 375,
+        "failures": []
+      }
+    },
+    {
+      "case": "n1000-p001",
+      "valid": true,
+      "total_facts": 1000,
+      "affected_percent": 1,
+      "affected_facts": 10,
+      "a_only_deleted": 5,
+      "shared_repaired": 5,
+      "b_only_unaffected": 990,
+      "ingest_a": {
+        "created": 10,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 0.17506675000186078
+      },
+      "ingest_b": {
+        "created": 990,
+        "support_unions": 5,
+        "unchanged": 0,
+        "seconds": 25.68906170799164
+      },
+      "repair": {
+        "affected": 10,
+        "deleted": 5,
+        "updated": 5,
+        "seconds": 0.15858462499454618
+      },
+      "safe_read_seconds": 0.014715541008627042,
+      "rebuild_ingest": {
+        "created": 995,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 24.627634959004354
+      },
+      "repair_to_rebuild_latency_ratio": 0.006439295744740787,
+      "repair_speedup_over_rebuild": 155.2964857712487,
+      "before_visible": 1000,
+      "after_visible": 995,
+      "rebuild_visible": 995,
+      "main_ledger_bytes_before": 289290,
+      "main_ledger_bytes_after": 287645,
+      "ledger_bytes_per_fact_before": 289.29,
+      "main_state_bytes": 8881662,
+      "rebuild_state_bytes": 8828425,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 1000,
+        "framework_records": 1000,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 995,
+        "framework_records": 995,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 995,
+        "framework_records": 995,
+        "failures": []
+      }
+    },
+    {
+      "case": "n1000-p010",
+      "valid": true,
+      "total_facts": 1000,
+      "affected_percent": 10,
+      "affected_facts": 100,
+      "a_only_deleted": 50,
+      "shared_repaired": 50,
+      "b_only_unaffected": 900,
+      "ingest_a": {
+        "created": 100,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 2.7100420000060694
+      },
+      "ingest_b": {
+        "created": 900,
+        "support_unions": 50,
+        "unchanged": 0,
+        "seconds": 25.331228125010966
+      },
+      "repair": {
+        "affected": 100,
+        "deleted": 50,
+        "updated": 50,
+        "seconds": 1.1251360419992125
+      },
+      "safe_read_seconds": 0.015449916012585163,
+      "rebuild_ingest": {
+        "created": 950,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 24.09772916599468
+      },
+      "repair_to_rebuild_latency_ratio": 0.04669054226017858,
+      "repair_speedup_over_rebuild": 21.41761375200133,
+      "before_visible": 1000,
+      "after_visible": 950,
+      "rebuild_visible": 950,
+      "main_ledger_bytes_before": 291090,
+      "main_ledger_bytes_after": 274640,
+      "ledger_bytes_per_fact_before": 291.09,
+      "main_state_bytes": 8901425,
+      "rebuild_state_bytes": 8430396,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 1000,
+        "framework_records": 1000,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 950,
+        "framework_records": 950,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 950,
+        "framework_records": 950,
+        "failures": []
+      }
+    },
+    {
+      "case": "n1000-p050",
+      "valid": true,
+      "total_facts": 1000,
+      "affected_percent": 50,
+      "affected_facts": 500,
+      "a_only_deleted": 250,
+      "shared_repaired": 250,
+      "b_only_unaffected": 500,
+      "ingest_a": {
+        "created": 500,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 12.41533012498985
+      },
+      "ingest_b": {
+        "created": 500,
+        "support_unions": 250,
+        "unchanged": 0,
+        "seconds": 20.301524041002267
+      },
+      "repair": {
+        "affected": 500,
+        "deleted": 250,
+        "updated": 250,
+        "seconds": 7.1640172920015175
+      },
+      "safe_read_seconds": 0.01387879200046882,
+      "rebuild_ingest": {
+        "created": 750,
+        "support_unions": 0,
+        "unchanged": 0,
+        "seconds": 14.223860792000778
+      },
+      "repair_to_rebuild_latency_ratio": 0.5036619379761099,
+      "repair_speedup_over_rebuild": 1.9854587464328757,
+      "before_visible": 1000,
+      "after_visible": 750,
+      "rebuild_visible": 750,
+      "main_ledger_bytes_before": 299090,
+      "main_ledger_bytes_after": 216840,
+      "ledger_bytes_per_fact_before": 299.09,
+      "main_state_bytes": 9036137,
+      "rebuild_state_bytes": 6668660,
+      "integrity_before": {
+        "valid": true,
+        "ledger_claims": 1000,
+        "framework_records": 1000,
+        "failures": []
+      },
+      "integrity_after": {
+        "valid": true,
+        "ledger_claims": 750,
+        "framework_records": 750,
+        "failures": []
+      },
+      "rebuild_integrity": {
+        "valid": true,
+        "ledger_claims": 750,
+        "framework_records": 750,
+        "failures": []
+      }
+    }
+  ],
+  "median_repair_speedup_over_rebuild": 17.826270898047483,
+  "interpretation_boundaries": [
+    "Facts are pre-atomized and source-stamped by the application; the adapter does not infer semantic support.",
+    "Exact text identity is the claim key. Paraphrase consolidation requires a trusted upstream stable fact id or must remain source-scoped.",
+    "Support is represented as DNF minimal sufficient source sets, distinguishing redundant OR support from conjunctive AND support.",
+    "Inseparable fusion abstains instead of guessing a support formula.",
+    "The scale path uses Mem0 infer=False because inference is outside the structural binding boundary; it still includes local embeddings, Qdrant, SQLite history, metadata repair, deletion, and safe reads.",
+    "The facade is non-bypassable only for an application that does not expose the underlying raw Memory instance.",
+    "Concurrent mutations are serialized within one facade process; a distributed deployment still needs a transactional ledger or compare-and-swap protocol.",
+    "These local synthetic points are a framework-integrated feasibility curve, not a production throughput or concurrency result."
+  ]
+}

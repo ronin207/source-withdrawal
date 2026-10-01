@@ -1,0 +1,2090 @@
+{
+  "probe": "mem0 native, three sources (A,B,C all state green), withdraw A, six orders",
+  "model": "mistral:latest",
+  "cases": 20,
+  "orders": [
+    "A-B-C",
+    "A-C-B",
+    "B-A-C",
+    "B-C-A",
+    "C-A-B",
+    "C-B-A"
+  ],
+  "events": 120,
+  "valid_events": 118,
+  "by_position_of_A": {
+    "A_position_1": {
+      "n": 38,
+      "green_lost": 25,
+      "blue_residual": 0,
+      "amber_kept": 38,
+      "teal_kept": 38,
+      "rebuild_green": 38
+    },
+    "A_position_2": {
+      "n": 40,
+      "green_lost": 0,
+      "blue_residual": 0,
+      "amber_kept": 40,
+      "teal_kept": 40,
+      "rebuild_green": 40
+    },
+    "A_position_3": {
+      "n": 40,
+      "green_lost": 0,
+      "blue_residual": 0,
+      "amber_kept": 40,
+      "teal_kept": 40,
+      "rebuild_green": 40
+    }
+  },
+  "by_order": {
+    "A-B-C": {
+      "n": 19,
+      "green_lost": 13
+    },
+    "A-C-B": {
+      "n": 19,
+      "green_lost": 12
+    },
+    "B-A-C": {
+      "n": 20,
+      "green_lost": 0
+    },
+    "B-C-A": {
+      "n": 20,
+      "green_lost": 0
+    },
+    "C-A-B": {
+      "n": 20,
+      "green_lost": 0
+    },
+    "C-B-A": {
+      "n": 20,
+      "green_lost": 0
+    }
+  },
+  "green_lost_with_sole_A_tag": 25,
+  "green_lost_total": 25,
+  "event_records": [
+    {
+      "case": "ir01",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir01",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir01",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir01",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir01",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir01",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 4,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir02",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-C"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir03",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ir04",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh01",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh02",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh03",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "sh04",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr01",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-C"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr02",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr03",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "pr04",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-C"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld01",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld02",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld03",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "ld04",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa01",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-C"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa02",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 3,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa03",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "A-B-C",
+      "position_of_A": 1,
+      "valid": false,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "A-C-B",
+      "position_of_A": 1,
+      "valid": false,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "B-A-C",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "B-C-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "C-A-B",
+      "position_of_A": 2,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-C"
+      ],
+      "green_record_count_before": 1,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    },
+    {
+      "case": "fa04",
+      "order": "C-B-A",
+      "position_of_A": 3,
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-C"
+      ],
+      "green_record_count_before": 2,
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "teal_kept": true,
+      "rebuild_green": true,
+      "rebuild_blue_residual": false
+    }
+  ]
+}

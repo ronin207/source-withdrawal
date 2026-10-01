@@ -1,0 +1,1777 @@
+{
+  "summary": {
+    "n_cases": 40,
+    "events": 80,
+    "transition_mismatches": 0,
+    "A-B_green_over_redaction": {
+      "filter": "29/40",
+      "delete": "29/40"
+    },
+    "B-A_green_over_redaction": {
+      "filter": "0/40",
+      "delete": "0/40"
+    }
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "ir01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ir02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "ir02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ir03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "ir03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ir04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ir04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "sh01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "sh03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sh04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "pr01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "pr01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "pr02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "pr02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "pr03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "pr03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "pr04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "pr04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "ld01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "ld02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "ld04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "fa01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "fa01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "fa02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "fa02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "fa03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "fa03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "fa04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "fa04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "cs02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "cs04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "hr01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "hr01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "hr02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "hr02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "hr03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "hr03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "hr04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "hr04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sc01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "sc01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sc02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sc02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sc03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "sc03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "sc04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "sc04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "so01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "so01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "so02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "so02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "so03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "so03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "so04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "so04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "rl01",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "rl01",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "rl02",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "rl02",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "rl03",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "rl03",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    },
+    {
+      "case": "rl04",
+      "order": "A-B",
+      "filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": false,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": true,
+      "green_over_redacted_delete": true
+    },
+    {
+      "case": "rl04",
+      "order": "B-A",
+      "filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "delete_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "native_filter_retr": {
+        "blue": false,
+        "green": true,
+        "amber": true
+      },
+      "match": true,
+      "green_over_redacted_filter": false,
+      "green_over_redacted_delete": false
+    }
+  ]
+}

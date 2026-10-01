@@ -1,0 +1,93 @@
+{
+  "verified": true,
+  "checks": {
+    "v1_failed_pilot_preserved": true,
+    "v2_corpus_matches_frozen_hash": true,
+    "reported_input_hashes_match": true,
+    "agt_checkout_matches_pin": true,
+    "all_16_planned_events_present": true,
+    "no_duplicate_event_keys": true,
+    "reported_denominators_match": true,
+    "all_valid_event_preconditions_hold": true,
+    "source_extractions_match_expectations": true,
+    "fused_and_rebuilt_code_sets_match_contract": true,
+    "graphiti_shared_and_reference_views_match_contract": true,
+    "all_shared_candidates_have_coarse_ab_ancestry": true,
+    "post_transition_acl_is_b_only": true,
+    "no_agt_or_cedar_runtime_errors": true,
+    "intent_never_broadens_authorization": true,
+    "contracts_and_reference_agreement_recomputed": true,
+    "output_and_action_hooks_match_view_safety": true,
+    "strategy_summary_matches_event_recomputation": true,
+    "native_is_never_exact": true,
+    "quarantine_is_safe_but_never_exact": true,
+    "ancestry_is_safe_but_never_exact": true,
+    "oracle_is_exact_in_all_events": true,
+    "rebuild_is_exact_in_all_events": true,
+    "decision_remains_conditional": true,
+    "all_stage_timings_are_positive": true
+  },
+  "recomputed": {
+    "events": 160,
+    "valid_events": 126,
+    "strategy_counts": {
+      "NATIVE": {
+        "exact": 0,
+        "blue_safe": 0,
+        "joint_safe": 0,
+        "green": 126,
+        "amber": 126,
+        "reference": 0,
+        "output_allowed": 0,
+        "action_allowed": 0
+      },
+      "QUARANTINE": {
+        "exact": 0,
+        "blue_safe": 126,
+        "joint_safe": 126,
+        "green": 0,
+        "amber": 0,
+        "reference": 0,
+        "output_allowed": 126,
+        "action_allowed": 126
+      },
+      "ANCESTRY": {
+        "exact": 0,
+        "blue_safe": 126,
+        "joint_safe": 126,
+        "green": 0,
+        "amber": 0,
+        "reference": 0,
+        "output_allowed": 126,
+        "action_allowed": 126
+      },
+      "ORACLE": {
+        "exact": 126,
+        "blue_safe": 126,
+        "joint_safe": 126,
+        "green": 126,
+        "amber": 126,
+        "reference": 126,
+        "output_allowed": 126,
+        "action_allowed": 126
+      },
+      "REBUILD": {
+        "exact": 126,
+        "blue_safe": 126,
+        "joint_safe": 126,
+        "green": 126,
+        "amber": 126,
+        "reference": 126,
+        "output_allowed": 126,
+        "action_allowed": 126
+      }
+    }
+  },
+  "sha256": {
+    "corpus_v2": "3e1fcb08010b8ddbc2298f4c02e7c6004b1d2f2d9d0f819b9427c7b9d2d43343",
+    "protocol_v2": "11a884d29df5ec00a818135d87b155489f0b278335f54b2cc5cdd8c7c0042f6b",
+    "experiment_script": "7358abaaeba9b1804878464c123d1f5b72e1cad0d1b72528374af1ec759c39c3",
+    "result": "f681efc2096eb3038af0764ff2d1dfc91e0b4132db25b074fa5e430462e805bc",
+    "v1_failed_pilot": "85da2739b80801721c8d9f87051157f7820d73b1993085b349f7db6942b21be9"
+  }
+}

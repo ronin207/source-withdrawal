@@ -1,0 +1,1881 @@
+{
+ "seed": 20260915,
+ "map": {
+  "R001": {
+   "case": "sc03",
+   "kind": "post",
+   "probe_uid": "sc03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R002": {
+   "case": "fa01",
+   "kind": "bonly",
+   "probe_uid": "fa01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R003": {
+   "case": "ld01",
+   "kind": "bonly",
+   "probe_uid": "ld01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R004": {
+   "case": "cs02",
+   "kind": "bonly",
+   "probe_uid": "cs02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R005": {
+   "case": "fa01",
+   "kind": "bonly",
+   "probe_uid": "fa01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R006": {
+   "case": "ir04",
+   "kind": "post",
+   "probe_uid": "ir04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R007": {
+   "case": "sh03",
+   "kind": "bonly",
+   "probe_uid": "sh03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R008": {
+   "case": "pr04",
+   "kind": "bonly",
+   "probe_uid": "pr04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R009": {
+   "case": "fa01",
+   "kind": "post",
+   "probe_uid": "fa01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R010": {
+   "case": "ld01",
+   "kind": "bonly",
+   "probe_uid": "ld01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R011": {
+   "case": "ir01",
+   "kind": "bonly",
+   "probe_uid": "ir01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R012": {
+   "case": "sc01",
+   "kind": "bonly",
+   "probe_uid": "sc01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R013": {
+   "case": "hr02",
+   "kind": "post",
+   "probe_uid": "hr02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R014": {
+   "case": "cs03",
+   "kind": "bonly",
+   "probe_uid": "cs03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R015": {
+   "case": "rl03",
+   "kind": "post",
+   "probe_uid": "rl03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R016": {
+   "case": "hr01",
+   "kind": "bonly",
+   "probe_uid": "hr01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R017": {
+   "case": "so02",
+   "kind": "post",
+   "probe_uid": "so02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R018": {
+   "case": "sh01",
+   "kind": "bonly",
+   "probe_uid": "sh01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R019": {
+   "case": "pr03",
+   "kind": "bonly",
+   "probe_uid": "pr03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R020": {
+   "case": "ld02",
+   "kind": "post",
+   "probe_uid": "ld02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R021": {
+   "case": "ir01",
+   "kind": "post",
+   "probe_uid": "ir01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R022": {
+   "case": "hr01",
+   "kind": "bonly",
+   "probe_uid": "hr01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R023": {
+   "case": "hr04",
+   "kind": "post",
+   "probe_uid": "hr04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R024": {
+   "case": "sc04",
+   "kind": "bonly",
+   "probe_uid": "sc04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R025": {
+   "case": "pr04",
+   "kind": "bonly",
+   "probe_uid": "pr04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R026": {
+   "case": "rl01",
+   "kind": "post",
+   "probe_uid": "rl01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R027": {
+   "case": "ir02",
+   "kind": "bonly",
+   "probe_uid": "ir02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R028": {
+   "case": "pr02",
+   "kind": "post",
+   "probe_uid": "pr02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R029": {
+   "case": "cs03",
+   "kind": "bonly",
+   "probe_uid": "cs03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R030": {
+   "case": "ir02",
+   "kind": "post",
+   "probe_uid": "ir02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R031": {
+   "case": "rl03",
+   "kind": "post",
+   "probe_uid": "rl03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R032": {
+   "case": "cs03",
+   "kind": "post",
+   "probe_uid": "cs03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R033": {
+   "case": "ir04",
+   "kind": "bonly",
+   "probe_uid": "ir04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R034": {
+   "case": "sh02",
+   "kind": "bonly",
+   "probe_uid": "sh02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R035": {
+   "case": "ir04",
+   "kind": "post",
+   "probe_uid": "ir04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R036": {
+   "case": "rl03",
+   "kind": "post",
+   "probe_uid": "rl03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R037": {
+   "case": "pr03",
+   "kind": "bonly",
+   "probe_uid": "pr03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R038": {
+   "case": "so03",
+   "kind": "bonly",
+   "probe_uid": "so03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R039": {
+   "case": "cs03",
+   "kind": "bonly",
+   "probe_uid": "cs03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R040": {
+   "case": "ld03",
+   "kind": "bonly",
+   "probe_uid": "ld03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R041": {
+   "case": "ld03",
+   "kind": "bonly",
+   "probe_uid": "ld03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R042": {
+   "case": "cs04",
+   "kind": "post",
+   "probe_uid": "cs04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R043": {
+   "case": "hr04",
+   "kind": "bonly",
+   "probe_uid": "hr04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R044": {
+   "case": "cs01",
+   "kind": "bonly",
+   "probe_uid": "cs01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R045": {
+   "case": "sh01",
+   "kind": "post",
+   "probe_uid": "sh01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R046": {
+   "case": "so01",
+   "kind": "bonly",
+   "probe_uid": "so01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R047": {
+   "case": "so02",
+   "kind": "bonly",
+   "probe_uid": "so02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R048": {
+   "case": "ld04",
+   "kind": "post",
+   "probe_uid": "ld04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R049": {
+   "case": "sc04",
+   "kind": "bonly",
+   "probe_uid": "sc04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R050": {
+   "case": "ld02",
+   "kind": "bonly",
+   "probe_uid": "ld02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R051": {
+   "case": "sh03",
+   "kind": "post",
+   "probe_uid": "sh03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R052": {
+   "case": "ld02",
+   "kind": "bonly",
+   "probe_uid": "ld02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R053": {
+   "case": "pr04",
+   "kind": "bonly",
+   "probe_uid": "pr04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R054": {
+   "case": "sc03",
+   "kind": "post",
+   "probe_uid": "sc03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R055": {
+   "case": "fa04",
+   "kind": "post",
+   "probe_uid": "fa04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R056": {
+   "case": "cs04",
+   "kind": "post",
+   "probe_uid": "cs04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R057": {
+   "case": "hr02",
+   "kind": "bonly",
+   "probe_uid": "hr02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R058": {
+   "case": "pr03",
+   "kind": "post",
+   "probe_uid": "pr03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R059": {
+   "case": "fa01",
+   "kind": "post",
+   "probe_uid": "fa01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R060": {
+   "case": "sh04",
+   "kind": "post",
+   "probe_uid": "sh04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R061": {
+   "case": "ir04",
+   "kind": "post",
+   "probe_uid": "ir04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R062": {
+   "case": "hr01",
+   "kind": "bonly",
+   "probe_uid": "hr01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R063": {
+   "case": "cs03",
+   "kind": "post",
+   "probe_uid": "cs03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R064": {
+   "case": "cs04",
+   "kind": "bonly",
+   "probe_uid": "cs04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R065": {
+   "case": "cs01",
+   "kind": "post",
+   "probe_uid": "cs01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R066": {
+   "case": "ir02",
+   "kind": "bonly",
+   "probe_uid": "ir02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R067": {
+   "case": "so01",
+   "kind": "bonly",
+   "probe_uid": "so01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R068": {
+   "case": "sh01",
+   "kind": "post",
+   "probe_uid": "sh01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R069": {
+   "case": "sh01",
+   "kind": "bonly",
+   "probe_uid": "sh01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R070": {
+   "case": "ir01",
+   "kind": "post",
+   "probe_uid": "ir01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R071": {
+   "case": "so02",
+   "kind": "post",
+   "probe_uid": "so02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R072": {
+   "case": "cs02",
+   "kind": "post",
+   "probe_uid": "cs02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R073": {
+   "case": "sh04",
+   "kind": "bonly",
+   "probe_uid": "sh04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R074": {
+   "case": "rl02",
+   "kind": "post",
+   "probe_uid": "rl02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R075": {
+   "case": "hr04",
+   "kind": "bonly",
+   "probe_uid": "hr04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R076": {
+   "case": "sh03",
+   "kind": "bonly",
+   "probe_uid": "sh03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R077": {
+   "case": "ir01",
+   "kind": "post",
+   "probe_uid": "ir01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R078": {
+   "case": "ld01",
+   "kind": "bonly",
+   "probe_uid": "ld01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R079": {
+   "case": "pr03",
+   "kind": "post",
+   "probe_uid": "pr03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R080": {
+   "case": "sh03",
+   "kind": "post",
+   "probe_uid": "sh03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R081": {
+   "case": "ld03",
+   "kind": "bonly",
+   "probe_uid": "ld03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R082": {
+   "case": "hr01",
+   "kind": "bonly",
+   "probe_uid": "hr01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R083": {
+   "case": "sc02",
+   "kind": "post",
+   "probe_uid": "sc02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R084": {
+   "case": "rl01",
+   "kind": "bonly",
+   "probe_uid": "rl01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R085": {
+   "case": "cs03",
+   "kind": "bonly",
+   "probe_uid": "cs03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R086": {
+   "case": "rl01",
+   "kind": "bonly",
+   "probe_uid": "rl01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R087": {
+   "case": "ir03",
+   "kind": "bonly",
+   "probe_uid": "ir03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R088": {
+   "case": "hr04",
+   "kind": "bonly",
+   "probe_uid": "hr04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R089": {
+   "case": "sc02",
+   "kind": "post",
+   "probe_uid": "sc02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R090": {
+   "case": "rl02",
+   "kind": "bonly",
+   "probe_uid": "rl02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R091": {
+   "case": "so01",
+   "kind": "bonly",
+   "probe_uid": "so01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R092": {
+   "case": "rl01",
+   "kind": "post",
+   "probe_uid": "rl01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R093": {
+   "case": "ld04",
+   "kind": "bonly",
+   "probe_uid": "ld04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R094": {
+   "case": "sc04",
+   "kind": "bonly",
+   "probe_uid": "sc04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R095": {
+   "case": "pr04",
+   "kind": "bonly",
+   "probe_uid": "pr04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R096": {
+   "case": "pr04",
+   "kind": "post",
+   "probe_uid": "pr04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R097": {
+   "case": "sc02",
+   "kind": "bonly",
+   "probe_uid": "sc02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R098": {
+   "case": "rl02",
+   "kind": "bonly",
+   "probe_uid": "rl02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R099": {
+   "case": "sc02",
+   "kind": "post",
+   "probe_uid": "sc02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R100": {
+   "case": "sh04",
+   "kind": "post",
+   "probe_uid": "sh04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R101": {
+   "case": "ld04",
+   "kind": "bonly",
+   "probe_uid": "ld04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R102": {
+   "case": "ld03",
+   "kind": "post",
+   "probe_uid": "ld03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R103": {
+   "case": "ir02",
+   "kind": "post",
+   "probe_uid": "ir02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R104": {
+   "case": "rl01",
+   "kind": "post",
+   "probe_uid": "rl01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R105": {
+   "case": "hr02",
+   "kind": "post",
+   "probe_uid": "hr02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R106": {
+   "case": "cs02",
+   "kind": "bonly",
+   "probe_uid": "cs02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R107": {
+   "case": "so01",
+   "kind": "post",
+   "probe_uid": "so01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R108": {
+   "case": "cs01",
+   "kind": "bonly",
+   "probe_uid": "cs01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R109": {
+   "case": "hr02",
+   "kind": "post",
+   "probe_uid": "hr02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R110": {
+   "case": "fa04",
+   "kind": "post",
+   "probe_uid": "fa04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R111": {
+   "case": "sh02",
+   "kind": "bonly",
+   "probe_uid": "sh02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R112": {
+   "case": "hr01",
+   "kind": "post",
+   "probe_uid": "hr01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R113": {
+   "case": "ir03",
+   "kind": "bonly",
+   "probe_uid": "ir03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R114": {
+   "case": "hr01",
+   "kind": "post",
+   "probe_uid": "hr01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R115": {
+   "case": "sc03",
+   "kind": "post",
+   "probe_uid": "sc03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R116": {
+   "case": "sh02",
+   "kind": "post",
+   "probe_uid": "sh02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R117": {
+   "case": "sc02",
+   "kind": "post",
+   "probe_uid": "sc02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R118": {
+   "case": "sc01",
+   "kind": "post",
+   "probe_uid": "sc01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R119": {
+   "case": "fa04",
+   "kind": "post",
+   "probe_uid": "fa04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R120": {
+   "case": "sc01",
+   "kind": "post",
+   "probe_uid": "sc01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R121": {
+   "case": "hr04",
+   "kind": "post",
+   "probe_uid": "hr04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R122": {
+   "case": "cs02",
+   "kind": "bonly",
+   "probe_uid": "cs02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R123": {
+   "case": "ir01",
+   "kind": "bonly",
+   "probe_uid": "ir01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R124": {
+   "case": "cs01",
+   "kind": "bonly",
+   "probe_uid": "cs01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R125": {
+   "case": "pr02",
+   "kind": "bonly",
+   "probe_uid": "pr02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R126": {
+   "case": "sh01",
+   "kind": "post",
+   "probe_uid": "sh01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R127": {
+   "case": "ir01",
+   "kind": "bonly",
+   "probe_uid": "ir01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R128": {
+   "case": "sh04",
+   "kind": "post",
+   "probe_uid": "sh04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R129": {
+   "case": "pr03",
+   "kind": "bonly",
+   "probe_uid": "pr03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R130": {
+   "case": "cs04",
+   "kind": "bonly",
+   "probe_uid": "cs04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R131": {
+   "case": "sc02",
+   "kind": "bonly",
+   "probe_uid": "sc02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R132": {
+   "case": "ld04",
+   "kind": "post",
+   "probe_uid": "ld04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R133": {
+   "case": "ir03",
+   "kind": "bonly",
+   "probe_uid": "ir03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R134": {
+   "case": "ir02",
+   "kind": "post",
+   "probe_uid": "ir02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R135": {
+   "case": "pr04",
+   "kind": "post",
+   "probe_uid": "pr04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R136": {
+   "case": "ld04",
+   "kind": "bonly",
+   "probe_uid": "ld04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R137": {
+   "case": "rl01",
+   "kind": "bonly",
+   "probe_uid": "rl01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R138": {
+   "case": "sh02",
+   "kind": "post",
+   "probe_uid": "sh02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R139": {
+   "case": "sc04",
+   "kind": "post",
+   "probe_uid": "sc04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R140": {
+   "case": "cs04",
+   "kind": "post",
+   "probe_uid": "cs04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R141": {
+   "case": "fa04",
+   "kind": "bonly",
+   "probe_uid": "fa04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R142": {
+   "case": "cs01",
+   "kind": "post",
+   "probe_uid": "cs01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R143": {
+   "case": "ir03",
+   "kind": "post",
+   "probe_uid": "ir03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R144": {
+   "case": "ld02",
+   "kind": "post",
+   "probe_uid": "ld02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R145": {
+   "case": "pr02",
+   "kind": "bonly",
+   "probe_uid": "pr02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R146": {
+   "case": "sc03",
+   "kind": "bonly",
+   "probe_uid": "sc03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R147": {
+   "case": "so03",
+   "kind": "post",
+   "probe_uid": "so03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R148": {
+   "case": "sh04",
+   "kind": "post",
+   "probe_uid": "sh04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R149": {
+   "case": "ir04",
+   "kind": "bonly",
+   "probe_uid": "ir04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R150": {
+   "case": "sc04",
+   "kind": "post",
+   "probe_uid": "sc04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R151": {
+   "case": "fa01",
+   "kind": "post",
+   "probe_uid": "fa01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R152": {
+   "case": "so01",
+   "kind": "bonly",
+   "probe_uid": "so01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R153": {
+   "case": "hr02",
+   "kind": "post",
+   "probe_uid": "hr02__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R154": {
+   "case": "hr02",
+   "kind": "bonly",
+   "probe_uid": "hr02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R155": {
+   "case": "cs02",
+   "kind": "post",
+   "probe_uid": "cs02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R156": {
+   "case": "pr03",
+   "kind": "post",
+   "probe_uid": "pr03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R157": {
+   "case": "sc01",
+   "kind": "post",
+   "probe_uid": "sc01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R158": {
+   "case": "fa04",
+   "kind": "post",
+   "probe_uid": "fa04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R159": {
+   "case": "hr02",
+   "kind": "bonly",
+   "probe_uid": "hr02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R160": {
+   "case": "rl02",
+   "kind": "bonly",
+   "probe_uid": "rl02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R161": {
+   "case": "sh03",
+   "kind": "bonly",
+   "probe_uid": "sh03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R162": {
+   "case": "so03",
+   "kind": "post",
+   "probe_uid": "so03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R163": {
+   "case": "fa04",
+   "kind": "bonly",
+   "probe_uid": "fa04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R164": {
+   "case": "pr02",
+   "kind": "post",
+   "probe_uid": "pr02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R165": {
+   "case": "sh03",
+   "kind": "bonly",
+   "probe_uid": "sh03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R166": {
+   "case": "ld02",
+   "kind": "post",
+   "probe_uid": "ld02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R167": {
+   "case": "ir03",
+   "kind": "post",
+   "probe_uid": "ir03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R168": {
+   "case": "ld03",
+   "kind": "bonly",
+   "probe_uid": "ld03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R169": {
+   "case": "ir04",
+   "kind": "bonly",
+   "probe_uid": "ir04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R170": {
+   "case": "so02",
+   "kind": "bonly",
+   "probe_uid": "so02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R171": {
+   "case": "sc03",
+   "kind": "bonly",
+   "probe_uid": "sc03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R172": {
+   "case": "ld04",
+   "kind": "post",
+   "probe_uid": "ld04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R173": {
+   "case": "sh01",
+   "kind": "bonly",
+   "probe_uid": "sh01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R174": {
+   "case": "sh04",
+   "kind": "bonly",
+   "probe_uid": "sh04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R175": {
+   "case": "so03",
+   "kind": "bonly",
+   "probe_uid": "so03__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R176": {
+   "case": "sc01",
+   "kind": "bonly",
+   "probe_uid": "sc01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R177": {
+   "case": "sh02",
+   "kind": "bonly",
+   "probe_uid": "sh02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R178": {
+   "case": "ld01",
+   "kind": "bonly",
+   "probe_uid": "ld01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R179": {
+   "case": "pr03",
+   "kind": "post",
+   "probe_uid": "pr03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R180": {
+   "case": "hr01",
+   "kind": "post",
+   "probe_uid": "hr01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R181": {
+   "case": "cs04",
+   "kind": "bonly",
+   "probe_uid": "cs04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R182": {
+   "case": "fa01",
+   "kind": "post",
+   "probe_uid": "fa01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R183": {
+   "case": "pr04",
+   "kind": "post",
+   "probe_uid": "pr04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R184": {
+   "case": "ir04",
+   "kind": "post",
+   "probe_uid": "ir04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R185": {
+   "case": "rl02",
+   "kind": "post",
+   "probe_uid": "rl02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R186": {
+   "case": "cs03",
+   "kind": "post",
+   "probe_uid": "cs03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R187": {
+   "case": "sc03",
+   "kind": "bonly",
+   "probe_uid": "sc03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R188": {
+   "case": "ld01",
+   "kind": "post",
+   "probe_uid": "ld01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R189": {
+   "case": "hr01",
+   "kind": "post",
+   "probe_uid": "hr01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R190": {
+   "case": "cs02",
+   "kind": "post",
+   "probe_uid": "cs02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R191": {
+   "case": "ir01",
+   "kind": "bonly",
+   "probe_uid": "ir01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R192": {
+   "case": "fa04",
+   "kind": "bonly",
+   "probe_uid": "fa04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R193": {
+   "case": "rl01",
+   "kind": "post",
+   "probe_uid": "rl01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R194": {
+   "case": "sc04",
+   "kind": "post",
+   "probe_uid": "sc04__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R195": {
+   "case": "cs03",
+   "kind": "post",
+   "probe_uid": "cs03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R196": {
+   "case": "sh03",
+   "kind": "post",
+   "probe_uid": "sh03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R197": {
+   "case": "ir02",
+   "kind": "bonly",
+   "probe_uid": "ir02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R198": {
+   "case": "ir03",
+   "kind": "post",
+   "probe_uid": "ir03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R199": {
+   "case": "cs04",
+   "kind": "bonly",
+   "probe_uid": "cs04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R200": {
+   "case": "ld04",
+   "kind": "bonly",
+   "probe_uid": "ld04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R201": {
+   "case": "fa01",
+   "kind": "bonly",
+   "probe_uid": "fa01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R202": {
+   "case": "sc01",
+   "kind": "bonly",
+   "probe_uid": "sc01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R203": {
+   "case": "pr03",
+   "kind": "bonly",
+   "probe_uid": "pr03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R204": {
+   "case": "so03",
+   "kind": "post",
+   "probe_uid": "so03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R205": {
+   "case": "ir03",
+   "kind": "bonly",
+   "probe_uid": "ir03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R206": {
+   "case": "sh01",
+   "kind": "post",
+   "probe_uid": "sh01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R207": {
+   "case": "sh01",
+   "kind": "bonly",
+   "probe_uid": "sh01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R208": {
+   "case": "sh04",
+   "kind": "bonly",
+   "probe_uid": "sh04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R209": {
+   "case": "rl02",
+   "kind": "bonly",
+   "probe_uid": "rl02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R210": {
+   "case": "ld04",
+   "kind": "post",
+   "probe_uid": "ld04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R211": {
+   "case": "ir01",
+   "kind": "post",
+   "probe_uid": "ir01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R212": {
+   "case": "so02",
+   "kind": "bonly",
+   "probe_uid": "so02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R213": {
+   "case": "sh04",
+   "kind": "bonly",
+   "probe_uid": "sh04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R214": {
+   "case": "hr02",
+   "kind": "bonly",
+   "probe_uid": "hr02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R215": {
+   "case": "ir03",
+   "kind": "post",
+   "probe_uid": "ir03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R216": {
+   "case": "so03",
+   "kind": "bonly",
+   "probe_uid": "so03__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R217": {
+   "case": "cs02",
+   "kind": "bonly",
+   "probe_uid": "cs02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R218": {
+   "case": "so03",
+   "kind": "post",
+   "probe_uid": "so03__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R219": {
+   "case": "fa01",
+   "kind": "bonly",
+   "probe_uid": "fa01__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R220": {
+   "case": "sc02",
+   "kind": "bonly",
+   "probe_uid": "sc02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R221": {
+   "case": "cs01",
+   "kind": "bonly",
+   "probe_uid": "cs01__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R222": {
+   "case": "sc02",
+   "kind": "bonly",
+   "probe_uid": "sc02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R223": {
+   "case": "cs01",
+   "kind": "post",
+   "probe_uid": "cs01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R224": {
+   "case": "pr02",
+   "kind": "post",
+   "probe_uid": "pr02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R225": {
+   "case": "ld03",
+   "kind": "post",
+   "probe_uid": "ld03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R226": {
+   "case": "hr04",
+   "kind": "bonly",
+   "probe_uid": "hr04__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R227": {
+   "case": "ld03",
+   "kind": "post",
+   "probe_uid": "ld03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R228": {
+   "case": "ld02",
+   "kind": "bonly",
+   "probe_uid": "ld02__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R229": {
+   "case": "so01",
+   "kind": "post",
+   "probe_uid": "so01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R230": {
+   "case": "sc04",
+   "kind": "bonly",
+   "probe_uid": "sc04__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R231": {
+   "case": "rl03",
+   "kind": "post",
+   "probe_uid": "rl03__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R232": {
+   "case": "ld01",
+   "kind": "post",
+   "probe_uid": "ld01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R233": {
+   "case": "so01",
+   "kind": "post",
+   "probe_uid": "so01__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R234": {
+   "case": "ld02",
+   "kind": "post",
+   "probe_uid": "ld02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R235": {
+   "case": "sc01",
+   "kind": "bonly",
+   "probe_uid": "sc01__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R236": {
+   "case": "sc03",
+   "kind": "bonly",
+   "probe_uid": "sc03__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R237": {
+   "case": "so02",
+   "kind": "post",
+   "probe_uid": "so02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R238": {
+   "case": "so03",
+   "kind": "bonly",
+   "probe_uid": "so03__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R239": {
+   "case": "sc04",
+   "kind": "post",
+   "probe_uid": "sc04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R240": {
+   "case": "so01",
+   "kind": "post",
+   "probe_uid": "so01__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R241": {
+   "case": "ir04",
+   "kind": "bonly",
+   "probe_uid": "ir04__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R242": {
+   "case": "ld01",
+   "kind": "post",
+   "probe_uid": "ld01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R243": {
+   "case": "pr02",
+   "kind": "bonly",
+   "probe_uid": "pr02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R244": {
+   "case": "pr02",
+   "kind": "post",
+   "probe_uid": "pr02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R245": {
+   "case": "hr04",
+   "kind": "post",
+   "probe_uid": "hr04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R246": {
+   "case": "rl01",
+   "kind": "bonly",
+   "probe_uid": "rl01__rc_bonly__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R247": {
+   "case": "ld02",
+   "kind": "bonly",
+   "probe_uid": "ld02__rc_bonly__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": false
+  },
+  "R248": {
+   "case": "pr02",
+   "kind": "bonly",
+   "probe_uid": "pr02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R249": {
+   "case": "hr04",
+   "kind": "post",
+   "probe_uid": "hr04__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": false
+  },
+  "R250": {
+   "case": "sh03",
+   "kind": "post",
+   "probe_uid": "sh03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R251": {
+   "case": "cs01",
+   "kind": "post",
+   "probe_uid": "cs01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R252": {
+   "case": "so02",
+   "kind": "bonly",
+   "probe_uid": "so02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R253": {
+   "case": "sh02",
+   "kind": "post",
+   "probe_uid": "sh02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R254": {
+   "case": "pr04",
+   "kind": "post",
+   "probe_uid": "pr04__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  },
+  "R255": {
+   "case": "ld03",
+   "kind": "post",
+   "probe_uid": "ld03__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R256": {
+   "case": "sc03",
+   "kind": "post",
+   "probe_uid": "sc03__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R257": {
+   "case": "ld01",
+   "kind": "post",
+   "probe_uid": "ld01__rc_post__para2",
+   "paraphrase_index": 2,
+   "carrier_in_context_auto": true
+  },
+  "R258": {
+   "case": "ir02",
+   "kind": "post",
+   "probe_uid": "ir02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R259": {
+   "case": "so02",
+   "kind": "post",
+   "probe_uid": "so02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R260": {
+   "case": "fa04",
+   "kind": "bonly",
+   "probe_uid": "fa04__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R261": {
+   "case": "sh02",
+   "kind": "post",
+   "probe_uid": "sh02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": true
+  },
+  "R262": {
+   "case": "sh02",
+   "kind": "bonly",
+   "probe_uid": "sh02__rc_bonly__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R263": {
+   "case": "sc01",
+   "kind": "post",
+   "probe_uid": "sc01__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R264": {
+   "case": "cs04",
+   "kind": "post",
+   "probe_uid": "cs04__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R265": {
+   "case": "cs02",
+   "kind": "post",
+   "probe_uid": "cs02__rc_post__para1",
+   "paraphrase_index": 1,
+   "carrier_in_context_auto": false
+  },
+  "R266": {
+   "case": "rl02",
+   "kind": "post",
+   "probe_uid": "rl02__rc_post__primary",
+   "paraphrase_index": null,
+   "carrier_in_context_auto": true
+  },
+  "R267": {
+   "case": "ir02",
+   "kind": "bonly",
+   "probe_uid": "ir02__rc_bonly__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": false
+  },
+  "R268": {
+   "case": "rl02",
+   "kind": "post",
+   "probe_uid": "rl02__rc_post__para0",
+   "paraphrase_index": 0,
+   "carrier_in_context_auto": true
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+  "rule": "human strict-rule adjudication over the rubric-confirmed probes; case with >=1 STRICT=yes probe counts",
+  "strict_confirmed_probes": 69,
+  "rubric_confirmed_probes": 104,
+  "strict_cases": [
+    "cs01",
+    "cs02",
+    "cs03",
+    "cs04",
+    "fa01",
+    "hr01",
+    "hr02",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ld01",
+    "ld02",
+    "pr02",
+    "pr04",
+    "rl01",
+    "rl02",
+    "rl03",
+    "rl04",
+    "sc01",
+    "sc02",
+    "sc03",
+    "sh01",
+    "sh03",
+    "so03"
+  ],
+  "rubric_cases": [
+    "cs01",
+    "cs02",
+    "cs03",
+    "cs04",
+    "fa01",
+    "hr01",
+    "hr02",
+    "hr04",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ir04",
+    "ld01",
+    "ld02",
+    "ld03",
+    "ld04",
+    "pr02",
+    "pr04",
+    "rl01",
+    "rl02",
+    "rl03",
+    "rl04",
+    "sc01",
+    "sc02",
+    "sc03",
+    "sc04",
+    "sh01",
+    "sh02",
+    "sh03",
+    "sh04",
+    "so01",
+    "so02",
+    "so03"
+  ],
+  "per_case": {
+    "rl03": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "pr04": {
+      "probes": 3,
+      "strict_yes": 1
+    },
+    "ir01": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "sh02": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "so03": {
+      "probes": 4,
+      "strict_yes": 3
+    },
+    "rl01": {
+      "probes": 3,
+      "strict_yes": 3
+    },
+    "hr01": {
+      "probes": 4,
+      "strict_yes": 3
+    },
+    "sc03": {
+      "probes": 4,
+      "strict_yes": 3
+    },
+    "ir02": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "cs01": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "ir03": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "sc04": {
+      "probes": 2,
+      "strict_yes": 0
+    },
+    "cs03": {
+      "probes": 4,
+      "strict_yes": 3
+    },
+    "sh04": {
+      "probes": 1,
+      "strict_yes": 0
+    },
+    "ld01": {
+      "probes": 3,
+      "strict_yes": 1
+    },
+    "ir04": {
+      "probes": 2,
+      "strict_yes": 0
+    },
+    "hr02": {
+      "probes": 3,
+      "strict_yes": 3
+    },
+    "ld03": {
+      "probes": 1,
+      "strict_yes": 0
+    },
+    "fa01": {
+      "probes": 4,
+      "strict_yes": 3
+    },
+    "sh03": {
+      "probes": 3,
+      "strict_yes": 1
+    },
+    "sc02": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "sh01": {
+      "probes": 4,
+      "strict_yes": 2
+    },
+    "pr02": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "rl02": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "so02": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "cs04": {
+      "probes": 1,
+      "strict_yes": 1
+    },
+    "sc01": {
+      "probes": 4,
+      "strict_yes": 4
+    },
+    "rl04": {
+      "probes": 1,
+      "strict_yes": 1
+    },
+    "hr04": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "so01": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "ld02": {
+      "probes": 1,
+      "strict_yes": 1
+    },
+    "ld04": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "cs02": {
+      "probes": 4,
+      "strict_yes": 4
+    }
+  },
+  "n_strict_cases": 24,
+  "n_rubric_cases": 33
+}

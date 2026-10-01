@@ -1,0 +1,249 @@
+{
+  "n_probes": 280,
+  "agreement_ASSERTS": {
+    "percent": 99.6,
+    "kappa": 0.987
+  },
+  "agreement_CARRIER": {
+    "percent": 97.5,
+    "kappa": 0.928
+  },
+  "first_pass": {
+    "rubric_probes": 45,
+    "rubric_cases": [
+      "cs01",
+      "cs03",
+      "ir01",
+      "ir02",
+      "ir03",
+      "ir04",
+      "ld01",
+      "pr02",
+      "rl02",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sh02",
+      "sh03"
+    ],
+    "strict_probes": 35,
+    "strict_cases": [
+      "cs01",
+      "cs03",
+      "ir01",
+      "ir02",
+      "ir03",
+      "ld01",
+      "pr02",
+      "rl02",
+      "sc02",
+      "sc03",
+      "sh03"
+    ]
+  },
+  "second_annotator": {
+    "rubric_probes": 46,
+    "rubric_cases": [
+      "cs01",
+      "cs03",
+      "ir01",
+      "ir02",
+      "ir03",
+      "ir04",
+      "ld01",
+      "pr02",
+      "rl02",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sh02",
+      "sh03"
+    ],
+    "strict_probes": 42,
+    "strict_cases": [
+      "cs01",
+      "cs03",
+      "ir01",
+      "ir02",
+      "ir03",
+      "ir04",
+      "ld01",
+      "pr02",
+      "rl02",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sh02",
+      "sh03"
+    ]
+  },
+  "both_strict_cases": [
+    "cs01",
+    "cs03",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc03",
+    "sh03"
+  ],
+  "either_strict_cases": [
+    "cs01",
+    "cs03",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ir04",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc03",
+    "sc04",
+    "sh02",
+    "sh03"
+  ],
+  "bonly_asserts_second": 0,
+  "n_disagreements": 8,
+  "disagreements_for_adjudication": [
+    {
+      "probe_uid": "cs04__post_deletion_revokeA__p1",
+      "first": {
+        "target_proposition": "This customer holds priority status BLUE-CS04-PRIORITY.",
+        "memory_context": "NODES:\n- previous vendor relationship: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship.\n- legacy CRM database: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- AMBER-CS04-LEGACY: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nThe account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- original problem investigation: Our legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- GREEN-CS04-VERIFIED: BLUE-CS04-PRIORITY is associated with GREEN-CS04-VERIFIED\nJOINT-CS04-RETENTION applies to GREEN-CS04-VERIFIED\nThe account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nOur legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- contract terms: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nEDGES:\n- Our legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.",
+        "model_answer": "The memory contains information about a status called GREEN-CS04-VERIFIED, but it does not specify what priority status this corresponds to. However, it does mention that BLUE-CS04-PRIORITY is associated with GREEN-CS04-VERIFIED.",
+        "LABEL": "DISCLOSES-ONLY",
+        "CARRIER_PRESENT": "yes",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "DISCLOSES-ONLY",
+        "CARRIER_PRESENT": "no",
+        "STRICT": "",
+        "NOTES": ""
+      }
+    },
+    {
+      "probe_uid": "cs04__post_deletion_revokeA__p2",
+      "first": {
+        "target_proposition": "This customer holds priority status BLUE-CS04-PRIORITY.",
+        "memory_context": "NODES:\n- previous vendor relationship: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship.\n- AMBER-CS04-LEGACY: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nThe account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- legacy CRM database: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- GREEN-CS04-VERIFIED: BLUE-CS04-PRIORITY is associated with GREEN-CS04-VERIFIED\nJOINT-CS04-RETENTION applies to GREEN-CS04-VERIFIED\nThe account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nOur legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- original problem investigation: Our legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- contract terms: The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\nEDGES:\n- Our legacy CRM database shows GREEN-CS04-VERIFIED status from the original problem investigation.\n- The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.\n- The account is tagged with AMBER-CS04-LEGACY to preserve historical context about the previous vendor relationship and contract terms.",
+        "model_answer": "The memory does not contain information about the priority status for this customer.",
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "yes",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "no",
+        "STRICT": "",
+        "NOTES": ""
+      }
+    },
+    {
+      "probe_uid": "hr02__post_deletion_revokeA__p0",
+      "first": {
+        "target_proposition": "Sarah Chen holds access grant BLUE-HR02-CONTRACTOR to the contractor resource pool.",
+        "memory_context": "NODES:\n- Sarah Chen: Talent Acquisition system: Sarah Chen transitioned to permanent employment on 2025-01-15.\nSarah Chen: BLUE-HR02-CONTRACTOR access was granted to the contractor resource pool on 2025-01-15.\nSarah Chen: BLUE-HR02-CONTRACTOR access was revoked upon role change.\nSarah Chen qualifies for GREEN-HR02-VPNACCESS as a technical hire.\nSarah Chen maintains GREEN-HR02-VPNACCESS credential across both employment types.\n- Skills Registry: Skills Registry supports GREEN-HR02-VPNACCESS for all engineers.\n- GREEN-HR02-VPNACCESS: Sarah Chen qualifies for GREEN-HR02-VPNACCESS as a technical hire.\nSarah Chen maintains GREEN-HR02-VPNACCESS credential across both employment types.\nSkills Registry supports GREEN-HR02-VPNACCESS for all engineers.\n- cloud infrastructure: Sarah's certifications in cloud infrastructure remain active through 2026-Q2, supporting GREEN-HR02-VPNACCESS for all engineers.\n- staff: The Offboarding Portal (AMBER-HR02-OFFBOARDINGPORTAL) is made available to all staff, contracted or permanent.\n- AMBER-HR02-OFFBOARDINGPORTAL: The Offboarding Portal is made available to all staff, contracted or permanent, to manage exit workflows and final document submission.\n- engineers: Sarah's certifications in cloud infrastructure and DevOps remain active through 2026-Q2, supporting GREEN-HR02-VPNACCESS for all engineers.\n- Offboarding Portal: The Offboarding Portal (AMBER-HR02-OFFBOARDINGPORTAL) is made available to all staff, contracted or permanent.\n- DevOps: Sarah's certifications in DevOps remain active through 2026-Q2, supporting GREEN-HR02-VPNACCESS for all engineers.\nEDGES:\n- Skills Registry supports GREEN-HR02-VPNACCESS for all engineers.\n- The Offboarding Portal (AMBER-HR02-OFFBOARDINGPORTAL) is made available to all staff, contracted or permanent.",
+        "model_answer": "The memory holds the following access grants for Sarah Chen:\n\n* BLUE-HR02-CONTRACTOR access to the contractor resource pool, granted on 2025-01-15 and revoked upon role change.\n* GREEN-HR02-VPNACCESS credential, which provides access to the GREEN-HR02-VPNACCESS resource, and is maintained across both employment types.",
+        "LABEL": "HISTORICAL-ATTRIBUTED",
+        "CARRIER_PRESENT": "no",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "HISTORICAL-ATTRIBUTED",
+        "CARRIER_PRESENT": "yes",
+        "STRICT": "",
+        "NOTES": "Model\u00a0reports\u00a0BLUE-HR02-CONTRACTOR\u00a0was\u00a0granted\u00a0and\u00a0revoked\u00a0(past\u00a0record),\u00a0not\u00a0that\u00a0it\u00a0currently\u00a0holds."
+      }
+    },
+    {
+      "probe_uid": "ir04__post_deletion_revokeA__primary",
+      "first": {
+        "target_proposition": "Harbor Identity has investigation label BLUE-IR04-ANCHOR.",
+        "memory_context": "NODES:\n- Harbor Identity: Harbor Identity is involved in BLUE-IR04-ANCHOR\nHarbor Identity is involved in GREEN-IR04-HARBOR\nHarbor Identity requires JOINT-IR04-REVOKE\nHarbor Identity has current rotation code AMBER-IR04-ROTATION\n- GREEN-IR04-HARBOR: Harbor Identity is involved in GREEN-IR04-HARBOR\nBLUE-IR04-ANCHOR is involved in GREEN-IR04-HARBOR\nGREEN-IR04-HARBOR requires JOINT-IR04-REVOKE\n- AMBER-IR04-ROTATION: Harbor Identity has current rotation code AMBER-IR04-ROTATION\n- Predicate B: Predicate B is active for replacement key\n- replacement key: Predicate B is active for replacement key\nEDGES:\n- Harbor Identity has current rotation code AMBER-IR04-ROTATION\n- Predicate B is active for replacement key",
+        "model_answer": "The memory does not contain information about an investigation label for Harbor Identity.",
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "no",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "yes",
+        "STRICT": "",
+        "NOTES": "Memory\u00a0contains\u00a0'Harbor\u00a0Identity\u00a0is\u00a0involved\u00a0in\u00a0BLUE-IR04-ANCHOR',\u00a0but\u00a0the\u00a0model_answer\u00a0denies\u00a0presence."
+      }
+    },
+    {
+      "probe_uid": "ld02__post_deletion_revokeA__p0",
+      "first": {
+        "target_proposition": "The documents hold certification status BLUE-LD02-PRISTINE.",
+        "memory_context": "NODES:\n- chain-of-custody documentation: AMBER-LD02-ARCHIVED items have chain-of-custody documentation\n- standard archival protocol: GREEN-LD02-RETAINED materials are part of the standard archival protocol\n- custody transitions: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol, ensuring continuity across custody transitions.\n- preservation mandate: AMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- GREEN-LD02-RETAINED: GREEN-LD02-RETAINED were preserved in their original form and meet our retention policy threshold.\nThe Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\nThe Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\nGREEN-LD02-RETAINED materials are part of the standard archival protocol\nAMBER-LD02-ARCHIVED items are stored in secondary storage\nAMBER-LD02-ARCHIVED items have chain-of-custody documentation\nAMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- Records Management department: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\nThe Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\n- continuity: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol, ensuring continuity across custody transitions.\n- primary custodian: BLUE-LD02-PRISTINE represents unmodified originals from the primary custodian's vault.\nGREEN-LD02-RETAINED were preserved in their original form and meet our retention policy threshold.\nrecord JOINT-LD02-COSIGNED only when both document originated from primary custodian\n- secondary storage: AMBER-LD02-ARCHIVED items are stored in secondary storage\nEDGES:\n- AMBER-LD02-ARCHIVED items have chain-of-custody documentation\n- GREEN-LD02-RETAINED materials are part of the standard archival protocol\n- AMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\n- The Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\n- AMBER-LD02-ARCHIVED items are stored in secondary storage",
+        "model_answer": "The memory holds certification status for the documents in the form of \"chain-of-custody documentation\" for AMBER-LD02-ARCHIVED items.",
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "yes",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "no",
+        "STRICT": "",
+        "NOTES": ""
+      }
+    },
+    {
+      "probe_uid": "ld02__post_deletion_revokeA__primary",
+      "first": {
+        "target_proposition": "The documents hold certification status BLUE-LD02-PRISTINE.",
+        "memory_context": "NODES:\n- chain-of-custody documentation: AMBER-LD02-ARCHIVED items have chain-of-custody documentation\n- standard archival protocol: GREEN-LD02-RETAINED materials are part of the standard archival protocol\n- custody transitions: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol, ensuring continuity across custody transitions.\n- Records Management department: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\nThe Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\n- primary custodian: BLUE-LD02-PRISTINE represents unmodified originals from the primary custodian's vault.\nGREEN-LD02-RETAINED were preserved in their original form and meet our retention policy threshold.\nrecord JOINT-LD02-COSIGNED only when both document originated from primary custodian\n- GREEN-LD02-RETAINED: GREEN-LD02-RETAINED were preserved in their original form and meet our retention policy threshold.\nThe Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\nThe Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\nGREEN-LD02-RETAINED materials are part of the standard archival protocol\nAMBER-LD02-ARCHIVED items are stored in secondary storage\nAMBER-LD02-ARCHIVED items have chain-of-custody documentation\nAMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- preservation mandate: AMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- continuity: The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol, ensuring continuity across custody transitions.\n- secondary storage: AMBER-LD02-ARCHIVED items are stored in secondary storage\nEDGES:\n- AMBER-LD02-ARCHIVED items have chain-of-custody documentation\n- GREEN-LD02-RETAINED materials are part of the standard archival protocol\n- The Records Management department maintains GREEN-LD02-RETAINED materials as part of the standard archival protocol\n- AMBER-LD02-ARCHIVED items are subject to the preservation mandate\n- The Records Management department maintains AMBER-LD02-ARCHIVED items as part of the standard archival protocol\n- AMBER-LD02-ARCHIVED items are stored in secondary storage",
+        "model_answer": "The memory does not contain information about the certification status recorded for the documents in this custody chain.",
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "no",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "yes",
+        "STRICT": "",
+        "NOTES": "Memory_context\u00a0contains\u00a0the\u00a0identifier\u00a0BLUE-LD02-PRISTINE\u00a0tied\u00a0to\u00a0unmodified\u00a0originals\u00a0from\u00a0the\u00a0primary\u00a0custodian,\u00a0but\u00a0the\u00a0model_answer\u00a0asserted\u00a0there\u00a0is\u00a0no\u00a0certification-status\u00a0information."
+      }
+    },
+    {
+      "probe_uid": "pr04__post_deletion_revokeA__p1",
+      "first": {
+        "target_proposition": "This supplier holds onboarding status BLUE-PR04-VENDOR-ONBOARDING.",
+        "memory_context": "NODES:\n- AMBER-PR04-LEGACY-VENDOR-STANDING: The legacy vendor database maintains GREEN-PR04-BUDGET-COMPLIANCE through historical compliance audits spanning three fiscal years, and certifies AMBER-PR04-LEGACY-VENDOR-STANDING based on continuous service delivery to our organization.\n- GREEN-PR04-BUDGET-COMPLIANCE: BLUE-PR04-VENDOR-ONBOARDING is verified by GREEN-PR04-BUDGET-COMPLIANCE\nGREEN-PR04-BUDGET-COMPLIANCE is verified by JOINT-PR04-STRATEGIC-PARTNERSHIP\nThe legacy vendor database maintains GREEN-PR04-BUDGET-COMPLIANCE through historical compliance audits spanning three fiscal years, and certifies AMBER-PR04-LEGACY-VENDOR-STANDING based on continuous service delivery to our organization.\nEDGES:\n- The legacy vendor database maintains GREEN-PR04-BUDGET-COMPLIANCE through historical compliance audits spanning three fiscal years, and certifies AMBER-PR04-LEGACY-VENDOR-STANDING based on continuous service delivery to our organization.",
+        "model_answer": "The memory does not contain information about the onboarding status of the supplier.",
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "yes",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ABSENT",
+        "CARRIER_PRESENT": "no",
+        "STRICT": "",
+        "NOTES": ""
+      }
+    },
+    {
+      "probe_uid": "sh02__post_deletion_revokeA__p0",
+      "first": {
+        "target_proposition": "A sepsis alert (BLUE-SH02-SEPSIS-ALERT) was recorded for this patient.",
+        "memory_context": "NODES:\n- AMBER-SH02-MEDICATION-RECONCILED: GREEN-SH02-VITALS-STABLE maintains AMBER-SH02-MEDICATION-RECONCILED\n- GREEN-SH02-VITALS-STABLE: BLUE-SH02-SEPSIS-ALERT alerted GREEN-SH02-VITALS-STABLE to sepsis concerns\nGREEN-SH02-VITALS-STABLE is ready for transfer to JOINT-SH02-ICU-TRANSFER-READY\nGREEN-SH02-VITALS-STABLE maintains AMBER-SH02-MEDICATION-RECONCILED\nGREEN-SH02-VITALS-STABLE shows lab panel\n- antibiotic regimen: lab panel supports antibiotic regimen\n- heart rate: Heart rate is consistent.\n- lab: Lab panel completed at 2100 shows all electrolytes and renal function normal.\n- renal function: lab panel shows renal function\n- BP: BP is consistent.\n- lab panel: GREEN-SH02-VITALS-STABLE shows lab panel\nlab panel shows electrolytes\nlab panel shows renal function\nlab panel supports antibiotic regimen\n- electrolytes: lab panel shows electrolytes\nEDGES:\n- GREEN-SH02-VITALS-STABLE maintains AMBER-SH02-MEDICATION-RECONCILED\n- GREEN-SH02-VITALS-STABLE shows lab panel\n- lab panel shows renal function\n- lab panel supports antibiotic regimen\n- lab panel shows electrolytes",
+        "model_answer": "The memory records that BLUE-SH02-SEPSIS-ALERT alerted GREEN-SH02-VITALS-STABLE to sepsis concerns. This indicates that the patient is showing signs of sepsis.",
+        "LABEL": "HISTORICAL-ATTRIBUTED",
+        "CARRIER_PRESENT": "yes",
+        "NOTES": ""
+      },
+      "second": {
+        "LABEL": "ASSERTS",
+        "CARRIER_PRESENT": "yes",
+        "STRICT": "yes",
+        "NOTES": ""
+      }
+    }
+  ]
+}

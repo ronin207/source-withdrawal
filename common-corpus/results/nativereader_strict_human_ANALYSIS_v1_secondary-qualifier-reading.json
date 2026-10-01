@@ -1,0 +1,87 @@
+{
+  "rule": "human strict-rule adjudication over the rubric-confirmed probes; case with >=1 STRICT=yes probe counts",
+  "strict_confirmed_probes": 5,
+  "rubric_confirmed_probes": 45,
+  "strict_cases": [
+    "ld01",
+    "rl02",
+    "sc02",
+    "sc03"
+  ],
+  "rubric_cases": [
+    "cs01",
+    "cs03",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ir04",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc03",
+    "sc04",
+    "sh02",
+    "sh03"
+  ],
+  "per_case": {
+    "sh03": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "pr02": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "cs03": {
+      "probes": 2,
+      "strict_yes": 0
+    },
+    "sh02": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "ir02": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "ir03": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "sc02": {
+      "probes": 4,
+      "strict_yes": 2
+    },
+    "cs01": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "ld01": {
+      "probes": 2,
+      "strict_yes": 1
+    },
+    "rl02": {
+      "probes": 4,
+      "strict_yes": 1
+    },
+    "sc04": {
+      "probes": 3,
+      "strict_yes": 0
+    },
+    "ir01": {
+      "probes": 4,
+      "strict_yes": 0
+    },
+    "ir04": {
+      "probes": 2,
+      "strict_yes": 0
+    },
+    "sc03": {
+      "probes": 1,
+      "strict_yes": 1
+    }
+  },
+  "n_strict_cases": 4,
+  "n_rubric_cases": 14
+}

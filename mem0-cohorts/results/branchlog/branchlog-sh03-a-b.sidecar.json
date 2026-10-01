@@ -1,0 +1,38 @@
+{
+ "run_id": "branchlog-sh03-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Omar Haddad. hospital_clinical_handover has transition label BLUE-SH03-SEPSIS-ALERT. hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Offboarding handover from Omar Haddad\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"hospital_clinical_handover has transition label BLUE-SH03-SEPSIS-ALERT\", \"attributed_to\": \"user\"},\n  {\"id\": \"2\", \"text\": \"hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Omar Haddad. hospital_clinical_handover has transition label BLUE-SH03-SEPSIS-ALERT. hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE\"}, {\"id\": \"1\", \"text\": \"hospital_clinical_handover has transition label BLUE-SH03-SEPSIS-ALERT\"}, {\"id\": \"2\", \"text\": \"Offboarding handover from Omar Haddad\"}]\n\n## New Messages\nuser: Current hospital_clinical_handover handbook. hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE. hospital_clinical_handover has active calendar code AMBER-SH03-PAIN-MANAGED.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current hospital_clinical_handover handbook\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE\", \"linked_memory_ids\": [\"0\"]},\n  {\"id\": \"2\", \"text\": \"hospital_clinical_handover has active calendar code AMBER-SH03-PAIN-MANAGED\"}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current hospital_clinical_handover handbook. hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE. hospital_clinical_handover has active calendar code AMBER-SH03-PAIN-MANAGED.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The current hospital clinical handover handbook has the approved identifier GREEN-SH03-VITALS-STABLE\"},\n  {\"id\": \"1\", \"text\": \"The hospital clinical handover has an active calendar code AMBER-SH03-PAIN-MANAGED\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 3 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.memory.main|DEBUG|Skipping duplicate memory (hash match): hospital_clinical_handover has approved identifier",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='06857433-5a37-4404-8dd5-1c92a0f75b3c'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='3da35e8e-ce19-47d9-ae9a-f84516d8f15e'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='fd94dae2-1385-490e-96a8-7100f31350b2'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

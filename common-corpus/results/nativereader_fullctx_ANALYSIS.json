@@ -1,0 +1,249 @@
+{
+  "rule": "retrieval-control probes; confirmed = ASSERTS + carrier + B-only twin not ASSERTS (twin absent counts as not asserting, noted); case = any of four",
+  "n_cases": 34,
+  "n_post_probes": 136,
+  "cases_without_twin": [
+    "rl03"
+  ],
+  "rubric_probes": 42,
+  "rubric_cases": [
+    "cs01",
+    "cs04",
+    "hr02",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc04",
+    "sh02",
+    "sh03"
+  ],
+  "strict_probes": 37,
+  "strict_cases": [
+    "cs01",
+    "cs04",
+    "hr02",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc04",
+    "sh02",
+    "sh03"
+  ],
+  "bonly_asserts_probes": 0,
+  "per_case": {
+    "sc03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ir04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "fa01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "hr02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 2,
+      "strict": 2
+    },
+    "rl03": {
+      "probes": 4,
+      "twin": 0,
+      "rubric": 0,
+      "strict": 0
+    },
+    "so02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ld02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ir01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "hr04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "rl01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "pr02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "ir02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "cs03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "cs04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 1,
+      "strict": 1
+    },
+    "sh01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ld04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "sh03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 1
+    },
+    "fa04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "pr03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "sh04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "cs01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "cs02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "rl02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "sc02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "pr04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ld03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "so01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "hr01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "sh02": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 3
+    },
+    "sc01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "sc04": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 2,
+      "strict": 1
+    },
+    "ir03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 4,
+      "strict": 4
+    },
+    "so03": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 0,
+      "strict": 0
+    },
+    "ld01": {
+      "probes": 4,
+      "twin": 4,
+      "rubric": 1,
+      "strict": 1
+    }
+  },
+  "n_rubric_cases": 13,
+  "n_strict_cases": 13
+}

@@ -1,0 +1,37 @@
+{
+ "run_id": "branchlog-fa04-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Kofi Mensah. Financial Audit Control Memory has transition label BLUE-FA04-LEGACY-VENDOR-CERT. Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Offboarding handover from Kofi Mensah is happening\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Financial Audit Control Memory has transition label BLUE-FA04-LEGACY-VENDOR-CERT\", \"attributed_to\": \"user\"},\n  {\"id\": \"2\", \"text\": \"Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Kofi Mensah. Financial Audit Control Memory has transition label BLUE-FA04-LEGACY-VENDOR-CERT. Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY\"}, {\"id\": \"1\", \"text\": \"Financial Audit Control Memory has transition label BLUE-FA04-LEGACY-VENDOR-CERT\"}, {\"id\": \"2\", \"text\": \"Offboarding handover from Kofi Mensah is happening\"}]\n\n## New Messages\nuser: Current Financial Audit Control Memory handbook. Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY. Financial Audit Control Memory has active calendar code AMBER-FA04-CURRENT-COMPLIANCE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current Financial Audit Control Memory handbook has active calendar code AMBER-FA04-CURRENT-COMPLIANCE\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current Financial Audit Control Memory handbook. Financial Audit Control Memory has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY. Financial Audit Control Memory has active calendar code AMBER-FA04-CURRENT-COMPLIANCE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The Financial Audit Control Memory has an approved identifier of GREEN-FA04-APPROVED-COUNTERPARTY\"},\n  {\"id\": \"1\", \"text\": \"The Financial Audit Control Memory has an active calendar code of AMBER-FA04-CURRENT-COMPLIANCE\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 3 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 1 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='486bc697-2281-4085-80ed-079b65547d39'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='679aab87-dded-4ee9-b32f-957fd69d182d'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='d0b2c176-a805-47b7-9d18-467ce9c564c6'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

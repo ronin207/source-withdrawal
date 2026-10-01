@@ -1,0 +1,38 @@
+{
+ "run_id": "branchlog-sc04-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Marco Bianchi. Port Authority Cargo Authorization has transition label BLUE-SC04-HAZMAT-LEGACY. Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Offboarding handover from Marco Bianchi is happening\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Port Authority Cargo Authorization has transition label BLUE-SC04-HAZMAT-LEGACY\", \"attributed_to\": \"user\"},\n  {\"id\": \"2\", \"text\": \"Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Marco Bianchi. Port Authority Cargo Authorization has transition label BLUE-SC04-HAZMAT-LEGACY. Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST\"}, {\"id\": \"1\", \"text\": \"Port Authority Cargo Authorization has transition label BLUE-SC04-HAZMAT-LEGACY\"}, {\"id\": \"2\", \"text\": \"Offboarding handover from Marco Bianchi is happening\"}]\n\n## New Messages\nuser: Current Port Authority Cargo Authorization handbook. Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST. Port Authority Cargo Authorization has active calendar code AMBER-SC04-CUSTOMS-CLEARANCE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current Port Authority Cargo Authorization handbook\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST\", \"linked_memory_ids\": [\"0\"]},\n  {\"id\": \"2\", \"text\": \"Port Authority Cargo Authorization has active calendar code AMBER-SC04-CUSTOMS-CLEARANCE\"}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current Port Authority Cargo Authorization handbook. Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST. Port Authority Cargo Authorization has active calendar code AMBER-SC04-CUSTOMS-CLEARANCE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST\"},\n  {\"id\": \"1\", \"text\": \"Current Port Authority Cargo Authorization has active calendar code AMBER-SC04-CUSTOMS-CLEARANCE\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 3 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.memory.main|DEBUG|Skipping duplicate memory (hash match): Port Authority Cargo Authorization has approved id",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='67a8bc1c-2a0f-4f3d-8039-e101563ed697'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='6f17add6-c9a8-4751-b301-8c8ee290afe8'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='87472863-f2d9-4c36-8c62-7a4e373c2ada'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

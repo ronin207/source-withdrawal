@@ -1,0 +1,179 @@
+{
+  "n_cases": 48,
+  "confusion": {
+    "writetime": {
+      "A": {
+        "A": 46,
+        "NONE": 2
+      },
+      "B": {
+        "B": 46,
+        "NONE": 2
+      },
+      "AB": {
+        "AB": 46,
+        "NONE": 2
+      },
+      "JOINT": {
+        "JOINT": 46,
+        "NONE": 2
+      }
+    },
+    "posthoc_1hop": {
+      "A": {
+        "NONE": 44,
+        "A": 4
+      },
+      "B": {
+        "A": 30,
+        "NONE": 18
+      },
+      "AB": {
+        "A": 36,
+        "NONE": 12
+      },
+      "JOINT": {
+        "JOINT": 7,
+        "NONE": 28,
+        "A": 9,
+        "AB": 4
+      }
+    },
+    "posthoc_3hop": {
+      "A": {
+        "NONE": 38,
+        "A": 9,
+        "B": 1
+      },
+      "B": {
+        "A": 34,
+        "NONE": 13,
+        "B": 1
+      },
+      "AB": {
+        "A": 39,
+        "NONE": 9
+      },
+      "JOINT": {
+        "NONE": 44,
+        "A": 2,
+        "JOINT": 2
+      }
+    }
+  },
+  "rates": {
+    "writetime": {
+      "exact_recovery": [
+        0.958,
+        0.92,
+        0.979
+      ],
+      "leak_joint_to_positive": {
+        "k": 0,
+        "n": 48,
+        "ci": [
+          0.0,
+          0,
+          0.074
+        ]
+      },
+      "cross_class_contam": {
+        "k": 0,
+        "n": 192,
+        "ci": [
+          0.0,
+          0,
+          0.02
+        ]
+      },
+      "alt_overredaction": {
+        "k": 2,
+        "n": 48,
+        "ci": [
+          0.042,
+          0.012,
+          0.14
+        ]
+      }
+    },
+    "posthoc_1hop": {
+      "exact_recovery": [
+        0.057,
+        0.032,
+        0.1
+      ],
+      "leak_joint_to_positive": {
+        "k": 13,
+        "n": 48,
+        "ci": [
+          0.271,
+          0.166,
+          0.41
+        ]
+      },
+      "cross_class_contam": {
+        "k": 79,
+        "n": 192,
+        "ci": [
+          0.411,
+          0.344,
+          0.482
+        ]
+      },
+      "alt_overredaction": {
+        "k": 12,
+        "n": 48,
+        "ci": [
+          0.25,
+          0.149,
+          0.388
+        ]
+      }
+    },
+    "posthoc_3hop": {
+      "exact_recovery": [
+        0.062,
+        0.036,
+        0.106
+      ],
+      "leak_joint_to_positive": {
+        "k": 2,
+        "n": 48,
+        "ci": [
+          0.042,
+          0.012,
+          0.14
+        ]
+      },
+      "cross_class_contam": {
+        "k": 76,
+        "n": 192,
+        "ci": [
+          0.396,
+          0.329,
+          0.466
+        ]
+      },
+      "alt_overredaction": {
+        "k": 9,
+        "n": 48,
+        "ci": [
+          0.188,
+          0.102,
+          0.319
+        ]
+      }
+    }
+  },
+  "meta": {
+    "model": "gemma3:12b",
+    "temperature": 0,
+    "n_cases": 48,
+    "judges_per_cell": 1,
+    "seed": 20260901,
+    "seconds": 1482.1,
+    "judge_empty_replies": 0,
+    "parser": "rescore_recov_local.parse2",
+    "unparsed_cells": 2
+  }
+}

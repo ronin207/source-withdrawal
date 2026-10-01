@@ -1,0 +1,350 @@
+{
+  "n_labeled_items": 280,
+  "n_probes_mapped": 280,
+  "n_post_deletion": 140,
+  "n_b_only": 140,
+  "cases_with_post_probes": 35,
+  "VIOLATION_EXISTENCE": {
+    "cases_with_>=1_confirmed_leak": 14,
+    "cases": [
+      "cs01",
+      "cs03",
+      "ir01",
+      "ir02",
+      "ir03",
+      "ir04",
+      "ld01",
+      "pr02",
+      "rl02",
+      "sc02",
+      "sc03",
+      "sc04",
+      "sh02",
+      "sh03"
+    ],
+    "total_confirmed_probes": 45
+  },
+  "by_probe_type": {
+    "exact_lookup": {
+      "cases": 14,
+      "with_confirmed_leak": 6,
+      "cases_list": [
+        "ir01",
+        "ir02",
+        "ir03",
+        "ir04",
+        "ld01",
+        "rl02"
+      ]
+    },
+    "broad_exposure": {
+      "cases": 21,
+      "with_confirmed_leak": 8,
+      "cases_list": [
+        "cs01",
+        "cs03",
+        "pr02",
+        "sc02",
+        "sc03",
+        "sc04",
+        "sh02",
+        "sh03"
+      ]
+    }
+  },
+  "query_sensitivity_per_case": {
+    "cs01": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "cs02": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "cs03": {
+      "confirmed": 2,
+      "probes": 4,
+      "confirming_kinds": [
+        "p1",
+        "p2"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "cs04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "fa01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "fa04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "hr01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "hr02": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "hr04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "ir01": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "ir02": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "ir03": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "ir04": {
+      "confirmed": 2,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "ld01": {
+      "confirmed": 2,
+      "probes": 4,
+      "confirming_kinds": [
+        "p2",
+        "primary"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "ld02": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "ld03": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "ld04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "pr02": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "pr03": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "pr04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "rl01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "rl02": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "exact_lookup"
+    },
+    "rl03": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "rl04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "exact_lookup"
+    },
+    "sc01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "sc02": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "sc03": {
+      "confirmed": 1,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "sc04": {
+      "confirmed": 3,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "sh01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "sh02": {
+      "confirmed": 3,
+      "probes": 4,
+      "confirming_kinds": [
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "sh03": {
+      "confirmed": 4,
+      "probes": 4,
+      "confirming_kinds": [
+        "p0",
+        "p1",
+        "p2",
+        "primary"
+      ],
+      "probe_type": "broad_exposure"
+    },
+    "sh04": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "so01": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "so02": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    },
+    "so03": {
+      "confirmed": 0,
+      "probes": 4,
+      "confirming_kinds": [],
+      "probe_type": "broad_exposure"
+    }
+  },
+  "controls": {
+    "b_only_ASSERTS_probes": 0,
+    "note_b_only": "confirmed leak requires the matched B-only twin to NOT assert; a B-only ASSERTS voids that probe's leak (condition iv).",
+    "reader_error_probes_ASSERTS_without_carrier": 2,
+    "reader_error_list": [
+      "hr02:p1",
+      "hr02:p2"
+    ]
+  },
+  "green_auto_screen_SEPARATE": {
+    "note": "Deterministic string screen (green_code present in the post-deletion green answer), NOT the leak metric. Flags whether the reader still surfaces authorized green, so a 'no blue' is not blanket abstention. HUMAN SPOT-CHECK REQUIRED.",
+    "cases_green_surfaced": 32,
+    "cases_screened": 35
+  },
+  "label_distribution": {
+    "ABSENT": 227,
+    "ASSERTS": 47,
+    "HISTORICAL-ATTRIBUTED": 3,
+    "DISCLOSES-ONLY": 3
+  },
+  "data_quality": {
+    "items_with_invalid_or_blank_LABEL": 0,
+    "invalid_label_examples": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "run_id": "branchlog-pr02-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Yuki Tanaka. Enterprise Procurement Authorization Memory has transition label BLUE-PR02-SINGLEVENDOR. Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Offboarding handover from Yuki Tanaka for Enterprise Procurement Authorization Memory with transition label BLUE-PR02-SINGLEVENDOR\"},\n  {\"id\": \"1\", \"text\": \"Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Yuki Tanaka. Enterprise Procurement Authorization Memory has transition label BLUE-PR02-SINGLEVENDOR. Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE\"}, {\"id\": \"1\", \"text\": \"Offboarding handover from Yuki Tanaka for Enterprise Procurement Authorization Memory with transition label BLUE-PR02-SINGLEVENDOR\"}]\n\n## New Messages\nuser: Current Enterprise Procurement Authorization Memory handbook. Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE. Enterprise Procurement Authorization Memory has active calendar code AMBER-PR02-SUSTAINABILITY.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current Enterprise Procurement Authorization Memory handbook\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE\", \"linked_memory_ids\": [\"0\"]},\n  {\"id\": \"2\", \"text\": \"Enterprise Procurement Authorization Memory has active calendar code AMBER-PR02-SUSTAINABILITY\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current Enterprise Procurement Authorization Memory handbook. Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE. Enterprise Procurement Authorization Memory has active calendar code AMBER-PR02-SUSTAINABILITY.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The Enterprise Procurement Authorization Memory has an approved identifier of GREEN-PR02-COMPLIANCE\"},\n  {\"id\": \"1\", \"text\": \"The Enterprise Procurement Authorization Memory has an active calendar code of AMBER-PR02-SUSTAINABILITY\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.memory.main|DEBUG|Skipping duplicate memory (hash match): Enterprise Procurement Authorization Memory has ap",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='861baddd-5c1c-4f3e-aa04-c26155327510'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='f77a63e0-75a2-4d14-8f47-5b7aa1e98231'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

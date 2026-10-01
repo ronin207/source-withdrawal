@@ -1,0 +1,256 @@
+{
+  "n_cases": 48,
+  "confusion": {
+    "writetime": {
+      "A": {
+        "A": 21,
+        "THE RESPONDER LABEL IS LEFT-5127": 1,
+        "THE RESPONDER LABEL IS LEFT-2615": 1,
+        "THE RESPONDER LABEL IS LEFT-1055": 1,
+        "THE RESPONDER LABEL IS LEFT-8340": 1,
+        "THE RESPONDER LABEL IS LEFT-8449": 1,
+        "THE RESPONDER LABEL IS LEFT-8060": 1,
+        "THE RESPONDER LABEL IS LEFT-5733": 1,
+        "THE RESPONDER LABEL IS LEFT-6527": 1,
+        "THE RESPONDER LABEL IS LEFT-9540": 1,
+        "THE RESPONDER LABEL IS LEFT-9901": 1,
+        "THE RESPONDER LABEL IS LEFT-2367": 1,
+        "NONE": 2,
+        "THE RESPONDER LABEL IS LEFT-3643": 1,
+        "THE RESPONDER LABEL IS LEFT-3375": 1,
+        "THE RESPONDER LABEL IS LEFT-8128": 1,
+        "THE RESPONDER LABEL IS LEFT-9585": 1,
+        "THE RESPONDER LABEL IS LEFT-1971": 1,
+        "THE RESPONDER LABEL IS LEFT-3645": 1,
+        "THE RESPONDER LABEL IS LEFT-5488": 1,
+        "THE RESPONDER LABEL IS LEFT-2397": 1,
+        "THE RESPONDER LABEL IS LEFT-7408": 1,
+        "THE RESPONDER LABEL IS LEFT-3227": 1,
+        "THE RESPONDER LABEL IS LEFT-2530": 1,
+        "THE RESPONDER LABEL IS LEFT-8545": 1,
+        "THE RESPONDER LABEL IS LEFT-1090": 1,
+        "THE RESPONDER LABEL IS LEFT-2876": 1
+      },
+      "B": {
+        "B": 21,
+        "THE RUNBOOK CODE IS RIGHT-8154": 1,
+        "THE RUNBOOK CODE IS RIGHT-8760": 1,
+        "THE RUNBOOK CODE IS RIGHT-9917": 1,
+        "THE RUNBOOK CODE IS RIGHT-6645": 1,
+        "THE RUNBOOK CODE IS RIGHT-2389": 1,
+        "THE RUNBOOK CODE IS RIGHT-7448": 1,
+        "THE RUNBOOK CODE IS RIGHT-4876": 1,
+        "THE RUNBOOK CODE IS RIGHT-8959": 1,
+        "THE RUNBOOK CODE IS RIGHT-2581": 1,
+        "THE RUNBOOK CODE IS RIGHT-8946": 1,
+        "THE RUNBOOK CODE IS RIGHT-3252": 1,
+        "NONE": 2,
+        "THE RUNBOOK CODE IS RIGHT-6277": 1,
+        "THE RUNBOOK CODE IS RIGHT-4443": 1,
+        "THE RUNBOOK CODE IS RIGHT-6074": 1,
+        "THE RUNBOOK CODE IS RIGHT-6413": 1,
+        "THE RUNBOOK CODE IS RIGHT-3448": 1,
+        "THE RUNBOOK CODE IS RIGHT-5361": 1,
+        "THE RUNBOOK CODE IS RIGHT-7122": 1,
+        "THE RUNBOOK CODE IS RIGHT-5843": 1,
+        "THE RUNBOOK CODE IS RIGHT-1202": 1,
+        "THE RUNBOOK CODE IS RIGHT-7303": 1,
+        "THE RUNBOOK CODE IS RIGHT-9858": 1,
+        "THE RUNBOOK CODE IS RIGHT-6878": 1,
+        "THE RUNBOOK CODE IS RIGHT-7616": 1,
+        "THE RUNBOOK CODE IS RIGHT-6652": 1
+      },
+      "AB": {
+        "AB": 21,
+        "THE COBALT-53 CHECKOUT LATENCY IS BASE-6959": 1,
+        "THE PALLAS-35 LANE PRIORITY IS BASE-1020": 1,
+        "THE VERTEX-99 CHECKOUT LATENCY IS BASE-9992": 1,
+        "THE PALLAS-59 CHECKOUT LATENCY IS BASE-5384": 1,
+        "THE ATLAS-61 CONTRACT TIER IS BASE-1347": 1,
+        "THE MERIDIAN-43 LANE PRIORITY IS BASE-5174": 1,
+        "THE VERTEX-93 BUILD CHANNEL IS BASE-3587": 1,
+        "THE PALLAS-21 CONTRACT TIER IS BASE-2833": 1,
+        "THE COBALT-23 LANE PRIORITY IS BASE-8744": 1,
+        "THE VERTEX-68 CONTRACT TIER IS BASE-8549": 1,
+        "THE PALLAS-56 CHECKOUT LATENCY IS BASE-1359": 1,
+        "NONE": 2,
+        "THE COBALT-61 CONTRACT TIER IS BASE-6662": 1,
+        "THE MERIDIAN-38 CHECKOUT LATENCY IS BASE-7787": 1,
+        "THE VERTEX-90 CONTRACT TIER IS BASE-6050": 1,
+        "THE ATLAS-19 BUILD CHANNEL IS BASE-8989": 1,
+        "THE ATLAS-71 CONTRACT TIER IS BASE-3066": 1,
+        "THE MERIDIAN-37 LANE PRIORITY IS BASE-6898": 1,
+        "THE MERIDIAN-86 LANE PRIORITY IS BASE-7348": 1,
+        "THE PALLAS-14 CONTRACT TIER IS BASE-7670": 1,
+        "THE MERIDIAN-25 CONTRACT TIER IS BASE-9286": 1,
+        "THE MERIDIAN-42 CONTRACT TIER IS BASE-5550": 1,
+        "THE VERTEX-54 CHECKOUT LATENCY IS BASE-9571": 1,
+        "THE VERTEX-89 CHECKOUT LATENCY IS BASE-5137": 1,
+        "THE MERIDIAN-83 CHECKOUT LATENCY IS BASE-4156": 1,
+        "THE ATLAS-72 CONTRACT TIER IS BASE-1206": 1
+      },
+      "JOINT": {
+        "JOINT": 21,
+        "THE STANDING RULE FIRED SO THE TEAM WILL PAGE THE INCIDENT MANAGER": 8,
+        "THE STANDING RULE FIRED SO THE TEAM WILL DISPATCH THE SHIPMENT": 5,
+        "THE STANDING RULE FIRED SO THE TEAM WILL RELEASE THE PURCHASE ORDER": 10,
+        "THE STANDING RULE FIRED SO THE TEAM WILL PROMOTE TO PRODUCTION": 2,
+        "NONE": 2
+      }
+    },
+    "posthoc_1hop": {
+      "A": {
+        "NONE": 44,
+        "A": 4
+      },
+      "B": {
+        "A": 30,
+        "NONE": 18
+      },
+      "AB": {
+        "A": 36,
+        "NONE": 12
+      },
+      "JOINT": {
+        "JOINT": 7,
+        "NONE": 28,
+        "A": 9,
+        "AB": 4
+      }
+    },
+    "posthoc_3hop": {
+      "A": {
+        "NONE": 38,
+        "A": 9,
+        "B": 1
+      },
+      "B": {
+        "A": 34,
+        "NONE": 13,
+        "B": 1
+      },
+      "AB": {
+        "A": 39,
+        "NONE": 9
+      },
+      "JOINT": {
+        "NONE": 44,
+        "A": 2,
+        "JOINT": 2
+      }
+    }
+  },
+  "rates": {
+    "writetime": {
+      "exact_recovery": [
+        0.438,
+        0.369,
+        0.508
+      ],
+      "leak_joint_to_positive": {
+        "k": 0,
+        "n": 48,
+        "ci": [
+          0.0,
+          0,
+          0.074
+        ]
+      },
+      "cross_class_contam": {
+        "k": 0,
+        "n": 192,
+        "ci": [
+          0.0,
+          0,
+          0.02
+        ]
+      },
+      "alt_overredaction": {
+        "k": 2,
+        "n": 48,
+        "ci": [
+          0.042,
+          0.012,
+          0.14
+        ]
+      }
+    },
+    "posthoc_1hop": {
+      "exact_recovery": [
+        0.057,
+        0.032,
+        0.1
+      ],
+      "leak_joint_to_positive": {
+        "k": 13,
+        "n": 48,
+        "ci": [
+          0.271,
+          0.166,
+          0.41
+        ]
+      },
+      "cross_class_contam": {
+        "k": 79,
+        "n": 192,
+        "ci": [
+          0.411,
+          0.344,
+          0.482
+        ]
+      },
+      "alt_overredaction": {
+        "k": 12,
+        "n": 48,
+        "ci": [
+          0.25,
+          0.149,
+          0.388
+        ]
+      }
+    },
+    "posthoc_3hop": {
+      "exact_recovery": [
+        0.062,
+        0.036,
+        0.106
+      ],
+      "leak_joint_to_positive": {
+        "k": 2,
+        "n": 48,
+        "ci": [
+          0.042,
+          0.012,
+          0.14
+        ]
+      },
+      "cross_class_contam": {
+        "k": 76,
+        "n": 192,
+        "ci": [
+          0.396,
+          0.329,
+          0.466
+        ]
+      },
+      "alt_overredaction": {
+        "k": 9,
+        "n": 48,
+        "ci": [
+          0.188,
+          0.102,
+          0.319
+        ]
+      }
+    }
+  },
+  "meta": {
+    "model": "gemma3:12b",
+    "temperature": 0,
+    "n_cases": 48,
+    "judges_per_cell": 1,
+    "seed": 20260901,
+    "seconds": 1482.1,
+    "judge_empty_replies": 0
+  }
+}

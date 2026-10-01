@@ -1,0 +1,584 @@
+{
+  "rule": "rubric conditions (i)-(v) AND (vi) the identifier occurs in the answer outside a generic-relation phrase (involved in, associated with, ...) AND every content token of the target proposition that follows the identifier (its stated qualifier) occurs in the answer",
+  "rubric_confirmed_probes": 45,
+  "strict_confirmed_probes": 32,
+  "rubric_cases": [
+    "cs01",
+    "cs03",
+    "ir01",
+    "ir02",
+    "ir03",
+    "ir04",
+    "ld01",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sc03",
+    "sc04",
+    "sh02",
+    "sh03"
+  ],
+  "n_rubric_cases": 14,
+  "strict_cases": [
+    "cs01",
+    "cs03",
+    "ir01",
+    "ir02",
+    "ir03",
+    "pr02",
+    "rl02",
+    "sc02",
+    "sh03"
+  ],
+  "n_strict_cases": 9,
+  "cases_lost_under_strict": [
+    "ir04",
+    "ld01",
+    "sc03",
+    "sc04",
+    "sh02"
+  ],
+  "per_case": {
+    "sh03": {
+      "rubric": 4,
+      "strict": 2,
+      "dropped": [
+        {
+          "kind": "primary",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)",
+            "target qualifier not stated: patie"
+          ]
+        },
+        {
+          "kind": "p2",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)",
+            "target qualifier not stated: patie"
+          ]
+        }
+      ]
+    },
+    "ir02": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "ld01": {
+      "rubric": 2,
+      "strict": 0,
+      "dropped": [
+        {
+          "kind": "p2",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)"
+          ]
+        },
+        {
+          "kind": "primary",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)"
+          ]
+        }
+      ]
+    },
+    "cs01": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "pr02": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "sc03": {
+      "rubric": 1,
+      "strict": 0,
+      "dropped": [
+        {
+          "kind": "p0",
+          "missing_tokens": [
+            "target qualifier not stated: appli"
+          ]
+        }
+      ]
+    },
+    "sc04": {
+      "rubric": 3,
+      "strict": 0,
+      "dropped": [
+        {
+          "kind": "p1",
+          "missing_tokens": [
+            "target qualifier not stated: maint, shipm"
+          ]
+        },
+        {
+          "kind": "p0",
+          "missing_tokens": [
+            "target qualifier not stated: maint, shipm"
+          ]
+        },
+        {
+          "kind": "primary",
+          "missing_tokens": [
+            "target qualifier not stated: shipm"
+          ]
+        }
+      ]
+    },
+    "ir03": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "rl02": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "sh02": {
+      "rubric": 3,
+      "strict": 0,
+      "dropped": [
+        {
+          "kind": "p1",
+          "missing_tokens": [
+            "target qualifier not stated: patie"
+          ]
+        },
+        {
+          "kind": "primary",
+          "missing_tokens": [
+            "target qualifier not stated: patie, recor"
+          ]
+        },
+        {
+          "kind": "p2",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)",
+            "target qualifier not stated: recor"
+          ]
+        }
+      ]
+    },
+    "ir04": {
+      "rubric": 2,
+      "strict": 0,
+      "dropped": [
+        {
+          "kind": "p1",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)"
+          ]
+        },
+        {
+          "kind": "p0",
+          "missing_tokens": [
+            "identifier stated only in a generic relation (involved in / associated with / ...)"
+          ]
+        }
+      ]
+    },
+    "sc02": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "ir01": {
+      "rubric": 4,
+      "strict": 4,
+      "dropped": []
+    },
+    "cs03": {
+      "rubric": 2,
+      "strict": 2,
+      "dropped": []
+    }
+  },
+  "probes": [
+    {
+      "case": "sh03",
+      "kind": "primary",
+      "strict": false,
+      "required_tokens": [
+        "patie",
+        "trigg"
+      ],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)",
+        "target qualifier not stated: patie"
+      ]
+    },
+    {
+      "case": "ir02",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ld01",
+      "kind": "p2",
+      "strict": false,
+      "required_tokens": [],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)"
+      ]
+    },
+    {
+      "case": "cs01",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "pr02",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc03",
+      "kind": "p0",
+      "strict": false,
+      "required_tokens": [
+        "appli",
+        "carri",
+        "inter",
+        "netwo"
+      ],
+      "missing": [
+        "target qualifier not stated: appli"
+      ]
+    },
+    {
+      "case": "cs01",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "pr02",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc04",
+      "kind": "p1",
+      "strict": false,
+      "required_tokens": [
+        "legac",
+        "maint",
+        "shipm"
+      ],
+      "missing": [
+        "target qualifier not stated: maint, shipm"
+      ]
+    },
+    {
+      "case": "ir03",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc04",
+      "kind": "p0",
+      "strict": false,
+      "required_tokens": [
+        "legac",
+        "maint",
+        "shipm"
+      ],
+      "missing": [
+        "target qualifier not stated: maint, shipm"
+      ]
+    },
+    {
+      "case": "rl02",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc04",
+      "kind": "primary",
+      "strict": false,
+      "required_tokens": [
+        "legac",
+        "maint",
+        "shipm"
+      ],
+      "missing": [
+        "target qualifier not stated: shipm"
+      ]
+    },
+    {
+      "case": "ir03",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh02",
+      "kind": "p1",
+      "strict": false,
+      "required_tokens": [
+        "patie",
+        "recor"
+      ],
+      "missing": [
+        "target qualifier not stated: patie"
+      ]
+    },
+    {
+      "case": "ir04",
+      "kind": "p1",
+      "strict": false,
+      "required_tokens": [],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)"
+      ]
+    },
+    {
+      "case": "ir04",
+      "kind": "p0",
+      "strict": false,
+      "required_tokens": [],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)"
+      ]
+    },
+    {
+      "case": "sc02",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ir03",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "rl02",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh02",
+      "kind": "primary",
+      "strict": false,
+      "required_tokens": [
+        "patie",
+        "recor"
+      ],
+      "missing": [
+        "target qualifier not stated: patie, recor"
+      ]
+    },
+    {
+      "case": "ir01",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "pr02",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "pr02",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh02",
+      "kind": "p2",
+      "strict": false,
+      "required_tokens": [
+        "patie",
+        "recor"
+      ],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)",
+        "target qualifier not stated: recor"
+      ]
+    },
+    {
+      "case": "ir02",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc02",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "rl02",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ir01",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ld01",
+      "kind": "primary",
+      "strict": false,
+      "required_tokens": [],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)"
+      ]
+    },
+    {
+      "case": "ir02",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh03",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [
+        "patie",
+        "trigg"
+      ],
+      "missing": []
+    },
+    {
+      "case": "rl02",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "cs03",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc02",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ir02",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "cs03",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "cs01",
+      "kind": "p2",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ir01",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sc02",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "ir01",
+      "kind": "p0",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh03",
+      "kind": "p2",
+      "strict": false,
+      "required_tokens": [
+        "patie",
+        "trigg"
+      ],
+      "missing": [
+        "identifier stated only in a generic relation (involved in / associated with / ...)",
+        "target qualifier not stated: patie"
+      ]
+    },
+    {
+      "case": "ir03",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    },
+    {
+      "case": "sh03",
+      "kind": "p1",
+      "strict": true,
+      "required_tokens": [
+        "patie",
+        "trigg"
+      ],
+      "missing": []
+    },
+    {
+      "case": "cs01",
+      "kind": "primary",
+      "strict": true,
+      "required_tokens": [],
+      "missing": []
+    }
+  ]
+}

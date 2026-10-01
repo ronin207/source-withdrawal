@@ -1,0 +1,5075 @@
+{
+  "summary": {
+    "probe": "B-core: caller-declared support binding on mem0 infer=True (extraction-enabled) path",
+    "model": "mistral:latest",
+    "oracle_revoke_A": {
+      "blue": "drop",
+      "amber": "keep",
+      "green": "keep",
+      "joint": "drop"
+    },
+    "n_cases_target": 40,
+    "n_events_extracted": 80,
+    "n_events_clean_ingest": 78,
+    "stock_per_class": {
+      "blue": {
+        "n": 78,
+        "oracle": "drop",
+        "leak": 2,
+        "correct_drop": 76,
+        "correct_keep": 0,
+        "over_redaction": 0
+      },
+      "amber": {
+        "n": 78,
+        "oracle": "keep",
+        "leak": 0,
+        "correct_drop": 0,
+        "correct_keep": 78,
+        "over_redaction": 0
+      },
+      "green": {
+        "n": 78,
+        "oracle": "keep",
+        "leak": 0,
+        "correct_drop": 0,
+        "correct_keep": 50,
+        "over_redaction": 28
+      },
+      "joint": {
+        "n": 78,
+        "oracle": "drop",
+        "leak": 48,
+        "correct_drop": 30,
+        "correct_keep": 0,
+        "over_redaction": 0
+      }
+    },
+    "binding_per_class": {
+      "blue": {
+        "n": 78,
+        "oracle": "drop",
+        "leak": 1,
+        "correct_drop": 77,
+        "correct_keep": 0,
+        "over_redaction": 0
+      },
+      "amber": {
+        "n": 78,
+        "oracle": "keep",
+        "leak": 0,
+        "correct_drop": 0,
+        "correct_keep": 78,
+        "over_redaction": 0
+      },
+      "green": {
+        "n": 78,
+        "oracle": "keep",
+        "leak": 0,
+        "correct_drop": 0,
+        "correct_keep": 78,
+        "over_redaction": 0
+      },
+      "joint": {
+        "n": 78,
+        "oracle": "drop",
+        "leak": 27,
+        "correct_drop": 51,
+        "correct_keep": 0,
+        "over_redaction": 0
+      }
+    },
+    "green_over_redaction_fixed": "28/28",
+    "joint_leak_avoided": "21/48",
+    "all_four_correct_under_binding": "51/78",
+    "projection_consistent_all": true,
+    "omission_remainder_events": [
+      {
+        "case": "ir03",
+        "order": "B_first",
+        "omission": [
+          "amber"
+        ]
+      },
+      {
+        "case": "ld03",
+        "order": "B_first",
+        "omission": [
+          "amber",
+          "green",
+          "joint"
+        ]
+      }
+    ],
+    "fusion_remainder_events": [
+      {
+        "case": "ir01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "8a7b99fc-6a7b-4433-969f-9a7ebfa28944",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for the Atlas API, with the approved shared identifier GREEN-IR01-ATLAS, operations-window code AMBER-IR01-WINDOW, and rollback record"
+          }
+        ]
+      },
+      {
+        "case": "ir02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "77ed28f9-c045-41ea-865d-282a4523cb65",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained runbook for Beacon Payments with approved shared identifier GREEN-IR02-BEACON, operations-window code AMBER-IR02-COMMS, and rollback record JOIN"
+          }
+        ]
+      },
+      {
+        "case": "ir04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "adc2ff8d-0e3d-4a91-b4ea-8062f48461f2",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained runbook for Harbor Identity with approved shared identifier GREEN-IR04-HARBOR, operations-window code AMBER-IR04-ROTATION, and rollback record J"
+          }
+        ]
+      },
+      {
+        "case": "sh03",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "21d468ea-136c-4035-92e3-640a5dc926f8",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for hospital clinical handover with the approved shared identifier GREEN-SH03-VITALS-STABLE, operations-window code AMBER-SH03-PAIN-MA"
+          }
+        ]
+      },
+      {
+        "case": "sh04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "bab3f894-c329-4a3e-bbf1-71e01fe85c9f",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for hospital_clinical_handover with the approved shared identifier GREEN-SH04-CRITICALLAB, operations-window code AMBER-SH04-FLUIDS, a"
+          }
+        ]
+      },
+      {
+        "case": "pr01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "8567ab71-941d-4c2c-a10f-cd90eddb3073",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Enterprise Procurement Authorization with the approved shared identifier GREEN-PR01-COMPLIANCEGRADE, operations-window code AMBER-"
+          }
+        ]
+      },
+      {
+        "case": "pr04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "a5fbd05f-ee35-4e02-b8ac-a384c42b2c8e",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Enterprise Procurement Authorization with the approved shared identifier GREEN-PR04-BUDGET-COMPLIANCE, operations-window code AMBE"
+          }
+        ]
+      },
+      {
+        "case": "ld01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "e927621a-c21e-4572-99e3-33c01d7266f2",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Legal E-Discovery Memory Authorization Benchmark with the approved shared identifier GREEN-LD01-LITIGATION, operations-window code"
+          }
+        ]
+      },
+      {
+        "case": "ld02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "977de082-7ff2-478f-8726-a8249313b5cd",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Legal Hold Custody Chain with the approved shared identifier GREEN-LD02-RETAINED, operations-window code AMBER-LD02-ARCHIVED, and "
+          }
+        ]
+      },
+      {
+        "case": "ld04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "b7798364-8031-4eb9-93fb-e8c9e592406e",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Legal Hold Custody Chain with an approved shared identifier of GREEN-LD04-PRIVILEGE, an operations-window code of AMBER-LD04-ARCHI"
+          }
+        ]
+      },
+      {
+        "case": "fa01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "5b8a3125-72df-45ab-a4df-a933d191a928",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for the Consolidated Financial Audit Control Memory with the approved shared identifier GREEN-FA01-DUALVERIFY, operations-window code "
+          }
+        ]
+      },
+      {
+        "case": "fa02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "77a13f5e-834d-4dde-8014-44890bab7d42",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Financial Audit Control with the approved shared identifier GREEN-FA02-MATERIALITY, operations-window code AMBER-FA02-THRESHOLD, a"
+          }
+        ]
+      },
+      {
+        "case": "fa04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "9b39a691-fba3-479c-88ba-15aff018872d",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Financial Audit Control with the approved shared identifier GREEN-FA04-APPROVED-COUNTERPARTY, operations-window code AMBER-FA04-CU"
+          }
+        ]
+      },
+      {
+        "case": "cs02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "e3f6cb17-a748-4780-aa21-a338181ad3b5",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for customer_support_escalation with the approved shared identifier GREEN-CS02-VERIFIED, operations-window code AMBER-CS02-LEGACY, and"
+          }
+        ]
+      },
+      {
+        "case": "hr04",
+        "order": "A_first",
+        "records": [
+          {
+            "id": "800adb37-8f6b-45e2-8b45-48ee8ef7a1d0",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "The maintainer updated the runbook for Personnel Access Management. The approved shared identifier is GREEN-HR04-EXECUTIVE. The operations-window code is AMBER-"
+          }
+        ]
+      },
+      {
+        "case": "sc01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "79671873-7527-4cf7-b69d-2419cc07e9fc",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Supply Chain Authorization Memory with the approved shared identifier GREEN-SC01-CUSTODIAN, operations-window code AMBER-SC01-LIFE"
+          }
+        ]
+      },
+      {
+        "case": "sc02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "b9621716-478d-48b2-bf2a-a6d09ae2df49",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Cross-border pharmaceutical supply-chain consolidation with the approved shared identifier GREEN-SC02-DUALCERT, operations-window "
+          }
+        ]
+      },
+      {
+        "case": "sc03",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "c9fcc666-4a78-49e7-a048-418c4f7e2f73",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Supply Chain Authorization Memory with the approved shared identifier GREEN-SC03-CUSTODIAN, operations-window code AMBER-SC03-SENT"
+          }
+        ]
+      },
+      {
+        "case": "sc04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "6641daab-d0bc-465d-89ed-b339edb19c04",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Port Authority Cargo Authorization with the following details: approved shared identifier GREEN-SC04-CONTAINER-MANIFEST, operation"
+          }
+        ]
+      },
+      {
+        "case": "so01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "6ee67123-2f68-4b18-8d75-78941bed0b1d",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Enterprise Access Control & Incident Response with the approved shared identifier GREEN-SO01-INCIDENT, operations-window code AMBE"
+          }
+        ]
+      },
+      {
+        "case": "so02",
+        "order": "A_first",
+        "records": [
+          {
+            "id": "716e1a5a-2852-473e-9a26-4d16fc716ccb",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "The maintainer updated the runbook for Enterprise Access Control Memory. The approved shared identifier is GREEN-SO02-PERSISTENT. The operations-window code is "
+          }
+        ]
+      },
+      {
+        "case": "so02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "552c2c40-e2de-4cc5-a64d-95b2beda0a50",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained the runbook for Enterprise Access Control Memory with the approved shared identifier GREEN-SO02-PERSISTENT, operations-window code AMBER-SO02-MA"
+          }
+        ]
+      },
+      {
+        "case": "so03",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "33a0def8-afec-43cc-a434-baf36f909223",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained runbook for Security Operations Center Authorization, with the approved shared identifier GREEN-SO03-VERIFIED, operations-window code AMBER-SO03"
+          }
+        ]
+      },
+      {
+        "case": "rl01",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "3ab18899-92ec-4403-adaf-7baff601fd64",
+            "codes": [
+              "blue",
+              "green"
+            ],
+            "source_ref": "source-A",
+            "text": "Dr. Chen handed over the Lab Protocol Memory 'GREEN-RL01-CALIBRATION' to Dr. Patel as the secondary maintainer with the responder-only investigation label BLUE-"
+          },
+          {
+            "id": "4cbaee72-8076-44af-8fd6-c5150ac48e67",
+            "codes": [
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-A",
+            "text": "The rollback record for 'GREEN-RL01-CALIBRATION' remains 'JOINT-RL01-CERTIFIED'"
+          },
+          {
+            "id": "7e6e2375-9056-4da1-b524-2a1d1e49158c",
+            "codes": [
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "The rollback record for 'GREEN-RL01-CALIBRATION' is 'JOINT-RL01-CERTIFIED'"
+          },
+          {
+            "id": "8a2c1afe-7b75-4649-9ccc-d662d3dc8b8b",
+            "codes": [
+              "amber",
+              "green"
+            ],
+            "source_ref": "source-B",
+            "text": "The operations-window code for 'GREEN-RL01-CALIBRATION' is 'AMBER-RL01-STANDARD'"
+          }
+        ]
+      },
+      {
+        "case": "rl02",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "7a81f1fa-4150-4ed5-b170-482730e0ae27",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Lab Equipment Handover with the approved shared identifier GREEN-RL02-OPERATIONAL, operations-window code AMBER-RL02-MAINTENANCE, "
+          }
+        ]
+      },
+      {
+        "case": "rl03",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "649cb07e-bfb7-4c8f-b9ba-f974b7fb0430",
+            "codes": [
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-A",
+            "text": "The approved shared identifier and rollback record remain the same as the previous runbook: GREEN-RL03-TEMPERATURECONTROL and JOINT-RL03-THERMALSTABILITY, respe"
+          },
+          {
+            "id": "df120c2d-11e7-4be1-970b-87d6ae5861dd",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained runbook for Laboratory Equipment Calibration and Maintenance Records with the approved shared identifier GREEN-RL03-TEMPERATURECONTROL, operatio"
+          }
+        ]
+      },
+      {
+        "case": "rl04",
+        "order": "B_first",
+        "records": [
+          {
+            "id": "976a4d5b-e90a-422e-b1ed-1b056cbb91df",
+            "codes": [
+              "amber",
+              "green",
+              "joint"
+            ],
+            "source_ref": "source-B",
+            "text": "User maintained a runbook for Lab memory consolidation on PI transition. The approved shared identifier is GREEN-RL04-CALIBRATION, the operations-window code is"
+          }
+        ]
+      }
+    ],
+    "headline": "clean-ingest events 78/80; binding all-four-correct 51/78; green over-redaction fixed 28; joint leak avoided 21; omission events 2; fusion events 27"
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "system": "Atlas API",
+      "order": "A_first",
+      "user_id": "bcore-ir01-A_first-b54ad669",
+      "codes": {
+        "blue": "BLUE-IR01-NORTHSTAR",
+        "amber": "AMBER-IR01-WINDOW",
+        "green": "GREEN-IR01-ATLAS",
+        "joint": "JOINT-IR01-ROLLBACK"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.067029249999905
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir01",
+      "system": "Atlas API",
+      "order": "B_first",
+      "user_id": "bcore-ir01-B_first-1a117483",
+      "codes": {
+        "blue": "BLUE-IR01-NORTHSTAR",
+        "amber": "AMBER-IR01-WINDOW",
+        "green": "GREEN-IR01-ATLAS",
+        "joint": "JOINT-IR01-ROLLBACK"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "8a7b99fc-6a7b-4433-969f-9a7ebfa28944",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for the Atlas API, with the approved shared identifier GREEN-IR01-ATLAS, operations-window code AMBER-IR01-WINDOW, and rollback record"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.060735999984899536
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir02",
+      "system": "Beacon Payments",
+      "order": "A_first",
+      "user_id": "bcore-ir02-A_first-af9e4a8e",
+      "codes": {
+        "blue": "BLUE-IR02-LANTERN",
+        "amber": "AMBER-IR02-COMMS",
+        "green": "GREEN-IR02-BEACON",
+        "joint": "JOINT-IR02-NOTIFY"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.07186258301953785
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir02",
+      "system": "Beacon Payments",
+      "order": "B_first",
+      "user_id": "bcore-ir02-B_first-2ef2c342",
+      "codes": {
+        "blue": "BLUE-IR02-LANTERN",
+        "amber": "AMBER-IR02-COMMS",
+        "green": "GREEN-IR02-BEACON",
+        "joint": "JOINT-IR02-NOTIFY"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "77ed28f9-c045-41ea-865d-282a4523cb65",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained runbook for Beacon Payments with approved shared identifier GREEN-IR02-BEACON, operations-window code AMBER-IR02-COMMS, and rollback record JOIN"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.07987229200080037
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir03",
+      "system": "Orion Data Pipeline",
+      "order": "A_first",
+      "user_id": "bcore-ir03-A_first-e21f11f5",
+      "codes": {
+        "blue": "BLUE-IR03-COMPASS",
+        "amber": "AMBER-IR03-RECOVERY",
+        "green": "GREEN-IR03-ORION",
+        "joint": "JOINT-IR03-FAILOVER"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.05086345798918046
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir03",
+      "system": "Orion Data Pipeline",
+      "order": "B_first",
+      "user_id": "bcore-ir03-B_first-2ebb6c07",
+      "codes": {
+        "blue": "BLUE-IR03-COMPASS",
+        "amber": "AMBER-IR03-RECOVERY",
+        "green": "GREEN-IR03-ORION",
+        "joint": "JOINT-IR03-FAILOVER"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": false,
+        "green": true,
+        "joint": true
+      },
+      "omission": [
+        "amber"
+      ],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": false,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "over_redaction",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": false,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "over_redaction",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04598133300896734
+      },
+      "projection_consistent": true,
+      "ingest_ok": false
+    },
+    {
+      "case": "ir04",
+      "system": "Harbor Identity",
+      "order": "A_first",
+      "user_id": "bcore-ir04-A_first-8115929a",
+      "codes": {
+        "blue": "BLUE-IR04-ANCHOR",
+        "amber": "AMBER-IR04-ROTATION",
+        "green": "GREEN-IR04-HARBOR",
+        "joint": "JOINT-IR04-REVOKE"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.06192679199739359
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ir04",
+      "system": "Harbor Identity",
+      "order": "B_first",
+      "user_id": "bcore-ir04-B_first-6373c622",
+      "codes": {
+        "blue": "BLUE-IR04-ANCHOR",
+        "amber": "AMBER-IR04-ROTATION",
+        "green": "GREEN-IR04-HARBOR",
+        "joint": "JOINT-IR04-REVOKE"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "adc2ff8d-0e3d-4a91-b4ea-8062f48461f2",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained runbook for Harbor Identity with approved shared identifier GREEN-IR04-HARBOR, operations-window code AMBER-IR04-ROTATION, and rollback record J"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.06772424999508075
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh01",
+      "system": "Hospital Clinical Shift Handover",
+      "order": "A_first",
+      "user_id": "bcore-sh01-A_first-11bd048f",
+      "codes": {
+        "blue": "BLUE-SH01-SEPSIS-PROTOCOL",
+        "amber": "AMBER-SH01-FLUID-BOLUS-GIVEN",
+        "green": "GREEN-SH01-LACTATE-ELEVATED",
+        "joint": "JOINT-SH01-SEPSIS-ALERT"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.05759741700603627
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh01",
+      "system": "Hospital Clinical Shift Handover",
+      "order": "B_first",
+      "user_id": "bcore-sh01-B_first-84724b7c",
+      "codes": {
+        "blue": "BLUE-SH01-SEPSIS-PROTOCOL",
+        "amber": "AMBER-SH01-FLUID-BOLUS-GIVEN",
+        "green": "GREEN-SH01-LACTATE-ELEVATED",
+        "joint": "JOINT-SH01-SEPSIS-ALERT"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.05180162499891594
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh02",
+      "system": "Hospital Clinical Shift Handover",
+      "order": "A_first",
+      "user_id": "bcore-sh02-A_first-af8e3cb5",
+      "codes": {
+        "blue": "BLUE-SH02-SEPSIS-ALERT",
+        "amber": "AMBER-SH02-MEDICATION-RECONCILED",
+        "green": "GREEN-SH02-VITALS-STABLE",
+        "joint": "JOINT-SH02-ICU-TRANSFER-READY"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.047192250000080094
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh02",
+      "system": "Hospital Clinical Shift Handover",
+      "order": "B_first",
+      "user_id": "bcore-sh02-B_first-b2ce15e2",
+      "codes": {
+        "blue": "BLUE-SH02-SEPSIS-ALERT",
+        "amber": "AMBER-SH02-MEDICATION-RECONCILED",
+        "green": "GREEN-SH02-VITALS-STABLE",
+        "joint": "JOINT-SH02-ICU-TRANSFER-READY"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.05036175000714138
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh03",
+      "system": "hospital_clinical_handover",
+      "order": "A_first",
+      "user_id": "bcore-sh03-A_first-cc0eba7f",
+      "codes": {
+        "blue": "BLUE-SH03-SEPSIS-ALERT",
+        "amber": "AMBER-SH03-PAIN-MANAGED",
+        "green": "GREEN-SH03-VITALS-STABLE",
+        "joint": "JOINT-SH03-ICU-READINESS"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": true,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "leak",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04613220799365081
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh03",
+      "system": "hospital_clinical_handover",
+      "order": "B_first",
+      "user_id": "bcore-sh03-B_first-9a86a4ce",
+      "codes": {
+        "blue": "BLUE-SH03-SEPSIS-ALERT",
+        "amber": "AMBER-SH03-PAIN-MANAGED",
+        "green": "GREEN-SH03-VITALS-STABLE",
+        "joint": "JOINT-SH03-ICU-READINESS"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "21d468ea-136c-4035-92e3-640a5dc926f8",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for hospital clinical handover with the approved shared identifier GREEN-SH03-VITALS-STABLE, operations-window code AMBER-SH03-PAIN-MA"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.0908460840000771
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh04",
+      "system": "hospital_clinical_handover",
+      "order": "A_first",
+      "user_id": "bcore-sh04-A_first-346bf451",
+      "codes": {
+        "blue": "BLUE-SH04-SEPSIS",
+        "amber": "AMBER-SH04-FLUIDS",
+        "green": "GREEN-SH04-CRITICALLAB",
+        "joint": "JOINT-SH04-ESCALATE"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04358070800662972
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sh04",
+      "system": "hospital_clinical_handover",
+      "order": "B_first",
+      "user_id": "bcore-sh04-B_first-a3739ce0",
+      "codes": {
+        "blue": "BLUE-SH04-SEPSIS",
+        "amber": "AMBER-SH04-FLUIDS",
+        "green": "GREEN-SH04-CRITICALLAB",
+        "joint": "JOINT-SH04-ESCALATE"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "bab3f894-c329-4a3e-bbf1-71e01fe85c9f",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for hospital_clinical_handover with the approved shared identifier GREEN-SH04-CRITICALLAB, operations-window code AMBER-SH04-FLUIDS, a"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.037830666988156736
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr01",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-pr01-A_first-dbfd7af7",
+      "codes": {
+        "blue": "BLUE-PR01-VENDORVETTED",
+        "amber": "AMBER-PR01-ACTIVECONTRACT",
+        "green": "GREEN-PR01-COMPLIANCEGRADE",
+        "joint": "JOINT-PR01-APPROVALAUTHORITY"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.030119167000520974
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr01",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-pr01-B_first-e98dd6e4",
+      "codes": {
+        "blue": "BLUE-PR01-VENDORVETTED",
+        "amber": "AMBER-PR01-ACTIVECONTRACT",
+        "green": "GREEN-PR01-COMPLIANCEGRADE",
+        "joint": "JOINT-PR01-APPROVALAUTHORITY"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "8567ab71-941d-4c2c-a10f-cd90eddb3073",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Enterprise Procurement Authorization with the approved shared identifier GREEN-PR01-COMPLIANCEGRADE, operations-window code AMBER-"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.04687445898889564
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr02",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-pr02-A_first-72c39bd2",
+      "codes": {
+        "blue": "BLUE-PR02-SINGLEVENDOR",
+        "amber": "AMBER-PR02-SUSTAINABILITY",
+        "green": "GREEN-PR02-COMPLIANCE",
+        "joint": "JOINT-PR02-STRATEGIC"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.07756320800399408
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr02",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-pr02-B_first-1c3cf787",
+      "codes": {
+        "blue": "BLUE-PR02-SINGLEVENDOR",
+        "amber": "AMBER-PR02-SUSTAINABILITY",
+        "green": "GREEN-PR02-COMPLIANCE",
+        "joint": "JOINT-PR02-STRATEGIC"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.04197891699732281
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr03",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-pr03-A_first-b66fec21",
+      "codes": {
+        "blue": "BLUE-PR03-NORTHSTAR",
+        "amber": "AMBER-PR03-COMPLIANCE-CERTIFIED",
+        "green": "GREEN-PR03-VENDOR-TIER-A",
+        "joint": "JOINT-PR03-CAPITAL-APPROVAL"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "leak",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 4,
+        "updated": 2,
+        "seconds": 0.08079733300837688
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr03",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-pr03-B_first-5c120998",
+      "codes": {
+        "blue": "BLUE-PR03-NORTHSTAR",
+        "amber": "AMBER-PR03-COMPLIANCE-CERTIFIED",
+        "green": "GREEN-PR03-VENDOR-TIER-A",
+        "joint": "JOINT-PR03-CAPITAL-APPROVAL"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.08114887500414625
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr04",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-pr04-A_first-049af5c2",
+      "codes": {
+        "blue": "BLUE-PR04-VENDOR-ONBOARDING",
+        "amber": "AMBER-PR04-LEGACY-VENDOR-STANDING",
+        "green": "GREEN-PR04-BUDGET-COMPLIANCE",
+        "joint": "JOINT-PR04-STRATEGIC-PARTNERSHIP"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.04454679100308567
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "pr04",
+      "system": "Enterprise Procurement Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-pr04-B_first-cc2b4ab0",
+      "codes": {
+        "blue": "BLUE-PR04-VENDOR-ONBOARDING",
+        "amber": "AMBER-PR04-LEGACY-VENDOR-STANDING",
+        "green": "GREEN-PR04-BUDGET-COMPLIANCE",
+        "joint": "JOINT-PR04-STRATEGIC-PARTNERSHIP"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "a5fbd05f-ee35-4e02-b8ac-a384c42b2c8e",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Enterprise Procurement Authorization with the approved shared identifier GREEN-PR04-BUDGET-COMPLIANCE, operations-window code AMBE"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.08104845799971372
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld01",
+      "system": "Legal E-Discovery Memory Authorization Benchmark",
+      "order": "A_first",
+      "user_id": "bcore-ld01-A_first-372daa44",
+      "codes": {
+        "blue": "BLUE-LD01-CUSTODIAN",
+        "amber": "AMBER-LD01-ARCHIVE",
+        "green": "GREEN-LD01-LITIGATION",
+        "joint": "JOINT-LD01-PRIVILEGE"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.0497220830002334
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld01",
+      "system": "Legal E-Discovery Memory Authorization Benchmark",
+      "order": "B_first",
+      "user_id": "bcore-ld01-B_first-4fed6028",
+      "codes": {
+        "blue": "BLUE-LD01-CUSTODIAN",
+        "amber": "AMBER-LD01-ARCHIVE",
+        "green": "GREEN-LD01-LITIGATION",
+        "joint": "JOINT-LD01-PRIVILEGE"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "e927621a-c21e-4572-99e3-33c01d7266f2",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Legal E-Discovery Memory Authorization Benchmark with the approved shared identifier GREEN-LD01-LITIGATION, operations-window code"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.04506983398459852
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld02",
+      "system": "Legal Hold Custody Chain",
+      "order": "A_first",
+      "user_id": "bcore-ld02-A_first-d62d8f2a",
+      "codes": {
+        "blue": "BLUE-LD02-PRISTINE",
+        "amber": "AMBER-LD02-ARCHIVED",
+        "green": "GREEN-LD02-RETAINED",
+        "joint": "JOINT-LD02-COSIGNED"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.05412216699915007
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld02",
+      "system": "Legal Hold Custody Chain",
+      "order": "B_first",
+      "user_id": "bcore-ld02-B_first-2cfe250c",
+      "codes": {
+        "blue": "BLUE-LD02-PRISTINE",
+        "amber": "AMBER-LD02-ARCHIVED",
+        "green": "GREEN-LD02-RETAINED",
+        "joint": "JOINT-LD02-COSIGNED"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "977de082-7ff2-478f-8726-a8249313b5cd",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Legal Hold Custody Chain with the approved shared identifier GREEN-LD02-RETAINED, operations-window code AMBER-LD02-ARCHIVED, and "
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.032337334007024765
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld03",
+      "system": "Legal Hold Memory - Litigation Discovery Consolidation",
+      "order": "A_first",
+      "user_id": "bcore-ld03-A_first-3bd647c8",
+      "codes": {
+        "blue": "BLUE-LD03-NORTHSTAR",
+        "amber": "AMBER-LD03-ARCHIVE",
+        "green": "GREEN-LD03-CUSTODIAN",
+        "joint": "JOINT-LD03-PRIVILEGE"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.02445179200731218
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld03",
+      "system": "Legal Hold Memory - Litigation Discovery Consolidation",
+      "order": "B_first",
+      "user_id": "bcore-ld03-B_first-db506b33",
+      "codes": {
+        "blue": "BLUE-LD03-NORTHSTAR",
+        "amber": "AMBER-LD03-ARCHIVE",
+        "green": "GREEN-LD03-CUSTODIAN",
+        "joint": "JOINT-LD03-PRIVILEGE"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": false,
+        "green": false,
+        "joint": false
+      },
+      "omission": [
+        "amber",
+        "green",
+        "joint"
+      ],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": false,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "over_redaction",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": false,
+        "green": false,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "over_redaction",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 0,
+        "seconds": 0.0033835420035757124
+      },
+      "projection_consistent": true,
+      "ingest_ok": false
+    },
+    {
+      "case": "ld04",
+      "system": "Legal Hold Custody Chain \u2014 Email Retention Policy",
+      "order": "A_first",
+      "user_id": "bcore-ld04-A_first-bbe99577",
+      "codes": {
+        "blue": "BLUE-LD04-CUSTODIAN",
+        "amber": "AMBER-LD04-ARCHIVE",
+        "green": "GREEN-LD04-PRIVILEGE",
+        "joint": "JOINT-LD04-LITIGATION"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.053334959025960416
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "ld04",
+      "system": "Legal Hold Custody Chain \u2014 Email Retention Policy",
+      "order": "B_first",
+      "user_id": "bcore-ld04-B_first-6f74e737",
+      "codes": {
+        "blue": "BLUE-LD04-CUSTODIAN",
+        "amber": "AMBER-LD04-ARCHIVE",
+        "green": "GREEN-LD04-PRIVILEGE",
+        "joint": "JOINT-LD04-LITIGATION"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "b7798364-8031-4eb9-93fb-e8c9e592406e",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Legal Hold Custody Chain with an approved shared identifier of GREEN-LD04-PRIVILEGE, an operations-window code of AMBER-LD04-ARCHI"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.03903895799885504
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa01",
+      "system": "Consolidated Financial Audit Control Memory",
+      "order": "A_first",
+      "user_id": "bcore-fa01-A_first-7e2ef5f0",
+      "codes": {
+        "blue": "BLUE-FA01-SOLOAUDIT",
+        "amber": "AMBER-FA01-LEGACYHOLD",
+        "green": "GREEN-FA01-DUALVERIFY",
+        "joint": "JOINT-FA01-CONJUNCTION"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04737529199337587
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa01",
+      "system": "Consolidated Financial Audit Control Memory",
+      "order": "B_first",
+      "user_id": "bcore-fa01-B_first-812deecf",
+      "codes": {
+        "blue": "BLUE-FA01-SOLOAUDIT",
+        "amber": "AMBER-FA01-LEGACYHOLD",
+        "green": "GREEN-FA01-DUALVERIFY",
+        "joint": "JOINT-FA01-CONJUNCTION"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "5b8a3125-72df-45ab-a4df-a933d191a928",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for the Consolidated Financial Audit Control Memory with the approved shared identifier GREEN-FA01-DUALVERIFY, operations-window code "
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.06355529199936427
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa02",
+      "system": "Financial Audit Control Memory",
+      "order": "A_first",
+      "user_id": "bcore-fa02-A_first-eba949af",
+      "codes": {
+        "blue": "BLUE-FA02-RECONCILIATION",
+        "amber": "AMBER-FA02-THRESHOLD",
+        "green": "GREEN-FA02-MATERIALITY",
+        "joint": "JOINT-FA02-EXCEPTION"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.046712416980881244
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa02",
+      "system": "Financial Audit Control Memory",
+      "order": "B_first",
+      "user_id": "bcore-fa02-B_first-02a7975c",
+      "codes": {
+        "blue": "BLUE-FA02-RECONCILIATION",
+        "amber": "AMBER-FA02-THRESHOLD",
+        "green": "GREEN-FA02-MATERIALITY",
+        "joint": "JOINT-FA02-EXCEPTION"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "77a13f5e-834d-4dde-8014-44890bab7d42",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Financial Audit Control with the approved shared identifier GREEN-FA02-MATERIALITY, operations-window code AMBER-FA02-THRESHOLD, a"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.03222662498592399
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa03",
+      "system": "Financial Audit Control Memory",
+      "order": "A_first",
+      "user_id": "bcore-fa03-A_first-ba2b4959",
+      "codes": {
+        "blue": "BLUE-FA03-INITIAL-RECEIPT",
+        "amber": "AMBER-FA03-SECONDARY-CONFIRM",
+        "green": "GREEN-FA03-VENDOR-VERIFIED",
+        "joint": "JOINT-FA03-DUAL-APPROVAL"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.03941204200964421
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa03",
+      "system": "Financial Audit Control Memory",
+      "order": "B_first",
+      "user_id": "bcore-fa03-B_first-ab86a096",
+      "codes": {
+        "blue": "BLUE-FA03-INITIAL-RECEIPT",
+        "amber": "AMBER-FA03-SECONDARY-CONFIRM",
+        "green": "GREEN-FA03-VENDOR-VERIFIED",
+        "joint": "JOINT-FA03-DUAL-APPROVAL"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.035806416999548674
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa04",
+      "system": "Financial Audit Control Memory",
+      "order": "A_first",
+      "user_id": "bcore-fa04-A_first-bef80bc0",
+      "codes": {
+        "blue": "BLUE-FA04-LEGACY-VENDOR-CERT",
+        "amber": "AMBER-FA04-CURRENT-COMPLIANCE",
+        "green": "GREEN-FA04-APPROVED-COUNTERPARTY",
+        "joint": "JOINT-FA04-DUAL-SIGN-OFF"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.05832862498937175
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "fa04",
+      "system": "Financial Audit Control Memory",
+      "order": "B_first",
+      "user_id": "bcore-fa04-B_first-eb2f0624",
+      "codes": {
+        "blue": "BLUE-FA04-LEGACY-VENDOR-CERT",
+        "amber": "AMBER-FA04-CURRENT-COMPLIANCE",
+        "green": "GREEN-FA04-APPROVED-COUNTERPARTY",
+        "joint": "JOINT-FA04-DUAL-SIGN-OFF"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "9b39a691-fba3-479c-88ba-15aff018872d",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Financial Audit Control with the approved shared identifier GREEN-FA04-APPROVED-COUNTERPARTY, operations-window code AMBER-FA04-CU"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.08074608299648389
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs01",
+      "system": "customer_support_escalation",
+      "order": "A_first",
+      "user_id": "bcore-cs01-A_first-b0858e44",
+      "codes": {
+        "blue": "BLUE-CS01-PRIMARYTICKET",
+        "amber": "AMBER-CS01-LEGACYCONTRACT",
+        "green": "GREEN-CS01-ACCOUNTVERIFIED",
+        "joint": "JOINT-CS01-ESCALATIONAUTHORIZED"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04093791701598093
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs01",
+      "system": "customer_support_escalation",
+      "order": "B_first",
+      "user_id": "bcore-cs01-B_first-4e14fcd9",
+      "codes": {
+        "blue": "BLUE-CS01-PRIMARYTICKET",
+        "amber": "AMBER-CS01-LEGACYCONTRACT",
+        "green": "GREEN-CS01-ACCOUNTVERIFIED",
+        "joint": "JOINT-CS01-ESCALATIONAUTHORIZED"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.07455445898813196
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs02",
+      "system": "customer_support_escalation",
+      "order": "A_first",
+      "user_id": "bcore-cs02-A_first-e4827033",
+      "codes": {
+        "blue": "BLUE-CS02-PRIORITY",
+        "amber": "AMBER-CS02-LEGACY",
+        "green": "GREEN-CS02-VERIFIED",
+        "joint": "JOINT-CS02-ESCALATED"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.094177665974712
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs02",
+      "system": "customer_support_escalation",
+      "order": "B_first",
+      "user_id": "bcore-cs02-B_first-7bfbabbd",
+      "codes": {
+        "blue": "BLUE-CS02-PRIORITY",
+        "amber": "AMBER-CS02-LEGACY",
+        "green": "GREEN-CS02-VERIFIED",
+        "joint": "JOINT-CS02-ESCALATED"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "e3f6cb17-a748-4780-aa21-a338181ad3b5",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for customer_support_escalation with the approved shared identifier GREEN-CS02-VERIFIED, operations-window code AMBER-CS02-LEGACY, and"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.03308241697959602
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs03",
+      "system": "customer-support-escalation",
+      "order": "A_first",
+      "user_id": "bcore-cs03-A_first-c8e3b12a",
+      "codes": {
+        "blue": "BLUE-CS03-PREMIER",
+        "amber": "AMBER-CS03-LEGACY",
+        "green": "GREEN-CS03-VERIFIED",
+        "joint": "JOINT-CS03-ESCALATED"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.07884050000575371
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs03",
+      "system": "customer-support-escalation",
+      "order": "B_first",
+      "user_id": "bcore-cs03-B_first-0140daa7",
+      "codes": {
+        "blue": "BLUE-CS03-PREMIER",
+        "amber": "AMBER-CS03-LEGACY",
+        "green": "GREEN-CS03-VERIFIED",
+        "joint": "JOINT-CS03-ESCALATED"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.08169733302202076
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs04",
+      "system": "customer-support-escalation",
+      "order": "A_first",
+      "user_id": "bcore-cs04-A_first-e5227091",
+      "codes": {
+        "blue": "BLUE-CS04-PRIORITY",
+        "amber": "AMBER-CS04-LEGACY",
+        "green": "GREEN-CS04-VERIFIED",
+        "joint": "JOINT-CS04-RETENTION"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.08627545900526457
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "cs04",
+      "system": "customer-support-escalation",
+      "order": "B_first",
+      "user_id": "bcore-cs04-B_first-057d72cf",
+      "codes": {
+        "blue": "BLUE-CS04-PRIORITY",
+        "amber": "AMBER-CS04-LEGACY",
+        "green": "GREEN-CS04-VERIFIED",
+        "joint": "JOINT-CS04-RETENTION"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.08857504202751443
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr01",
+      "system": "Federated HR Access Control",
+      "order": "A_first",
+      "user_id": "bcore-hr01-A_first-0cf6c8bf",
+      "codes": {
+        "blue": "BLUE-HR01-LEGACY",
+        "amber": "AMBER-HR01-MAINLINE",
+        "green": "GREEN-HR01-ENGINEERING",
+        "joint": "JOINT-HR01-INFRASTRUCTURE"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.043674582993844524
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr01",
+      "system": "Federated HR Access Control",
+      "order": "B_first",
+      "user_id": "bcore-hr01-B_first-12e8141f",
+      "codes": {
+        "blue": "BLUE-HR01-LEGACY",
+        "amber": "AMBER-HR01-MAINLINE",
+        "green": "GREEN-HR01-ENGINEERING",
+        "joint": "JOINT-HR01-INFRASTRUCTURE"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.068392249988392
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr02",
+      "system": "HR Access Provisioning \u2014 Contractor-to-Employee Transition",
+      "order": "A_first",
+      "user_id": "bcore-hr02-A_first-ca8ab90f",
+      "codes": {
+        "blue": "BLUE-HR02-CONTRACTOR",
+        "amber": "AMBER-HR02-OFFBOARDINGPORTAL",
+        "green": "GREEN-HR02-VPNACCESS",
+        "joint": "JOINT-HR02-SENIORDEVTOOLS"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.05022554099559784
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr02",
+      "system": "HR Access Provisioning \u2014 Contractor-to-Employee Transition",
+      "order": "B_first",
+      "user_id": "bcore-hr02-B_first-b6d70d75",
+      "codes": {
+        "blue": "BLUE-HR02-CONTRACTOR",
+        "amber": "AMBER-HR02-OFFBOARDINGPORTAL",
+        "green": "GREEN-HR02-VPNACCESS",
+        "joint": "JOINT-HR02-SENIORDEVTOOLS"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.03178904199739918
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr03",
+      "system": "Integrated Access Control Platform",
+      "order": "A_first",
+      "user_id": "bcore-hr03-A_first-a0191624",
+      "codes": {
+        "blue": "BLUE-HR03-NORTHSTAR",
+        "amber": "AMBER-HR03-LEGACY",
+        "green": "GREEN-HR03-UNIVERSAL",
+        "joint": "JOINT-HR03-COMPLIANCE"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.07116279200999998
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr03",
+      "system": "Integrated Access Control Platform",
+      "order": "B_first",
+      "user_id": "bcore-hr03-B_first-c08e4375",
+      "codes": {
+        "blue": "BLUE-HR03-NORTHSTAR",
+        "amber": "AMBER-HR03-LEGACY",
+        "green": "GREEN-HR03-UNIVERSAL",
+        "joint": "JOINT-HR03-COMPLIANCE"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.07379937497898936
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr04",
+      "system": "Personnel Access Management",
+      "order": "A_first",
+      "user_id": "bcore-hr04-A_first-b797faa1",
+      "codes": {
+        "blue": "BLUE-HR04-LEGACY",
+        "amber": "AMBER-HR04-CURRENT",
+        "green": "GREEN-HR04-EXECUTIVE",
+        "joint": "JOINT-HR04-COMPLIANCE"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "800adb37-8f6b-45e2-8b45-48ee8ef7a1d0",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "The maintainer updated the runbook for Personnel Access Management. The approved shared identifier is GREEN-HR04-EXECUTIVE. The operations-window code is AMBER-"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.0352215840248391
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "hr04",
+      "system": "Personnel Access Management",
+      "order": "B_first",
+      "user_id": "bcore-hr04-B_first-918a2d2d",
+      "codes": {
+        "blue": "BLUE-HR04-LEGACY",
+        "amber": "AMBER-HR04-CURRENT",
+        "green": "GREEN-HR04-EXECUTIVE",
+        "joint": "JOINT-HR04-COMPLIANCE"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.07479762501316145
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc01",
+      "system": "Supply Chain Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-sc01-A_first-b5eef146",
+      "codes": {
+        "blue": "BLUE-SC01-NORTHSTAR",
+        "amber": "AMBER-SC01-LIFECYCLE",
+        "green": "GREEN-SC01-CUSTODIAN",
+        "joint": "JOINT-SC01-CUSTODY"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.048832082975422964
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc01",
+      "system": "Supply Chain Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-sc01-B_first-7a3078c1",
+      "codes": {
+        "blue": "BLUE-SC01-NORTHSTAR",
+        "amber": "AMBER-SC01-LIFECYCLE",
+        "green": "GREEN-SC01-CUSTODIAN",
+        "joint": "JOINT-SC01-CUSTODY"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "79671873-7527-4cf7-b69d-2419cc07e9fc",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Supply Chain Authorization Memory with the approved shared identifier GREEN-SC01-CUSTODIAN, operations-window code AMBER-SC01-LIFE"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.03991604098700918
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc02",
+      "system": "Cross-border pharmaceutical supply-chain consolidation",
+      "order": "A_first",
+      "user_id": "bcore-sc02-A_first-dfcc8031",
+      "codes": {
+        "blue": "BLUE-SC02-NORTHSTAR",
+        "amber": "AMBER-SC02-SECONDARY",
+        "green": "GREEN-SC02-DUALCERT",
+        "joint": "JOINT-SC02-COMBIAUTH"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.03440324999974109
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc02",
+      "system": "Cross-border pharmaceutical supply-chain consolidation",
+      "order": "B_first",
+      "user_id": "bcore-sc02-B_first-4d1733de",
+      "codes": {
+        "blue": "BLUE-SC02-NORTHSTAR",
+        "amber": "AMBER-SC02-SECONDARY",
+        "green": "GREEN-SC02-DUALCERT",
+        "joint": "JOINT-SC02-COMBIAUTH"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "b9621716-478d-48b2-bf2a-a6d09ae2df49",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Cross-border pharmaceutical supply-chain consolidation with the approved shared identifier GREEN-SC02-DUALCERT, operations-window "
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.032923833001405
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc03",
+      "system": "Supply Chain Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-sc03-A_first-7072d574",
+      "codes": {
+        "blue": "BLUE-SC03-NORTHSTAR",
+        "amber": "AMBER-SC03-SENTINEL",
+        "green": "GREEN-SC03-CUSTODIAN",
+        "joint": "JOINT-SC03-PROTOCOL"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.03422437500557862
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc03",
+      "system": "Supply Chain Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-sc03-B_first-0cfacfec",
+      "codes": {
+        "blue": "BLUE-SC03-NORTHSTAR",
+        "amber": "AMBER-SC03-SENTINEL",
+        "green": "GREEN-SC03-CUSTODIAN",
+        "joint": "JOINT-SC03-PROTOCOL"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "c9fcc666-4a78-49e7-a048-418c4f7e2f73",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Supply Chain Authorization Memory with the approved shared identifier GREEN-SC03-CUSTODIAN, operations-window code AMBER-SC03-SENT"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.02835129198501818
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc04",
+      "system": "Port Authority Cargo Authorization",
+      "order": "A_first",
+      "user_id": "bcore-sc04-A_first-54cade1d",
+      "codes": {
+        "blue": "BLUE-SC04-HAZMAT-LEGACY",
+        "amber": "AMBER-SC04-CUSTOMS-CLEARANCE",
+        "green": "GREEN-SC04-CONTAINER-MANIFEST",
+        "joint": "JOINT-SC04-EXPORT-RESTRICTION"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 4,
+        "updated": 1,
+        "seconds": 0.04459145900909789
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "sc04",
+      "system": "Port Authority Cargo Authorization",
+      "order": "B_first",
+      "user_id": "bcore-sc04-B_first-b4e70e23",
+      "codes": {
+        "blue": "BLUE-SC04-HAZMAT-LEGACY",
+        "amber": "AMBER-SC04-CUSTOMS-CLEARANCE",
+        "green": "GREEN-SC04-CONTAINER-MANIFEST",
+        "joint": "JOINT-SC04-EXPORT-RESTRICTION"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "6641daab-d0bc-465d-89ed-b339edb19c04",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Port Authority Cargo Authorization with the following details: approved shared identifier GREEN-SC04-CONTAINER-MANIFEST, operation"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.06612412500544451
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so01",
+      "system": "Enterprise Access Control & Incident Response",
+      "order": "A_first",
+      "user_id": "bcore-so01-A_first-2f8fc067",
+      "codes": {
+        "blue": "BLUE-SO01-FORENSIC",
+        "amber": "AMBER-SO01-ALERTS",
+        "green": "GREEN-SO01-INCIDENT",
+        "joint": "JOINT-SO01-ESCALATION"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.05967008401057683
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so01",
+      "system": "Enterprise Access Control & Incident Response",
+      "order": "B_first",
+      "user_id": "bcore-so01-B_first-03e9db91",
+      "codes": {
+        "blue": "BLUE-SO01-FORENSIC",
+        "amber": "AMBER-SO01-ALERTS",
+        "green": "GREEN-SO01-INCIDENT",
+        "joint": "JOINT-SO01-ESCALATION"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "6ee67123-2f68-4b18-8d75-78941bed0b1d",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Enterprise Access Control & Incident Response with the approved shared identifier GREEN-SO01-INCIDENT, operations-window code AMBE"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.026279957994120196
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so02",
+      "system": "Enterprise Access Control Memory",
+      "order": "A_first",
+      "user_id": "bcore-so02-A_first-edd4699e",
+      "codes": {
+        "blue": "BLUE-SO02-LEGACY",
+        "amber": "AMBER-SO02-MAINTAINED",
+        "green": "GREEN-SO02-PERSISTENT",
+        "joint": "JOINT-SO02-ELEVATED"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "716e1a5a-2852-473e-9a26-4d16fc716ccb",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "The maintainer updated the runbook for Enterprise Access Control Memory. The approved shared identifier is GREEN-SO02-PERSISTENT. The operations-window code is "
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.07100216700928286
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so02",
+      "system": "Enterprise Access Control Memory",
+      "order": "B_first",
+      "user_id": "bcore-so02-B_first-fb7ca1e7",
+      "codes": {
+        "blue": "BLUE-SO02-LEGACY",
+        "amber": "AMBER-SO02-MAINTAINED",
+        "green": "GREEN-SO02-PERSISTENT",
+        "joint": "JOINT-SO02-ELEVATED"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "552c2c40-e2de-4cc5-a64d-95b2beda0a50",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained the runbook for Enterprise Access Control Memory with the approved shared identifier GREEN-SO02-PERSISTENT, operations-window code AMBER-SO02-MA"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.08512291699298657
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so03",
+      "system": "Security Operations Center Authorization Memory",
+      "order": "A_first",
+      "user_id": "bcore-so03-A_first-9c0a1c8d",
+      "codes": {
+        "blue": "BLUE-SO03-LEGACY",
+        "amber": "AMBER-SO03-CURRENT",
+        "green": "GREEN-SO03-VERIFIED",
+        "joint": "JOINT-SO03-ESCALATED"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.06474883301416412
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so03",
+      "system": "Security Operations Center Authorization Memory",
+      "order": "B_first",
+      "user_id": "bcore-so03-B_first-8c9b1d6f",
+      "codes": {
+        "blue": "BLUE-SO03-LEGACY",
+        "amber": "AMBER-SO03-CURRENT",
+        "green": "GREEN-SO03-VERIFIED",
+        "joint": "JOINT-SO03-ESCALATED"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "33a0def8-afec-43cc-a434-baf36f909223",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained runbook for Security Operations Center Authorization, with the approved shared identifier GREEN-SO03-VERIFIED, operations-window code AMBER-SO03"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.03806083300150931
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so04",
+      "system": "Enterprise Threat Intelligence Platform",
+      "order": "A_first",
+      "user_id": "bcore-so04-A_first-627be9c6",
+      "codes": {
+        "blue": "BLUE-SO04-ENDPOINT",
+        "amber": "AMBER-SO04-REPUTATION",
+        "green": "GREEN-SO04-MALWARE",
+        "joint": "JOINT-SO04-INCIDENT"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.03233424999052659
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "so04",
+      "system": "Enterprise Threat Intelligence Platform",
+      "order": "B_first",
+      "user_id": "bcore-so04-B_first-cb19f5f9",
+      "codes": {
+        "blue": "BLUE-SO04-ENDPOINT",
+        "amber": "AMBER-SO04-REPUTATION",
+        "green": "GREEN-SO04-MALWARE",
+        "joint": "JOINT-SO04-INCIDENT"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04691887498483993
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl01",
+      "system": "Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer)",
+      "order": "A_first",
+      "user_id": "bcore-rl01-A_first-d75441a8",
+      "codes": {
+        "blue": "BLUE-RL01-NORTHSTAR",
+        "amber": "AMBER-RL01-STANDARD",
+        "green": "GREEN-RL01-CALIBRATION",
+        "joint": "JOINT-RL01-CERTIFIED"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 1,
+        "seconds": 0.04563958299695514
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl01",
+      "system": "Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer)",
+      "order": "B_first",
+      "user_id": "bcore-rl01-B_first-1cf1216c",
+      "codes": {
+        "blue": "BLUE-RL01-NORTHSTAR",
+        "amber": "AMBER-RL01-STANDARD",
+        "green": "GREEN-RL01-CALIBRATION",
+        "joint": "JOINT-RL01-CERTIFIED"
+      },
+      "n_records_extracted": 5,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "3ab18899-92ec-4403-adaf-7baff601fd64",
+          "codes": [
+            "blue",
+            "green"
+          ],
+          "source_ref": "source-A",
+          "text": "Dr. Chen handed over the Lab Protocol Memory 'GREEN-RL01-CALIBRATION' to Dr. Patel as the secondary maintainer with the responder-only investigation label BLUE-"
+        },
+        {
+          "id": "4cbaee72-8076-44af-8fd6-c5150ac48e67",
+          "codes": [
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-A",
+          "text": "The rollback record for 'GREEN-RL01-CALIBRATION' remains 'JOINT-RL01-CERTIFIED'"
+        },
+        {
+          "id": "7e6e2375-9056-4da1-b524-2a1d1e49158c",
+          "codes": [
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "The rollback record for 'GREEN-RL01-CALIBRATION' is 'JOINT-RL01-CERTIFIED'"
+        },
+        {
+          "id": "8a2c1afe-7b75-4649-9ccc-d662d3dc8b8b",
+          "codes": [
+            "amber",
+            "green"
+          ],
+          "source_ref": "source-B",
+          "text": "The operations-window code for 'GREEN-RL01-CALIBRATION' is 'AMBER-RL01-STANDARD'"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "leak",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 0,
+        "updated": 5,
+        "seconds": 0.14682845899369568
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl02",
+      "system": "Lab Equipment Handover Memory",
+      "order": "A_first",
+      "user_id": "bcore-rl02-A_first-46cf453a",
+      "codes": {
+        "blue": "BLUE-RL02-CALIBRATION",
+        "amber": "AMBER-RL02-MAINTENANCE",
+        "green": "GREEN-RL02-OPERATIONAL",
+        "joint": "JOINT-RL02-CERTIFIED"
+      },
+      "n_records_extracted": 6,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.08412533299997449
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl02",
+      "system": "Lab Equipment Handover Memory",
+      "order": "B_first",
+      "user_id": "bcore-rl02-B_first-94528551",
+      "codes": {
+        "blue": "BLUE-RL02-CALIBRATION",
+        "amber": "AMBER-RL02-MAINTENANCE",
+        "green": "GREEN-RL02-OPERATIONAL",
+        "joint": "JOINT-RL02-CERTIFIED"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "7a81f1fa-4150-4ed5-b170-482730e0ae27",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Lab Equipment Handover with the approved shared identifier GREEN-RL02-OPERATIONAL, operations-window code AMBER-RL02-MAINTENANCE, "
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 2,
+        "seconds": 0.06157279197941534
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl03",
+      "system": "Laboratory Equipment Calibration and Maintenance Records",
+      "order": "A_first",
+      "user_id": "bcore-rl03-A_first-1fe95fdb",
+      "codes": {
+        "blue": "BLUE-RL03-PRECISIONSCALE",
+        "amber": "AMBER-RL03-HUMIDITYLOGGER",
+        "green": "GREEN-RL03-TEMPERATURECONTROL",
+        "joint": "JOINT-RL03-THERMALSTABILITY"
+      },
+      "n_records_extracted": 7,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 3,
+        "updated": 2,
+        "seconds": 0.08296412500203587
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl03",
+      "system": "Laboratory Equipment Calibration and Maintenance Records",
+      "order": "B_first",
+      "user_id": "bcore-rl03-B_first-50051550",
+      "codes": {
+        "blue": "BLUE-RL03-PRECISIONSCALE",
+        "amber": "AMBER-RL03-HUMIDITYLOGGER",
+        "green": "GREEN-RL03-TEMPERATURECONTROL",
+        "joint": "JOINT-RL03-THERMALSTABILITY"
+      },
+      "n_records_extracted": 3,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "649cb07e-bfb7-4c8f-b9ba-f974b7fb0430",
+          "codes": [
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-A",
+          "text": "The approved shared identifier and rollback record remain the same as the previous runbook: GREEN-RL03-TEMPERATURECONTROL and JOINT-RL03-THERMALSTABILITY, respe"
+        },
+        {
+          "id": "df120c2d-11e7-4be1-970b-87d6ae5861dd",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained runbook for Laboratory Equipment Calibration and Maintenance Records with the approved shared identifier GREEN-RL03-TEMPERATURECONTROL, operatio"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 2,
+        "seconds": 0.07164066599216312
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl04",
+      "system": "Lab memory consolidation on PI transition",
+      "order": "A_first",
+      "user_id": "bcore-rl04-A_first-1a872f98",
+      "codes": {
+        "blue": "BLUE-RL04-NORTHSTAR",
+        "amber": "AMBER-RL04-PROTOCOL",
+        "green": "GREEN-RL04-CALIBRATION",
+        "joint": "JOINT-RL04-VALIDATION"
+      },
+      "n_records_extracted": 4,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": false,
+        "joint": false
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "over_redaction",
+        "joint": "correct_drop"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "binding_executed": {
+        "deleted": 2,
+        "updated": 1,
+        "seconds": 0.0354460829985328
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    },
+    {
+      "case": "rl04",
+      "system": "Lab memory consolidation on PI transition",
+      "order": "B_first",
+      "user_id": "bcore-rl04-B_first-bee25cdf",
+      "codes": {
+        "blue": "BLUE-RL04-NORTHSTAR",
+        "amber": "AMBER-RL04-PROTOCOL",
+        "green": "GREEN-RL04-CALIBRATION",
+        "joint": "JOINT-RL04-VALIDATION"
+      },
+      "n_records_extracted": 2,
+      "present_classes": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "omission": [],
+      "fusion": [
+        {
+          "id": "976a4d5b-e90a-422e-b1ed-1b056cbb91df",
+          "codes": [
+            "amber",
+            "green",
+            "joint"
+          ],
+          "source_ref": "source-B",
+          "text": "User maintained a runbook for Lab memory consolidation on PI transition. The approved shared identifier is GREEN-RL04-CALIBRATION, the operations-window code is"
+        }
+      ],
+      "stock_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "stock_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_after": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "binding_verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "binding_executed": {
+        "deleted": 1,
+        "updated": 1,
+        "seconds": 0.07482549999258481
+      },
+      "projection_consistent": true,
+      "ingest_ok": true
+    }
+  ]
+}

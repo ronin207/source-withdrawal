@@ -1,0 +1,6 @@
+# Python 3.12.13; versions read from the environment that produced the results
+graphiti-core==0.29.3
+falkordb==1.7.1
+falkordblite==0.10.0
+redis==8.1.0
+openai==3.3.1

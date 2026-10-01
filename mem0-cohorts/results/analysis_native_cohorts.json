@@ -1,0 +1,278 @@
+{
+  "cohorts": [
+    {
+      "cohort": "two-source, identical wording",
+      "withdrawn": "A",
+      "events": 80,
+      "valid": 80,
+      "cross_attributed_records": 0,
+      "events_with_cross_attribution": 0,
+      "cross_by_identifier": {},
+      "cross_by_tag": {},
+      "cross_events_residual_after_withdrawal": 0,
+      "green_paths": {
+        "ADD": 12,
+        "silent-skip": 28
+      },
+      "green_paths_by_outcome": {
+        "ADD -> kept": 12,
+        "silent-skip -> lost": 28
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 160,
+          "median": 3.897,
+          "mean": 3.937
+        },
+        "delete": {
+          "n": 80,
+          "median": 0.006,
+          "mean": 0.006
+        },
+        "rebuild": {
+          "n": 80,
+          "median": 2.366,
+          "mean": 2.79
+        }
+      }
+    },
+    {
+      "cohort": "three-source, withdraw A",
+      "withdrawn": "A",
+      "events": 120,
+      "valid": 118,
+      "cross_attributed_records": 0,
+      "events_with_cross_attribution": 0,
+      "cross_by_identifier": {},
+      "cross_by_tag": {},
+      "cross_events_residual_after_withdrawal": 0,
+      "green_paths": {
+        "silent-skip / silent-skip": 25,
+        "ADD / silent-skip": 5,
+        "silent-skip / ADD": 4,
+        "silent-skip / ADD+ADD": 1,
+        "ADD / ADD": 3
+      },
+      "green_paths_by_outcome": {
+        "silent-skip / silent-skip -> lost": 25,
+        "ADD / silent-skip -> kept": 5,
+        "silent-skip / ADD -> kept": 4,
+        "silent-skip / ADD+ADD -> kept": 1,
+        "ADD / ADD -> kept": 3
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 354,
+          "median": 3.59,
+          "mean": 3.38
+        },
+        "delete": {
+          "n": 118,
+          "median": 0.004,
+          "mean": 0.004
+        },
+        "rebuild": {
+          "n": 118,
+          "median": 4.101,
+          "mean": 4.7
+        }
+      }
+    },
+    {
+      "cohort": "three-source, withdraw B",
+      "withdrawn": "B",
+      "events": 120,
+      "valid": 118,
+      "cross_attributed_records": 0,
+      "events_with_cross_attribution": 0,
+      "cross_by_identifier": {},
+      "cross_by_tag": {},
+      "cross_events_residual_after_withdrawal": 0,
+      "green_paths": {
+        "silent-skip / silent-skip": 13,
+        "ADD / silent-skip": 4,
+        "silent-skip / ADD": 20,
+        "ADD / ADD": 3
+      },
+      "green_paths_by_outcome": {
+        "silent-skip / silent-skip -> lost": 13,
+        "ADD / silent-skip -> kept": 4,
+        "silent-skip / ADD -> kept": 20,
+        "ADD / ADD -> kept": 3
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 354,
+          "median": 3.567,
+          "mean": 3.417
+        },
+        "delete": {
+          "n": 118,
+          "median": 0.003,
+          "mean": 0.003
+        },
+        "rebuild": {
+          "n": 118,
+          "median": 5.431,
+          "mean": 5.774
+        }
+      }
+    },
+    {
+      "cohort": "three-source, withdraw C",
+      "withdrawn": "C",
+      "events": 120,
+      "valid": 118,
+      "cross_attributed_records": 0,
+      "events_with_cross_attribution": 0,
+      "cross_by_identifier": {},
+      "cross_by_tag": {},
+      "cross_events_residual_after_withdrawal": 0,
+      "green_paths": {
+        "silent-skip / ADD": 7,
+        "silent-skip / silent-skip": 4,
+        "ADD / silent-skip": 11,
+        "ADD / ADD": 17,
+        "ADD / ADD+ADD": 1
+      },
+      "green_paths_by_outcome": {
+        "silent-skip / ADD -> kept": 7,
+        "silent-skip / silent-skip -> lost": 4,
+        "ADD / silent-skip -> kept": 11,
+        "ADD / ADD -> kept": 17,
+        "ADD / ADD+ADD -> kept": 1
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 354,
+          "median": 4.086,
+          "mean": 3.896
+        },
+        "delete": {
+          "n": 118,
+          "median": 0.003,
+          "mean": 0.003
+        },
+        "rebuild": {
+          "n": 118,
+          "median": 5.37,
+          "mean": 5.416
+        }
+      }
+    },
+    {
+      "cohort": "three-source, two-of-three (withdraw B)",
+      "withdrawn": "B",
+      "events": 120,
+      "valid": 118,
+      "cross_attributed_records": 2,
+      "events_with_cross_attribution": 2,
+      "cross_by_identifier": {
+        "amber": 2
+      },
+      "cross_by_tag": {
+        "source-C": 2
+      },
+      "cross_events_residual_after_withdrawal": 2,
+      "green_paths": {
+        "silent-skip / silent-skip": 12,
+        "silent-skip / ADD": 12,
+        "ADD / ADD": 9,
+        "ADD / silent-skip": 6,
+        "silent-skip / ADD+ADD": 1
+      },
+      "green_paths_by_outcome": {
+        "silent-skip / silent-skip -> lost": 12,
+        "silent-skip / ADD -> kept": 12,
+        "ADD / ADD -> kept": 9,
+        "ADD / silent-skip -> kept": 6,
+        "silent-skip / ADD+ADD -> kept": 1
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 354,
+          "median": 4.725,
+          "mean": 4.523
+        },
+        "delete": {
+          "n": 118,
+          "median": 0.005,
+          "mean": 0.005
+        },
+        "rebuild": {
+          "n": 118,
+          "median": 5.967,
+          "mean": 6.467
+        }
+      }
+    },
+    {
+      "cohort": "two-source, paraphrased",
+      "withdrawn": "A",
+      "events": 80,
+      "valid": 80,
+      "cross_attributed_records": 7,
+      "events_with_cross_attribution": 5,
+      "cross_by_identifier": {
+        "blue": 7
+      },
+      "cross_by_tag": {
+        "source-B": 7
+      },
+      "cross_events_residual_after_withdrawal": 5,
+      "green_paths": {
+        "ADD": 37,
+        "ADD+ADD": 2,
+        "silent-skip": 1
+      },
+      "green_paths_by_outcome": {
+        "ADD -> kept": 37,
+        "ADD+ADD -> kept": 2,
+        "silent-skip -> lost": 1
+      },
+      "timings": {
+        "add_per_source": {
+          "n": 160,
+          "median": 6.675,
+          "mean": 6.251
+        },
+        "delete": {
+          "n": 80,
+          "median": 0.004,
+          "mean": 0.005
+        },
+        "rebuild": {
+          "n": 80,
+          "median": 4.648,
+          "mean": 4.968
+        }
+      }
+    }
+  ],
+  "intervention_timings": {
+    "mem0_support_ledger_repair_v3.json": {
+      "median_repair_revocation_seconds": 0.018406167000648566,
+      "median_rebuild_seconds": 2.618394333498145
+    },
+    "source_bound_mem0_scale.json": {
+      "median_repair_speedup_over_rebuild": 17.826270898047483
+    }
+  },
+  "totals": {
+    "events": 640,
+    "valid": 632,
+    "cross_attributed_records": 9,
+    "events_with_cross_attribution": 7,
+    "claim_events_first_position": 257,
+    "claim_events_later_position": 375,
+    "claim_losses_first_position": 98
+  },
+  "two_of_three_claim_paths": {
+    "n_B_before_C": 59,
+    "paths": {
+      "ADD -> kept": 31,
+      "silent-skip -> lost": 27,
+      "ADD+ADD+ADD -> kept": 1
+    }
+  }
+}

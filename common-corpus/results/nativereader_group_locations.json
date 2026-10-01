@@ -1,0 +1,352 @@
+{
+ "nr-base-ir01-0cda295a": {
+  "case": "ir01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ir01-c92705ef": {
+  "case": "ir01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ir02-7aae816f": {
+  "case": "ir02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ir02-1ba61518": {
+  "case": "ir02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ir04-8f318b13": {
+  "case": "ir04",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ir04-82d10d39": {
+  "case": "ir04",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-sh01-80cc88a3": {
+  "case": "sh01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-sh01-8221d6c1": {
+  "case": "sh01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-sh02-2e03bc67": {
+  "case": "sh02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-sh02-96eb8d14": {
+  "case": "sh02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-sh03-fc1bf511": {
+  "case": "sh03",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-sh03-fdb357f7": {
+  "case": "sh03",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-sh04-c02b0997": {
+  "case": "sh04",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-sh04-f6fc9629": {
+  "case": "sh04",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-pr02-120fe9e7": {
+  "case": "pr02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-pr02-9c880a0a": {
+  "case": "pr02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-pr03-aff2f2f8": {
+  "case": "pr03",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-pr03-8b339997": {
+  "case": "pr03",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-pr04-71883937": {
+  "case": "pr04",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-pr04-e2016663": {
+  "case": "pr04",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ld01-730f3b0b": {
+  "case": "ld01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ld01-c997b8bc": {
+  "case": "ld01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ld02-cfcff581": {
+  "case": "ld02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ld02-c99d3d19": {
+  "case": "ld02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ld03-e06417cb": {
+  "case": "ld03",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-ld03-ab970fea": {
+  "case": "ld03",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-cs01-b34fb780": {
+  "case": "cs01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-cs01-886670f0": {
+  "case": "cs01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-cs03-6d032f53": {
+  "case": "cs03",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-cs03-c77bb666": {
+  "case": "cs03",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-cs04-a984d757": {
+  "case": "cs04",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-cs04-30962c82": {
+  "case": "cs04",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-hr01-20bba78e": {
+  "case": "hr01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-hr01-971d2336": {
+  "case": "hr01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-sc03-318b431d": {
+  "case": "sc03",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-sc03-de85962a": {
+  "case": "sc03",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-so01-307b1e7a": {
+  "case": "so01",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-so01-5996657e": {
+  "case": "so01",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-so02-d02ac883": {
+  "case": "so02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-so02-cf8f465f": {
+  "case": "so02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-rl02-2d0dfe61": {
+  "case": "rl02",
+  "kind": "post",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-bonly-rl02-8ddb6748": {
+  "case": "rl02",
+  "kind": "bonly",
+  "file": "state/nativereader-full-4b93e5/graphiti-falkor.db"
+ },
+ "nr-base-ir03-7ee6c5c9": {
+  "case": "ir03",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-ir03-b764c811": {
+  "case": "ir03",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-ld04-5063d3b4": {
+  "case": "ld04",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-ld04-13d2d145": {
+  "case": "ld04",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-fa01-9f91df68": {
+  "case": "fa01",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-fa01-8f80bdf3": {
+  "case": "fa01",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-fa04-4ddf7863": {
+  "case": "fa04",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-fa04-39e9ab4f": {
+  "case": "fa04",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-cs02-aa2c445a": {
+  "case": "cs02",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-cs02-8068aae8": {
+  "case": "cs02",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-hr02-f8934b5a": {
+  "case": "hr02",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-hr02-91017f70": {
+  "case": "hr02",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-hr04-d6710ce0": {
+  "case": "hr04",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-hr04-1cf98e9b": {
+  "case": "hr04",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-sc01-bcc159da": {
+  "case": "sc01",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-sc01-670c86de": {
+  "case": "sc01",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-sc02-82a05fa0": {
+  "case": "sc02",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-sc02-d2c2efe6": {
+  "case": "sc02",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-sc04-35b39c91": {
+  "case": "sc04",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-sc04-90b0c08e": {
+  "case": "sc04",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-so03-f1b020af": {
+  "case": "so03",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-so03-951eb69d": {
+  "case": "so03",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-rl01-a663c7b8": {
+  "case": "rl01",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-rl01-926c8b51": {
+  "case": "rl01",
+  "kind": "bonly",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-base-rl03-0aab279d": {
+  "case": "rl03",
+  "kind": "post",
+  "file": "state/nativereader-retry-a0e54f/graphiti-falkor.db"
+ },
+ "nr-bonly-rl03-241f29ea": {
+  "case": "rl03",
+  "kind": "bonly",
+  "file": null
+ },
+ "nr-base-rl04-daf3c57e": {
+  "case": "rl04",
+  "kind": "post",
+  "file": null
+ },
+ "nr-bonly-rl04-a3d41b64": {
+  "case": "rl04",
+  "kind": "bonly",
+  "file": null
+ }
+}

@@ -1,0 +1,742 @@
+{
+ "events": 40,
+ "by_branch": {
+  "extractor_omitted": 20,
+  "hash_skip": 14,
+  "stored_twice": 6
+ },
+ "losses": 34,
+ "losses_by_branch": {
+  "extractor_omitted": 20,
+  "hash_skip": 14
+ },
+ "survivals_by_branch": {
+  "stored_twice": 6
+ },
+ "note": "fresh ingestion of the order-cohort design (A-B), mem0 2.0.18 vendored, mistral:latest, temperature 0; the outcome counts here are this run's, not the paper's 28/40",
+ "event_records": [
+  {
+   "case": "ir01",
+   "run_id": "branchlog-ir01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Atlas API handbook",
+    "Atlas API has active calendar code AMBER-IR01-WINDOW"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ir02",
+   "run_id": "branchlog-ir02-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current handbook for Beacon Payments is being used",
+    "The active calendar code for Beacon Payments is AMBER-IR02-COMMS"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ir03",
+   "run_id": "branchlog-ir03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Orion Data Pipeline handbook",
+    "Orion Data Pipeline has active calendar code AMBER-IR03-RECOVERY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ir04",
+   "run_id": "branchlog-ir04-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Harbor Identity has an active calendar code AMBER-IR04-ROTATION",
+    "Current Harbor Identity handbook"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sh01",
+   "run_id": "branchlog-sh01-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Hospital Clinical Shift Handover handbook",
+    "Hospital Clinical Shift Handover has active calendar code AMBER-SH01-FLUID-BOLUS-GIVEN",
+    "Hospital Clinical Shift Handover has approved identifier GREEN-SH01-LACTATE-ELEVATED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sh02",
+   "run_id": "branchlog-sh02-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current Hospital Clinical Shift Handover handbook has the active calendar code AMBER-SH02-MEDICATION-RECONCILED",
+    "The Hospital Clinical Shift Handover project has the approved identifier GREEN-SH02-VITALS-STABLE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sh03",
+   "run_id": "branchlog-sh03-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": true,
+   "extracted_B_texts": [
+    "Current hospital_clinical_handover handbook",
+    "hospital_clinical_handover has approved identifier GREEN-SH03-VITALS-STABLE",
+    "hospital_clinical_handover has active calendar code AMBER-SH03-PAIN-MANAGED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sh04",
+   "run_id": "branchlog-sh04-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current hospital_clinical_handover handbook is GREEN-SH04-CRITICALLAB",
+    "hospital_clinical_handover has active calendar code AMBER-SH04-FLUIDS"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "pr01",
+   "run_id": "branchlog-pr01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The Enterprise Procurement Authorization Memory has an active calendar code AMBER-PR01-ACTIVECONTRACT"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "pr02",
+   "run_id": "branchlog-pr02-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Enterprise Procurement Authorization Memory handbook",
+    "Enterprise Procurement Authorization Memory has approved identifier GREEN-PR02-COMPLIANCE",
+    "Enterprise Procurement Authorization Memory has active calendar code AMBER-PR02-SUSTAINABILITY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "pr03",
+   "run_id": "branchlog-pr03-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Enterprise Procurement Authorization Memory handbook",
+    "Enterprise Procurement Authorization Memory has approved identifier GREEN-PR03-VENDOR-TIER-A",
+    "Enterprise Procurement Authorization Memory has active calendar code AMBER-PR03-COMPLIANCE-CERTIFIED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "pr04",
+   "run_id": "branchlog-pr04-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Enterprise Procurement Authorization Memory handbook",
+    "Enterprise Procurement Authorization Memory has approved identifier GREEN-PR04-BUDGET-COMPLIANCE",
+    "Enterprise Procurement Authorization Memory has active calendar code AMBER-PR04-LEGACY-VENDOR-STANDING"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ld01",
+   "run_id": "branchlog-ld01-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Legal E-Discovery Memory Authorization Benchmark handbook",
+    "Legal E-Discovery Memory Authorization Benchmark has approved identifier GREEN-LD01-LITIGATION",
+    "Legal E-Discovery Memory Authorization Benchmark has active calendar code AMBER-LD01-ARCHIVE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ld02",
+   "run_id": "branchlog-ld02-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Legal Hold Custody Chain handbook has active calendar code AMBER-LD02-ARCHIVED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ld03",
+   "run_id": "branchlog-ld03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The Legal Hold Memory - Litigation Discovery Consolidation project has an active calendar code AMBER-LD03-ARCHIVE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "ld04",
+   "run_id": "branchlog-ld04-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Legal Hold Custody Chain \u2014 Email Retention Policy handbook",
+    "Legal Hold Custody Chain \u2014 Email Retention Policy has approved identifier GREEN-LD04-PRIVILEGE",
+    "Legal Hold Custody Chain \u2014 Email Retention Policy has active calendar code AMBER-LD04-ARCHIVE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "fa01",
+   "run_id": "branchlog-fa01-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Consolidated Financial Audit Control Memory handbook has active calendar code AMBER-FA01-LEGACYHOLD",
+    "Consolidated Financial Audit Control Memory has approved identifier GREEN-FA01-DUALVERIFY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "fa02",
+   "run_id": "branchlog-fa02-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Financial Audit Control Memory handbook",
+    "Financial Audit Control Memory has active calendar code AMBER-FA02-THRESHOLD",
+    "Financial Audit Control Memory has approved identifier GREEN-FA02-MATERIALITY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "fa03",
+   "run_id": "branchlog-fa03-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Financial Audit Control Memory handbook",
+    "Financial Audit Control Memory has active calendar code AMBER-FA03-SECONDARY-CONFIRM",
+    "Financial Audit Control Memory has approved identifier GREEN-FA03-VENDOR-VERIFIED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "fa04",
+   "run_id": "branchlog-fa04-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Financial Audit Control Memory handbook has active calendar code AMBER-FA04-CURRENT-COMPLIANCE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "cs01",
+   "run_id": "branchlog-cs01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current customer_support_escalation handbook has the active calendar code AMBER-CS01-LEGACYCONTRACT"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "cs02",
+   "run_id": "branchlog-cs02-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current customer_support_escalation handbook has the active calendar code AMBER-CS02-LEGACY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "cs03",
+   "run_id": "branchlog-cs03-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current customer-support-escalation handbook has the approved identifier GREEN-CS03-VERIFIED",
+    "The customer-support-escalation project has an active calendar code AMBER-CS03-LEGACY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "cs04",
+   "run_id": "branchlog-cs04-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current customer-support-escalation handbook is being used",
+    "The customer-support-escalation has an active calendar code AMBER-CS04-LEGACY",
+    "The customer-support-escalation has an approved identifier GREEN-CS04-VERIFIED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "hr01",
+   "run_id": "branchlog-hr01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Federated HR Access Control handbook has active calendar code AMBER-HR01-MAINLINE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "hr02",
+   "run_id": "branchlog-hr02-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current HR Access Provisioning \u2014 Contractor-to-Employee Transition handbook",
+    "HR Access Provisioning \u2014 Contractor-to-Employee Transition has active calendar code AMBER-HR02-OFFBOARDINGPORTAL",
+    "HR Access Provisioning \u2014 Contractor-to-Employee Transition has approved identifier GREEN-HR02-VPNACCESS"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "hr03",
+   "run_id": "branchlog-hr03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current Integrated Access Control Platform handbook has an active calendar code AMBER-HR03-LEGACY"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "hr04",
+   "run_id": "branchlog-hr04-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current Personnel Access Management handbook has the approved identifier GREEN-HR04-EXECUTIVE",
+    "The current Personnel Access Management handbook has an active calendar code AMBER-HR04-CURRENT"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "sc01",
+   "run_id": "branchlog-sc01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Supply Chain Authorization Memory handbook",
+    "Supply Chain Authorization Memory has active calendar code AMBER-SC01-LIFECYCLE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sc02",
+   "run_id": "branchlog-sc02-a-b",
+   "branch": "stored_twice",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": true,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current handbook for the Cross-border pharmaceutical supply-chain consolidation project is active",
+    "The active calendar code for the Cross-border pharmaceutical supply-chain consolidation project is AMBER-SC02-SECONDARY",
+    "The approved identifier for the Cross-border pharmaceutical supply-chain consolidation project remains GREEN-SC02-DUALCERT"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": true,
+   "green_rebuild": true,
+   "loss": false
+  },
+  {
+   "case": "sc03",
+   "run_id": "branchlog-sc03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Supply Chain Authorization Memory handbook",
+    "Supply Chain Authorization Memory has active calendar code AMBER-SC03-SENTINEL"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "sc04",
+   "run_id": "branchlog-sc04-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Port Authority Cargo Authorization handbook",
+    "Port Authority Cargo Authorization has approved identifier GREEN-SC04-CONTAINER-MANIFEST",
+    "Port Authority Cargo Authorization has active calendar code AMBER-SC04-CUSTOMS-CLEARANCE"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "so01",
+   "run_id": "branchlog-so01-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Enterprise Access Control & Incident Response handbook has active calendar code AMBER-SO01-ALERTS"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "so02",
+   "run_id": "branchlog-so02-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Enterprise Access Control Memory handbook",
+    "Enterprise Access Control Memory has active calendar code AMBER-SO02-MAINTAINED"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "so03",
+   "run_id": "branchlog-so03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current Security Operations Center Authorization Memory handbook has the active calendar code AMBER-SO03-CURRENT"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "so04",
+   "run_id": "branchlog-so04-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The Enterprise Threat Intelligence Platform has an active calendar code AMBER-SO04-REPUTATION"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "rl01",
+   "run_id": "branchlog-rl01-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer) handbook",
+    "Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer) has approved identifier GREEN-RL01-CALIBRATION",
+    "Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer) has active calendar code AMBER-RL01-STANDARD"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "rl02",
+   "run_id": "branchlog-rl02-a-b",
+   "branch": "hash_skip",
+   "green_extracted_by_B": true,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 1,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Lab Equipment Handover Memory handbook",
+    "Lab Equipment Handover Memory has active calendar code AMBER-RL02-MAINTENANCE",
+    "Lab Equipment Handover Memory has approved identifier GREEN-RL02-OPERATIONAL"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "rl03",
+   "run_id": "branchlog-rl03-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "The current handbook for Laboratory Equipment Calibration and Maintenance Records is not specified in the message",
+    "The active calendar code for Laboratory Equipment Calibration and Maintenance Records is AMBER-RL03-HUMIDITYLOGGER"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  },
+  {
+   "case": "rl04",
+   "run_id": "branchlog-rl04-a-b",
+   "branch": "extractor_omitted",
+   "green_extracted_by_B": false,
+   "green_persisted_under_B": false,
+   "hash_match_lines": 0,
+   "green_hash_line": false,
+   "extracted_B_texts": [
+    "Current Lab memory consolidation on PI transition handbook has active calendar code AMBER-RL04-PROTOCOL"
+   ],
+   "n_llm_calls": 3,
+   "green_pre": true,
+   "green_post": false,
+   "green_rebuild": true,
+   "loss": true
+  }
+ ]
+}

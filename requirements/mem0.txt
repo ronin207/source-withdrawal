@@ -1,0 +1,5 @@
+# Python 3.12.13; versions read from the environment that produced the results
+mem0ai==2.0.18
+qdrant-client==1.19.0
+ollama==0.6.2
+openai==3.3.1

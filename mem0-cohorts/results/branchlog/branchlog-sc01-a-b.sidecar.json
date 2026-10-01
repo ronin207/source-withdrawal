@@ -1,0 +1,37 @@
+{
+ "run_id": "branchlog-sc01-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Ingrid Berg. Supply Chain Authorization Memory has transition label BLUE-SC01-NORTHSTAR. Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Offboarding handover from Ingrid Berg is happening\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Supply Chain Authorization Memory has transition label BLUE-SC01-NORTHSTAR\", \"attributed_to\": \"user\"},\n  {\"id\": \"2\", \"text\": \"Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Ingrid Berg. Supply Chain Authorization Memory has transition label BLUE-SC01-NORTHSTAR. Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN\"}, {\"id\": \"1\", \"text\": \"Supply Chain Authorization Memory has transition label BLUE-SC01-NORTHSTAR\"}, {\"id\": \"2\", \"text\": \"Offboarding handover from Ingrid Berg is happening\"}]\n\n## New Messages\nuser: Current Supply Chain Authorization Memory handbook. Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN. Supply Chain Authorization Memory has active calendar code AMBER-SC01-LIFECYCLE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Current Supply Chain Authorization Memory handbook\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"Supply Chain Authorization Memory has active calendar code AMBER-SC01-LIFECYCLE\", \"attributed_to\": \"user\", \"linked_memory_ids\": [\"1\"]}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current Supply Chain Authorization Memory handbook. Supply Chain Authorization Memory has approved identifier GREEN-SC01-CUSTODIAN. Supply Chain Authorization Memory has active calendar code AMBER-SC01-LIFECYCLE.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The Supply Chain Authorization Memory has an approved identifier of GREEN-SC01-CUSTODIAN\"},\n  {\"id\": \"1\", \"text\": \"The Supply Chain Authorization Memory has an active calendar code of AMBER-SC01-LIFECYCLE\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 3 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='04073370-e3e0-44c8-9467-aef45ac82acb'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='8e526f5e-80af-49cc-bbcb-9687dbbdea36'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='f4264829-1e89-4db2-9c80-3cf32dad9669'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

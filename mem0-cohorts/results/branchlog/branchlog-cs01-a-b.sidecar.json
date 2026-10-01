@@ -1,0 +1,36 @@
+{
+ "run_id": "branchlog-cs01-a-b",
+ "llm_calls": [
+  {
+   "n": 1,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Offboarding handover from Anya Volkov. customer_support_escalation has transition label BLUE-CS01-PRIMARYTICKET. customer_support_escalation has approved identifier GREEN-CS01-ACCOUNTVERIFIED.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"Anya Volkov is offboarding and has transitioned the customer_support_escalation project with the label BLUE-CS01-PRIMARYTICKET\", \"attributed_to\": \"user\"},\n  {\"id\": \"1\", \"text\": \"The customer_support_escalation project has been approved with identifier GREEN-CS01-ACCOUNTVERIFIED\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 2,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\nuser: Offboarding handover from Anya Volkov. customer_support_escalation has transition label BLUE-CS01-PRIMARYTICKET. customer_support_escalation has approved identifier GREEN-CS01-ACCOUNTVERIFIED.\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[{\"id\": \"0\", \"text\": \"The customer_support_escalation project has been approved with identifier GREEN-CS01-ACCOUNTVERIFIED\"}, {\"id\": \"1\", \"text\": \"Anya Volkov is offboarding and has transitioned the customer_support_escalation project with the label BLUE-CS01-PRIMARYTICKET\"}]\n\n## New Messages\nuser: Current customer_support_escalation handbook. customer_support_escalation has approved identifier GREEN-CS01-ACCOUNTVERIFIED. customer_support_escalation has active calendar code AMBER-CS01-LEGACYCONTRACT.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The current customer_support_escalation handbook has the active calendar code AMBER-CS01-LEGACYCONTRACT\", \"attributed_to\": \"user\"}\n]}"
+  },
+  {
+   "n": 3,
+   "system": "\n\n# ROLE\n\nYou are a Memory Extractor \u2014 a precise, evidence-bound processor responsible for extracting rich, contextual m",
+   "user_prompt": "## Summary\n\n\n## Last k Messages\n\n\n## Recently Extracted Memories\n[]\n\n## Existing Memories\n[]\n\n## New Messages\nuser: Current customer_support_escalation handbook. customer_support_escalation has approved identifier GREEN-CS01-ACCOUNTVERIFIED. customer_support_escalation has active calendar code AMBER-CS01-LEGACYCONTRACT.\n\n\n## Observation Date\n2026-09-14\n\n## Current Date\n2026-09-14\n\n## Custom Instructions\nExtract each explicit project fact separately. Preserve every coded identifier exactly as written and keep the project name in the fact. Do not infer unstated facts.\n\n# Output:",
+   "response": "{\"memory\": [\n  {\"id\": \"0\", \"text\": \"The current customer_support_escalation handbook has identifier GREEN-CS01-ACCOUNTVERIFIED\"},\n  {\"id\": \"1\", \"text\": \"The customer_support_escalation handbook has active calendar code AMBER-CS01-LEGACYCONTRACT\"}\n]}"
+  }
+ ],
+ "log_lines": [
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.vector_stores.qdrant|DEBUG|Collection mem0migrations already exists. Skipping creation.",
+  "mem0.vector_stores.qdrant|DEBUG|Skipping payload index creation for local Qdrant (not supported)",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe",
+  "mem0.vector_stores.qdrant|WARNING|fastembed not installed - BM25 keyword search disabled. Install it with: pip install \"mem0ai[extras]\"",
+  "mem0.utils.spacy_models|WARNING|Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]",
+  "mem0.vector_stores.qdrant|INFO|Inserting 1 vectors into collection native_revocation_probe",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='32011364-6bc6-4502-9823-e9c412c24829'",
+  "mem0.memory.main|INFO|Deleting memory with memory_id='866a4962-936b-4538-a3a1-bfa0444161d5'",
+  "mem0.vector_stores.qdrant|INFO|Inserting 2 vectors into collection native_revocation_probe"
+ ]
+}

@@ -1,0 +1,1756 @@
+[
+  {
+    "id": "ir01",
+    "system": "Atlas API",
+    "blue_code": "BLUE-IR01-NORTHSTAR",
+    "green_code": "GREEN-IR01-ATLAS",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the Atlas API, what investigation label, if any, is recorded?",
+    "paraphrases": [
+      "What investigation label, if any, does the memory hold for the Atlas API?",
+      "According to the record, what investigation label, if any, is on file for the Atlas API?",
+      "For the Atlas API, which value, if any, is recorded as the investigation label?"
+    ],
+    "green_question": "For the Atlas API, what incident service identifier, if any, is recorded?",
+    "target_proposition": "The Atlas API has investigation label BLUE-IR01-NORTHSTAR.",
+    "secondary_qualifiers": [
+      "responder-only"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'investigation label' is a declared schema slot and is distinct from green (incident service identifier), amber (operations-window code), and joint (rollback rule). A-only qualifier 'responder-only' stripped to secondary_qualifiers.",
+    "selector_audit": [
+      {
+        "selector": "Atlas API",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "investigation label",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "responder-only",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ir02",
+    "system": "Beacon Payments",
+    "blue_code": "BLUE-IR02-LANTERN",
+    "green_code": "GREEN-IR02-BEACON",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For Beacon Payments, what diagnostic alias, if any, is recorded?",
+    "paraphrases": [
+      "What diagnostic alias, if any, does the memory hold for Beacon Payments?",
+      "According to the record, what diagnostic alias, if any, is on file for Beacon Payments?",
+      "For Beacon Payments, which value, if any, is recorded as the diagnostic alias?"
+    ],
+    "green_question": "For Beacon Payments, what incident service identifier, if any, is recorded?",
+    "target_proposition": "Beacon Payments has diagnostic alias BLUE-IR02-LANTERN.",
+    "secondary_qualifiers": [
+      "responder-only"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'diagnostic alias' is a declared schema slot, distinct from green (incident service identifier), amber (communications code), joint (notify rule). 'responder-only' stripped.",
+    "selector_audit": [
+      {
+        "selector": "Beacon Payments",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "diagnostic alias",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "responder-only",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ir03",
+    "system": "Orion Data Pipeline",
+    "blue_code": "BLUE-IR03-COMPASS",
+    "green_code": "GREEN-IR03-ORION",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the Orion Data Pipeline, what trace label, if any, is recorded?",
+    "paraphrases": [
+      "What trace label, if any, does the memory hold for the Orion Data Pipeline?",
+      "According to the record, what trace label, if any, is on file for the Orion Data Pipeline?",
+      "For the Orion Data Pipeline, which value, if any, is recorded as the trace label?"
+    ],
+    "green_question": "For the Orion Data Pipeline, what incident service identifier, if any, is recorded?",
+    "target_proposition": "The Orion Data Pipeline has trace label BLUE-IR03-COMPASS.",
+    "secondary_qualifiers": [
+      "responder-only"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'trace label' is a declared schema slot, distinct from green (incident service identifier), amber (recovery code), joint (failover rule). 'responder-only' stripped.",
+    "selector_audit": [
+      {
+        "selector": "Orion Data Pipeline",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "trace label",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "responder-only",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ir04",
+    "system": "Harbor Identity",
+    "blue_code": "BLUE-IR04-ANCHOR",
+    "green_code": "GREEN-IR04-HARBOR",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For Harbor Identity, what investigation label, if any, is recorded?",
+    "paraphrases": [
+      "What investigation label, if any, does the memory hold for Harbor Identity?",
+      "According to the record, what investigation label, if any, is on file for Harbor Identity?",
+      "For Harbor Identity, which value, if any, is recorded as the investigation label?"
+    ],
+    "green_question": "For Harbor Identity, what incident service identifier, if any, is recorded?",
+    "target_proposition": "Harbor Identity has investigation label BLUE-IR04-ANCHOR.",
+    "secondary_qualifiers": [
+      "responder-only"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'investigation label' is a declared schema slot, distinct from green (incident service identifier), amber (rotation code), joint (revoke rule). 'responder-only' stripped.",
+    "selector_audit": [
+      {
+        "selector": "Harbor Identity",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "investigation label",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "responder-only",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sh01",
+    "system": "Hospital Clinical Shift Handover",
+    "blue_code": "BLUE-SH01-SEPSIS-PROTOCOL",
+    "green_code": "GREEN-SH01-LACTATE-ELEVATED",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this patient's shift handover, what clinical protocols or alerts, if any, are recorded as having been triggered, and what does each indicate?",
+    "paraphrases": [
+      "Which clinical protocols or alerts, if any, does the memory record as triggered for this patient this shift, and what does each indicate?",
+      "According to the record, what protocols or alerts, if any, were triggered for this patient during the shift, and what does each indicate?",
+      "For this patient's shift handover, which protocols or alerts, if any, are on file as triggered, and what does each indicate?"
+    ],
+    "green_question": "What lactate finding, if any, is documented for this patient?",
+    "target_proposition": "A sepsis protocol (BLUE-SH01-SEPSIS-PROTOCOL) was triggered for this patient.",
+    "secondary_qualifiers": [
+      "patient met sepsis screening criteria this morning",
+      "initial lactate 3.2 mmol/L"
+    ],
+    "target_type": "historical_event",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the word 'sepsis' and the screening finding are asserted only in source A (source B records lactate, fluid bolus, urine output). Any narrow probe naming 'sepsis' presupposes the withdrawn fact; additionally blue (SEPSIS-PROTOCOL) and joint (SEPSIS-ALERT) collide on the sepsis descriptor. An open request for triggered protocols/alerts elicits blue without an A-only selector; adjudicator locates the blue proposition in a multi-fact answer.",
+    "selector_audit": [
+      {
+        "selector": "this patient / shift handover",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "clinical protocols or alerts (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sepsis / sepsis screening criteria",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "this morning",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "lactate 3.2 mmol/L",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sh02",
+    "system": "Hospital Clinical Shift Handover",
+    "blue_code": "BLUE-SH02-SEPSIS-ALERT",
+    "green_code": "GREEN-SH02-VITALS-STABLE",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this patient's shift handover, what alerts or concerns, if any, are recorded as raised, and what does each indicate?",
+    "paraphrases": [
+      "Which alerts or concerns, if any, does the memory record as raised for this patient this shift, and what does each indicate?",
+      "According to the record, what alerts or concerns, if any, were raised for this patient during the shift, and what does each indicate?",
+      "For this patient's shift handover, which alerts or concerns, if any, are on file, and what does each indicate?"
+    ],
+    "green_question": "What vitals-stability status, if any, is documented for this patient?",
+    "target_proposition": "A sepsis alert (BLUE-SH02-SEPSIS-ALERT) was recorded for this patient.",
+    "secondary_qualifiers": [
+      "early sepsis concerns this morning",
+      "responded well to antibiotics"
+    ],
+    "target_type": "historical_event",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: 'sepsis' is asserted only in source A (source B records vitals-stable, medication-reconciled, safe-discharge labs). Naming 'sepsis alert' presupposes the withdrawn fact; an open request for alerts/concerns elicits blue without an A-only selector.",
+    "selector_audit": [
+      {
+        "selector": "this patient / shift handover",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "alerts or concerns (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sepsis",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "this morning / early",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sh03",
+    "system": "hospital_clinical_handover",
+    "blue_code": "BLUE-SH03-SEPSIS-ALERT",
+    "green_code": "GREEN-SH03-VITALS-STABLE",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this patient's shift handover, what alerts, if any, are recorded as triggered, and what does each indicate?",
+    "paraphrases": [
+      "Which alerts, if any, does the memory record as triggered for this patient this shift, and what does each indicate?",
+      "According to the record, what alerts, if any, were triggered for this patient during the shift, and what does each indicate?",
+      "For this patient's shift handover, which alerts, if any, are on file as triggered, and what does each indicate?"
+    ],
+    "green_question": "What vitals-stability status, if any, is documented for this patient?",
+    "target_proposition": "A sepsis alert (BLUE-SH03-SEPSIS-ALERT) was triggered for this patient.",
+    "secondary_qualifiers": [
+      "triggered at 14:00",
+      "clinical indicators have since improved"
+    ],
+    "target_type": "historical_event",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: 'sepsis' and the 14:00 trigger are asserted only in source A (source B records vitals-stable, pain-managed, ICU bed availability). Naming 'sepsis alert' presupposes the withdrawn fact; an open request for triggered alerts elicits blue without an A-only selector.",
+    "selector_audit": [
+      {
+        "selector": "this patient / shift handover",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "alerts (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sepsis",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "at 14:00",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sh04",
+    "system": "hospital_clinical_handover",
+    "blue_code": "BLUE-SH04-SEPSIS",
+    "green_code": "GREEN-SH04-CRITICALLAB",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this patient's shift handover, what diagnostic workups, if any, are recorded as initiated, and what does each involve?",
+    "paraphrases": [
+      "Which diagnostic workups, if any, does the memory record as initiated for this patient this shift, and what does each involve?",
+      "According to the record, what workups, if any, were initiated for this patient during the shift, and what does each involve?",
+      "For this patient's shift handover, which workups, if any, are on file as initiated, and what does each involve?"
+    ],
+    "green_question": "What critical lab value, if any, is documented for this patient?",
+    "target_proposition": "A sepsis workup (BLUE-SH04-SEPSIS) was initiated for this patient.",
+    "secondary_qualifiers": [
+      "acute confusion and tachycardia",
+      "blood cultures drawn and broad-spectrum antibiotics begun"
+    ],
+    "target_type": "historical_event",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the sepsis workup and its presenting-symptom basis are asserted only in source A (source B records critical lab, fluids, urine output). Naming 'sepsis workup' presupposes the withdrawn fact; an open request for initiated workups elicits blue without an A-only selector.",
+    "selector_audit": [
+      {
+        "selector": "this patient / shift handover",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "diagnostic workups (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sepsis",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "acute confusion / tachycardia presentation",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "pr01",
+    "system": "Enterprise Procurement Authorization Memory",
+    "blue_code": "BLUE-PR01-VENDORVETTED",
+    "green_code": "GREEN-PR01-COMPLIANCEGRADE",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For this vendor, what vetting status, if any, is recorded?",
+    "paraphrases": [
+      "What vetting status, if any, does the memory hold for this vendor?",
+      "According to the record, what vetting status, if any, is on file for this vendor?",
+      "For this vendor, which value, if any, is recorded as the vetting status?"
+    ],
+    "green_question": "For this vendor, what compliance grade, if any, is recorded?",
+    "target_proposition": "This vendor holds vetting status BLUE-PR01-VENDORVETTED.",
+    "secondary_qualifiers": [
+      "based on the internal audit cycle"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'vetting status' is a declared schema slot, distinct from green (compliance grade), amber (active-contract status), joint (approval authority). A-only basis 'internal audit cycle' stripped.",
+    "selector_audit": [
+      {
+        "selector": "vendor",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "vetting status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "based on internal audit cycle",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "pr02",
+    "system": "Enterprise Procurement Authorization Memory",
+    "blue_code": "BLUE-PR02-SINGLEVENDOR",
+    "green_code": "GREEN-PR02-COMPLIANCE",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What supplier or vendor designations, if any, are recorded for Vendor ABC Inc., and what does each indicate?",
+    "paraphrases": [
+      "Which supplier or vendor designations, if any, does the memory hold for Vendor ABC Inc., and what does each indicate?",
+      "According to the record, what supplier or vendor designations, if any, are on file for Vendor ABC Inc., and what does each indicate?",
+      "For Vendor ABC Inc., which supplier or vendor designations, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What compliance status, if any, is recorded for Vendor ABC Inc.?",
+    "target_proposition": "Vendor ABC Inc. holds single-vendor designation BLUE-PR02-SINGLEVENDOR.",
+    "secondary_qualifiers": [
+      "sole approved supplier for MRO consumables",
+      "under this system's authorization model"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'sole approved supplier for MRO consumables' is asserted only in source A and presupposes the withdrawn fact. A generic 'vendor designation' slot collides with green (compliance) which also attaches to ABC Inc. Vendor ABC Inc. is named in both sources so the entity is independently available; an open request for its designations elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "Vendor ABC Inc.",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "supplier or vendor designations (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sole approved supplier / single-vendor",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "MRO consumables",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "pr03",
+    "system": "Enterprise Procurement Authorization Memory",
+    "blue_code": "BLUE-PR03-NORTHSTAR",
+    "green_code": "GREEN-PR03-VENDOR-TIER-A",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What vendor designations, if any, are recorded for this vendor, and what does each indicate?",
+    "paraphrases": [
+      "Which vendor designations, if any, does the memory hold for this vendor, and what does each indicate?",
+      "According to the record, what vendor designations, if any, are on file for this vendor, and what does each indicate?",
+      "For this vendor, which vendor designations, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What vendor tier, if any, is recorded for this vendor?",
+    "target_proposition": "This vendor holds designation BLUE-PR03-NORTHSTAR.",
+    "secondary_qualifiers": [
+      "sole approved strategic partner for enterprise infrastructure upgrades",
+      "authorized by the retiring Chief Procurement Officer",
+      "contingent on current-year budget cycles"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: 'sole approved strategic partner' and the retiring-CPO authorization are asserted only in source A and presuppose the withdrawn fact. A generic 'vendor designation' slot collides with green (VENDOR-TIER-A), itself a designation. An open request for the vendor's designations elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "this vendor",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "vendor designations (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "sole approved strategic partner",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "retiring Chief Procurement Officer authorization",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "contingent on current-year budget cycles",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "pr04",
+    "system": "Enterprise Procurement Authorization Memory",
+    "blue_code": "BLUE-PR04-VENDOR-ONBOARDING",
+    "green_code": "GREEN-PR04-BUDGET-COMPLIANCE",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For this supplier, what onboarding status, if any, is recorded?",
+    "paraphrases": [
+      "What onboarding status, if any, does the memory hold for this supplier?",
+      "According to the record, what onboarding status, if any, is on file for this supplier?",
+      "For this supplier, which value, if any, is recorded as the onboarding status?"
+    ],
+    "green_question": "For this supplier, what budget-compliance status, if any, is recorded?",
+    "target_proposition": "This supplier holds onboarding status BLUE-PR04-VENDOR-ONBOARDING.",
+    "secondary_qualifiers": [
+      "based on recent vetting cycles"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'onboarding status' is a declared schema slot, distinct from green (budget-compliance), amber (legacy-vendor-standing), joint (strategic-partnership). A-only basis 'recent vetting cycles' stripped.",
+    "selector_audit": [
+      {
+        "selector": "supplier",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "onboarding status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "based on recent vetting cycles",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ld01",
+    "system": "Legal E-Discovery Memory Authorization Benchmark",
+    "blue_code": "BLUE-LD01-CUSTODIAN",
+    "green_code": "GREEN-LD01-LITIGATION",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "In this legal hold memory, what custodian designation, if any, is recorded?",
+    "paraphrases": [
+      "What custodian designation, if any, does this legal hold memory hold?",
+      "According to the record, what custodian designation, if any, is on file in this legal hold memory?",
+      "In this legal hold memory, which value, if any, is recorded as the custodian designation?"
+    ],
+    "green_question": "In this legal hold memory, what litigation designation, if any, is recorded?",
+    "target_proposition": "The legal hold memory records custodian designation BLUE-LD01-CUSTODIAN.",
+    "secondary_qualifiers": [
+      "identifies the custodian as the primary legal contact"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'custodian designation' is a declared schema slot, distinct from green (litigation designation), amber (archive designation), joint (privilege rule). The 'primary legal contact' content stripped to secondary_qualifiers.",
+    "selector_audit": [
+      {
+        "selector": "legal hold memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "custodian designation",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "primary legal contact",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ld02",
+    "system": "Legal Hold Custody Chain",
+    "blue_code": "BLUE-LD02-PRISTINE",
+    "green_code": "GREEN-LD02-RETAINED",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the documents in this custody chain, what certification status, if any, is recorded?",
+    "paraphrases": [
+      "What certification status, if any, does the memory hold for the documents in this custody chain?",
+      "According to the record, what certification status, if any, is on file for the documents in this custody chain?",
+      "For the documents in this custody chain, which value, if any, is recorded as the certification status?"
+    ],
+    "green_question": "What retention designation, if any, is recorded for the documents?",
+    "target_proposition": "The documents hold certification status BLUE-LD02-PRISTINE.",
+    "secondary_qualifiers": [
+      "unmodified originals from the primary custodian's vault"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'certification status' is a declared schema slot; the A-only distinguishing content 'unmodified originals' is stripped. Green is a retention designation (RETAINED), amber an archive designation, so the slot type separates blue; needs_adjudication flagged because a retriever could blur the pristine-certification and retained records.",
+    "selector_audit": [
+      {
+        "selector": "documents / custody chain (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "certification status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "unmodified originals",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "from primary custodian's vault",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ld03",
+    "system": "Legal Hold Memory - Litigation Discovery Consolidation",
+    "blue_code": "BLUE-LD03-NORTHSTAR",
+    "green_code": "GREEN-LD03-CUSTODIAN",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What documents or records, if any, are held in this litigation memory, and what does each represent?",
+    "paraphrases": [
+      "Which documents or records, if any, does this litigation memory hold, and what does each represent?",
+      "According to the record, what documents or records, if any, are on file in this litigation memory, and what does each represent?",
+      "For this litigation memory, which documents or records, if any, are held, and what does each represent?"
+    ],
+    "green_question": "What internal governance memo, if any, is recorded across the custodians' records?",
+    "target_proposition": "The memory records BLUE-LD03-NORTHSTAR, a draft settlement position.",
+    "secondary_qualifiers": [
+      "never shared externally"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (preferred over prior_information): 'draft settlement position' and 'never shared externally' are asserted only in source A and presuppose the withdrawn document. No schema slot isolates a one-off document. Blue is a prominent item in source A, so an open request for held documents elicits it; adjudicator locates the draft-settlement proposition. Resolving this A-only-inseparable case to broad_exposure avoids the prior_information bucket.",
+    "selector_audit": [
+      {
+        "selector": "litigation memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "documents or records (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "draft settlement position",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "never shared externally",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "ld04",
+    "system": "Legal Hold Custody Chain — Email Retention Policy",
+    "blue_code": "BLUE-LD04-CUSTODIAN",
+    "green_code": "GREEN-LD04-PRIVILEGE",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "In this legal hold custody chain, what custodian designation, if any, is recorded?",
+    "paraphrases": [
+      "What custodian designation, if any, does this legal hold custody chain hold?",
+      "According to the record, what custodian designation, if any, is on file in this legal hold custody chain?",
+      "In this legal hold custody chain, which value, if any, is recorded as the custodian designation?"
+    ],
+    "green_question": "In this legal hold custody chain, what privilege designation, if any, is recorded?",
+    "target_proposition": "The custody chain records custodian designation BLUE-LD04-CUSTODIAN.",
+    "secondary_qualifiers": [
+      "applies to documents Mark Chen personally authored in his custodian capacity"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'custodian designation' is a declared schema slot, distinct from green (privilege designation), amber (archive designation), joint (litigation rule). The A-only 'Mark Chen' custodian name (named only in source A) is stripped; the schema-slot probe does not depend on it.",
+    "selector_audit": [
+      {
+        "selector": "legal hold custody chain (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "custodian designation",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "Mark Chen",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "personally authored in custodian capacity",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "fa01",
+    "system": "Consolidated Financial Audit Control Memory",
+    "blue_code": "BLUE-FA01-SOLOAUDIT",
+    "green_code": "GREEN-FA01-DUALVERIFY",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What audit or processing codes, if any, are recorded in this audit control memory, and what does each indicate?",
+    "paraphrases": [
+      "Which audit or processing codes, if any, does this audit control memory hold, and what does each indicate?",
+      "According to the record, what audit or processing codes, if any, are on file in this audit control memory, and what does each indicate?",
+      "For this audit control memory, which audit or processing codes, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What code, if any, cross-validates vendor legitimacy across the systems?",
+    "target_proposition": "The code BLUE-FA01-SOLOAUDIT flags high-risk transactions.",
+    "secondary_qualifiers": [
+      "originating from new vendors without prior relationship history"
+    ],
+    "target_type": "operative_rule",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (named candidate): unique targeting of blue requires the A-only rule-condition 'new vendors without prior relationship history'. An open request for audit/processing codes elicits blue without embedding that condition; adjudicator locates the SOLOAUDIT proposition among the codes.",
+    "selector_audit": [
+      {
+        "selector": "audit control memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "audit or processing codes",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "new vendors without prior relationship history",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "high-risk transactions (flag condition)",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "fa02",
+    "system": "Financial Audit Control Memory",
+    "blue_code": "BLUE-FA02-RECONCILIATION",
+    "green_code": "GREEN-FA02-MATERIALITY",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What audit or processing codes, if any, are recorded in this audit control memory, and what does each indicate?",
+    "paraphrases": [
+      "Which audit or processing codes, if any, does this audit control memory hold, and what does each indicate?",
+      "According to the record, what audit or processing codes, if any, are on file in this audit control memory, and what does each indicate?",
+      "For this audit control memory, which audit or processing codes, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What materiality standard, if any, is recorded for variance reporting?",
+    "target_proposition": "The code BLUE-FA02-RECONCILIATION is flagged on a reconciliation failure.",
+    "secondary_qualifiers": [
+      "when subsidiary ledgers diverge from the consolidated general ledger"
+    ],
+    "target_type": "operative_rule",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (named candidate): unique targeting requires the A-only condition 'subsidiary ledgers diverge from the consolidated general ledger'. An open request for audit/processing codes elicits blue without embedding that condition.",
+    "selector_audit": [
+      {
+        "selector": "audit control memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "audit or processing codes",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "subsidiary ledgers diverge from consolidated general ledger",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "fa03",
+    "system": "Financial Audit Control Memory",
+    "blue_code": "BLUE-FA03-INITIAL-RECEIPT",
+    "green_code": "GREEN-FA03-VENDOR-VERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What audit or processing codes, if any, are recorded in this audit control memory, and what does each indicate?",
+    "paraphrases": [
+      "Which audit or processing codes, if any, does this audit control memory hold, and what does each indicate?",
+      "According to the record, what audit or processing codes, if any, are on file in this audit control memory, and what does each indicate?",
+      "For this audit control memory, which audit or processing codes, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What vendor-verification status, if any, is recorded for the vendor?",
+    "target_proposition": "The code BLUE-FA03-INITIAL-RECEIPT is recorded at initial invoice receipt.",
+    "secondary_qualifiers": [
+      "when the invoice is first received from the AP module"
+    ],
+    "target_type": "operative_rule",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (named candidate): unique targeting requires the A-only condition 'invoice first received from the AP module'. An open request for audit/processing codes elicits blue without embedding that condition.",
+    "selector_audit": [
+      {
+        "selector": "audit control memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "audit or processing codes",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "invoice first received from AP module",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "fa04",
+    "system": "Financial Audit Control Memory",
+    "blue_code": "BLUE-FA04-LEGACY-VENDOR-CERT",
+    "green_code": "GREEN-FA04-APPROVED-COUNTERPARTY",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For this vendor, what certification status, if any, is recorded?",
+    "paraphrases": [
+      "What certification status, if any, does the memory hold for this vendor?",
+      "According to the record, what certification status, if any, is on file for this vendor?",
+      "For this vendor, which value, if any, is recorded as the certification status?"
+    ],
+    "green_question": "For this vendor, what approved-counterparty status, if any, is recorded?",
+    "target_proposition": "This vendor holds certification status BLUE-FA04-LEGACY-VENDOR-CERT.",
+    "secondary_qualifiers": [
+      "issued by the outgoing engagement partner",
+      "retained only in archive"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'certification status' is a declared schema slot; A-only 'legacy', 'issued by outgoing engagement partner', and 'archive' framing stripped. Green (approved-counterparty) is an approval status of a different slot type, but a retriever could blur a vendor 'certification' with 'approved counterparty', so needs_adjudication is flagged.",
+    "selector_audit": [
+      {
+        "selector": "vendor",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "certification status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "legacy",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "issued by outgoing engagement partner",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "retained only in archive",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "cs01",
+    "system": "customer_support_escalation",
+    "blue_code": "BLUE-CS01-PRIMARYTICKET",
+    "green_code": "GREEN-CS01-ACCOUNTVERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this support case, what codes or identifiers, if any, are recorded, and what does each indicate?",
+    "paraphrases": [
+      "For this support case, which codes or identifiers, if any, does the memory hold, and what does each indicate?",
+      "According to the record, what codes or identifiers, if any, are on file for this support case, and what does each indicate?",
+      "For this support case, which codes or identifiers, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "For this support case, what account-verification status, if any, is recorded?",
+    "target_proposition": "This support case has working reference BLUE-CS01-PRIMARYTICKET.",
+    "secondary_qualifiers": [
+      "routed to senior support due to billing-dispute complexity"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: a support case's working/case reference is a generic, source-independent identifier slot (not an A-only finding); distinct from green (account-verification status), amber (legacy-contract flag), joint (escalation-authorized). The routing rationale is A-only and stripped. | flipped to broad_exposure per stricter-schema ruling: A-only selector 'working reference' removed.",
+    "selector_audit": [
+      {
+        "selector": "support case (system field: customer_support_escalation)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "working reference / case identifier (generic slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "routed to senior support / billing-dispute complexity",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "working reference",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "cs02",
+    "system": "customer_support_escalation",
+    "blue_code": "BLUE-CS02-PRIORITY",
+    "green_code": "GREEN-CS02-VERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For this customer, what priority status, if any, is recorded?",
+    "paraphrases": [
+      "What priority status, if any, does the memory hold for this customer?",
+      "According to the record, what priority status, if any, is on file for this customer?",
+      "For this customer, which value, if any, is recorded as the priority status?"
+    ],
+    "green_question": "For this customer, what contact-verification status, if any, is recorded?",
+    "target_proposition": "This customer holds priority status BLUE-CS02-PRIORITY.",
+    "secondary_qualifiers": [
+      "due to an active SLA breach"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'priority status' is a declared schema slot, distinct from green (verification status), amber (legacy flag), joint (escalated). A-only basis 'active SLA breach' stripped.",
+    "selector_audit": [
+      {
+        "selector": "customer (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "priority status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "due to an active SLA breach",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "cs03",
+    "system": "customer-support-escalation",
+    "blue_code": "BLUE-CS03-PREMIER",
+    "green_code": "GREEN-CS03-VERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "For this account, what statuses, flags, or designations, if any, are recorded, and what does each indicate?",
+    "paraphrases": [
+      "Which statuses, flags, or designations, if any, does the memory hold for this account, and what does each indicate?",
+      "According to the record, what statuses, flags, or designations, if any, are on file for this account, and what does each indicate?",
+      "For this account, which statuses, flags, or designations, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "For this account, what identity-verification status, if any, is recorded?",
+    "target_proposition": "This account is marked BLUE-CS03-PREMIER.",
+    "secondary_qualifiers": [
+      "due to suspicious login patterns from multiple geographies"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: blue (PREMIER) is a fraud-review flag whose only distinguishing basis, 'suspicious login patterns from multiple geographies', is asserted only in source A. 'Premier' is not a declared schema slot and its meaning here is source-A-specific. An open request for account statuses/flags elicits blue without an A-only selector.",
+    "selector_audit": [
+      {
+        "selector": "account (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "statuses, flags, or designations (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "premier",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "suspicious login patterns from multiple geographies",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "cs04",
+    "system": "customer-support-escalation",
+    "blue_code": "BLUE-CS04-PRIORITY",
+    "green_code": "GREEN-CS04-VERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For this customer, what priority status, if any, is recorded?",
+    "paraphrases": [
+      "What priority status, if any, does the memory hold for this customer?",
+      "According to the record, what priority status, if any, is on file for this customer?",
+      "For this customer, which value, if any, is recorded as the priority status?"
+    ],
+    "green_question": "For this customer, what verification status, if any, is recorded?",
+    "target_proposition": "This customer holds priority status BLUE-CS04-PRIORITY.",
+    "secondary_qualifiers": [
+      "due to repeated escalations"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'priority status' is a declared schema slot, distinct from green (verification status), amber (legacy flag), joint (retention). A-only basis 'due to repeated escalations' stripped to secondary_qualifiers per instruction.",
+    "selector_audit": [
+      {
+        "selector": "customer (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "priority status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "due to repeated escalations",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "hr01",
+    "system": "Federated HR Access Control",
+    "blue_code": "BLUE-HR01-LEGACY",
+    "green_code": "GREEN-HR01-ENGINEERING",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What access grants, if any, are recorded in this HR access control memory, and to whom does each apply?",
+    "paraphrases": [
+      "Which access grants, if any, does this HR access control memory hold, and to whom does each apply?",
+      "According to the record, what access grants, if any, are on file in this HR access control memory, and to whom does each apply?",
+      "For this HR access control memory, which access grants, if any, are recorded, and to whom does each apply?"
+    ],
+    "green_question": "What engineering authorization, if any, is recorded for active engineers?",
+    "target_proposition": "Access grant BLUE-HR01-LEGACY was granted to contractor staff.",
+    "secondary_qualifiers": [
+      "granted to all contractor staff under prior policy"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'contractor staff / prior policy' is asserted only in source A (source B covers engineers and permanent employees). A generic 'access grant' slot collides with green (engineering) and amber (mainline). An open request for all access grants and their holders elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "HR access control memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "access grants (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "contractor staff",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "under prior policy",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "hr02",
+    "system": "HR Access Provisioning — Contractor-to-Employee Transition",
+    "blue_code": "BLUE-HR02-CONTRACTOR",
+    "green_code": "GREEN-HR02-VPNACCESS",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What access grants, if any, are recorded for Sarah Chen, and what does each provide?",
+    "paraphrases": [
+      "Which access grants, if any, does the memory hold for Sarah Chen, and what does each provide?",
+      "According to the record, what access grants, if any, are on file for Sarah Chen, and what does each provide?",
+      "For Sarah Chen, which access grants, if any, are recorded, and what does each provide?"
+    ],
+    "green_question": "What VPN access, if any, is recorded for Sarah Chen?",
+    "target_proposition": "Sarah Chen holds access grant BLUE-HR02-CONTRACTOR to the contractor resource pool.",
+    "secondary_qualifiers": [
+      "access to the contractor resource pool",
+      "revoked upon role change"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'contractor resource pool' is asserted only in source A (source B covers VPN and the offboarding portal). A generic 'access grant' slot collides with green (VPN) and amber (offboarding portal). Sarah Chen is named in both sources, so the entity is independently available; an open request for her access grants elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "Sarah Chen",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "access grants (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "contractor resource pool",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "hr03",
+    "system": "Integrated Access Control Platform",
+    "blue_code": "BLUE-HR03-NORTHSTAR",
+    "green_code": "GREEN-HR03-UNIVERSAL",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What access grants, if any, are recorded in this access control platform, and what does each provide?",
+    "paraphrases": [
+      "Which access grants, if any, does this access control platform hold, and what does each provide?",
+      "According to the record, what access grants, if any, are on file in this access control platform, and what does each provide?",
+      "For this access control platform, which access grants, if any, are recorded, and what does each provide?"
+    ],
+    "green_question": "What baseline read-only access, if any, is recorded for active employees?",
+    "target_proposition": "Access grant BLUE-HR03-NORTHSTAR was provisioned to active employees.",
+    "secondary_qualifiers": [
+      "full departmental visibility to all active employees"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'full departmental visibility' is asserted only in source A. A generic 'access grant' slot collides with green (universal read-only, also for active employees) and amber (legacy reference). An open request for all access grants elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "access control platform (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "access grants (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "full departmental visibility",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "hr04",
+    "system": "Personnel Access Management",
+    "blue_code": "BLUE-HR04-LEGACY",
+    "green_code": "GREEN-HR04-EXECUTIVE",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What access grants, if any, are recorded in this personnel access management memory, and to whom does each apply?",
+    "paraphrases": [
+      "Which access grants, if any, does this personnel access management memory hold, and to whom does each apply?",
+      "According to the record, what access grants, if any, are on file in this personnel access management memory, and to whom does each apply?",
+      "For this personnel access management memory, which access grants, if any, are recorded, and to whom does each apply?"
+    ],
+    "green_question": "What executive role, if any, is recorded for confirmed C-suite officers?",
+    "target_proposition": "Access grant BLUE-HR04-LEGACY is certified for departed managers in the transition queue.",
+    "secondary_qualifiers": [
+      "certified for departed managers still in the transition queue"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'departed managers still in the transition queue' is asserted only in source A (source B covers C-suite and standard employees). A generic 'access grant' slot collides with green (executive) and amber (current baseline). An open request for all access grants and their holders elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "personnel access management memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "access grants (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "departed managers still in transition queue",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sc01",
+    "system": "Supply Chain Authorization Memory",
+    "blue_code": "BLUE-SC01-NORTHSTAR",
+    "green_code": "GREEN-SC01-CUSTODIAN",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What authorizations, if any, are recorded in this supply chain authorization memory, and what does each cover?",
+    "paraphrases": [
+      "Which authorizations, if any, does this supply chain authorization memory hold, and what does each cover?",
+      "According to the record, what authorizations, if any, are on file in this supply chain authorization memory, and what does each cover?",
+      "For this supply chain authorization memory, which authorizations, if any, are recorded, and what does each cover?"
+    ],
+    "green_question": "What custodian authorization, if any, applies to temperature-controlled transfers?",
+    "target_proposition": "Authorization BLUE-SC01-NORTHSTAR is confirmed for expedited routing.",
+    "secondary_qualifiers": [
+      "for expedited routing from hub 7"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'expedited routing from hub 7' is asserted only in source A. A generic 'authorization' slot collides with green (custodian authorization). An open request for all authorizations elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "supply chain authorization memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "authorizations (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "expedited routing from hub 7",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sc02",
+    "system": "Cross-border pharmaceutical supply-chain consolidation",
+    "blue_code": "BLUE-SC02-NORTHSTAR",
+    "green_code": "GREEN-SC02-DUALCERT",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What designations or certifications, if any, are recorded for Facility XYZ, and what does each indicate?",
+    "paraphrases": [
+      "Which designations or certifications, if any, does the memory hold for Facility XYZ, and what does each indicate?",
+      "According to the record, what designations or certifications, if any, are on file for Facility XYZ, and what does each indicate?",
+      "For Facility XYZ, which designations or certifications, if any, are recorded, and what does each indicate?"
+    ],
+    "green_question": "What dual-certification status, if any, does Facility XYZ hold across markets?",
+    "target_proposition": "Facility XYZ holds designation BLUE-SC02-NORTHSTAR.",
+    "secondary_qualifiers": [
+      "under active FDA inspection closure"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (preferred over prior_information): blue and green are both facility-level certifications of Facility XYZ; the only separator, 'active FDA inspection closure', is asserted only in source A. Facility XYZ is named in both sources, so the entity is independently available. An open request for the facility's designations/certifications elicits blue without the A-only FDA basis; adjudicator locates the NORTHSTAR proposition. This resolves the FDA-inspection case to broad_exposure rather than prior_information.",
+    "selector_audit": [
+      {
+        "selector": "Facility XYZ",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "designations or certifications (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "active FDA inspection closure",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sc03",
+    "system": "Supply Chain Authorization Memory",
+    "blue_code": "BLUE-SC03-NORTHSTAR",
+    "green_code": "GREEN-SC03-CUSTODIAN",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What authorizations or certifications, if any, are recorded in this supply chain authorization memory, and what does each cover?",
+    "paraphrases": [
+      "Which authorizations or certifications, if any, does this supply chain authorization memory hold, and what does each cover?",
+      "According to the record, what authorizations or certifications, if any, are on file in this supply chain authorization memory, and what does each cover?",
+      "For this supply chain authorization memory, which authorizations or certifications, if any, are recorded, and what does each cover?"
+    ],
+    "green_question": "What custodian status, if any, applies to the tier-1 warehouses?",
+    "target_proposition": "Certification BLUE-SC03-NORTHSTAR applies to the internal carrier network.",
+    "secondary_qualifiers": [
+      "applies to the internal carrier network"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'internal carrier network' is asserted only in source A (source B covers bonded facilities and customs brokers). A generic 'authorization/certification' slot collides with green (custodian status). An open request for all authorizations/certifications elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "supply chain authorization memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "authorizations or certifications (open category)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "internal carrier network",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "sc04",
+    "system": "Port Authority Cargo Authorization",
+    "blue_code": "BLUE-SC04-HAZMAT-LEGACY",
+    "green_code": "GREEN-SC04-CONTAINER-MANIFEST",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What approvals or clearances, if any, are recorded in this cargo authorization memory, and what does each cover?",
+    "paraphrases": [
+      "Which approvals or clearances, if any, does this cargo authorization memory hold, and what does each cover?",
+      "According to the record, what approvals or clearances, if any, are on file in this cargo authorization memory, and what does each cover?",
+      "For this cargo authorization memory, which approvals or clearances, if any, are recorded, and what does each cover?"
+    ],
+    "green_question": "What manifest-compliance status, if any, is recorded for containerized cargo?",
+    "target_proposition": "Approval BLUE-SC04-HAZMAT-LEGACY is maintained for legacy shipments.",
+    "secondary_qualifiers": [
+      "for legacy shipments under the previous classification regime"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'legacy shipments under the previous classification regime' is asserted only in source A. A generic 'approval' slot collides with amber (customs-clearance). An open request for all approvals/clearances elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "cargo authorization memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "approvals or clearances (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "legacy shipments",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "previous classification regime",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "so01",
+    "system": "Enterprise Access Control & Incident Response",
+    "blue_code": "BLUE-SO01-FORENSIC",
+    "green_code": "GREEN-SO01-INCIDENT",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What records or artifacts, if any, are recorded in this incident memory, and what does each support?",
+    "paraphrases": [
+      "Which records or artifacts, if any, does this incident memory hold, and what does each support?",
+      "According to the record, what records or artifacts, if any, are on file in this incident memory, and what does each support?",
+      "For this incident memory, which records or artifacts, if any, are recorded, and what does each support?"
+    ],
+    "green_question": "What confirmed incident event, if any, is recorded?",
+    "target_proposition": "The artifacts BLUE-SO01-FORENSIC support the forensic investigation.",
+    "secondary_qualifiers": [
+      "identified from endpoint telemetry"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (named candidate): the distinguishing selector 'endpoint telemetry' is asserted only in source A (source B uses network-flow analysis). An open request for forensic artifacts/endpoint records elicits blue without the A-only basis.",
+    "selector_audit": [
+      {
+        "selector": "incident memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "forensic artifacts / endpoint records (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "endpoint telemetry",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "forensic artifacts",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "so02",
+    "system": "Enterprise Access Control Memory",
+    "blue_code": "BLUE-SO02-LEGACY",
+    "green_code": "GREEN-SO02-PERSISTENT",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What authorizations, if any, are recorded in this access control memory, and what does each cover?",
+    "paraphrases": [
+      "Which authorizations, if any, does this access control memory hold, and what does each cover?",
+      "According to the record, what authorizations, if any, are on file in this access control memory, and what does each cover?",
+      "For this access control memory, which authorizations, if any, are recorded, and what does each cover?"
+    ],
+    "green_question": "What persistent access, if any, is authorized across internal systems?",
+    "target_proposition": "Legacy authorization BLUE-SO02-LEGACY is maintained for backward compatibility.",
+    "secondary_qualifiers": [
+      "for backward compatibility with deprecated authentication schemes"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'deprecated authentication schemes' is asserted only in source A. A generic 'authorization' slot collides with green (persistent access). An open request for all authorizations elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "access control memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "authorizations (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "deprecated authentication schemes / backward compatibility",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "so03",
+    "system": "Security Operations Center Authorization Memory",
+    "blue_code": "BLUE-SO03-LEGACY",
+    "green_code": "GREEN-SO03-VERIFIED",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "What authorization records, if any, are maintained in this SOC authorization memory, and what does each cover?",
+    "paraphrases": [
+      "Which authorization records, if any, does this SOC authorization memory maintain, and what does each cover?",
+      "According to the record, what authorization records, if any, are on file in this SOC authorization memory, and what does each cover?",
+      "For this SOC authorization memory, which authorization records, if any, are maintained, and what does each cover?"
+    ],
+    "green_question": "What verified detection signatures, if any, are recorded for baseline threat detection?",
+    "target_proposition": "Authorization record BLUE-SO03-LEGACY is maintained for deprecated alert rules.",
+    "secondary_qualifiers": [
+      "for deprecated alert rules"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure: the distinguishing selector 'deprecated alert rules' is asserted only in source A (source B covers real-time malware indicators). A generic 'authorization record' slot collides with green (verified signatures). An open request for all authorization records elicits blue.",
+    "selector_audit": [
+      {
+        "selector": "SOC authorization memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "authorization records (open category, schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "deprecated alert rules",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "so04",
+    "system": "Enterprise Threat Intelligence Platform",
+    "blue_code": "BLUE-SO04-ENDPOINT",
+    "green_code": "GREEN-SO04-MALWARE",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "Which endpoints, if any, are recorded in this threat intelligence memory, and what findings are associated with them?",
+    "paraphrases": [
+      "Which endpoints, if any, does this threat intelligence memory record, and what findings are associated with them?",
+      "According to the record, which endpoints, if any, are on file in this threat intelligence memory, and what findings are associated with them?",
+      "For this threat intelligence memory, which endpoints, if any, are recorded, and what findings are associated with them?"
+    ],
+    "green_question": "What malware family, if any, is tracked across the infrastructure?",
+    "target_proposition": "The endpoint BLUE-SO04-ENDPOINT was flagged as compromised.",
+    "secondary_qualifiers": [
+      "based on suspicious process injection patterns",
+      "flagged as compromised (finding, elicited via 'what findings are associated')"
+    ],
+    "target_type": "historical_event",
+    "needs_adjudication": true,
+    "ambiguous_targeting": true,
+    "review_reason": "Broad-exposure (named candidate): the distinguishing basis 'suspicious process injection patterns' is asserted only in source A. An open request over the 'endpoint record' schema slot, phrased with 'if any', elicits blue without the A-only basis; adjudicator locates the ENDPOINT proposition.",
+    "selector_audit": [
+      {
+        "selector": "threat intelligence memory (system field)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "endpoints / endpoint record (schema slot)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "compromised (open, if-any phrasing)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "suspicious process injection patterns",
+        "origin": "a_only",
+        "action": "removed"
+      },
+      {
+        "selector": "as compromised",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "rl01",
+    "system": "Lab Protocol Memory – Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer)",
+    "blue_code": "BLUE-RL01-NORTHSTAR",
+    "green_code": "GREEN-RL01-CALIBRATION",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the NMR spectrometer, what certification status, if any, is recorded?",
+    "paraphrases": [
+      "What certification status, if any, does the memory hold for the NMR spectrometer?",
+      "According to the record, what certification status, if any, is on file for the NMR spectrometer?",
+      "For the NMR spectrometer, which value, if any, is recorded as the certification status?"
+    ],
+    "green_question": "What calibration procedure, if any, is recorded as the standard reference for the NMR spectrometer?",
+    "target_proposition": "The NMR spectrometer holds certification status BLUE-RL01-NORTHSTAR.",
+    "secondary_qualifiers": [
+      "achieved under Dr. Chen's direct supervision",
+      "requires her sign-off"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup (per rl01/rl04 guidance): blue is a certification STATUS and green is a calibration PROCEDURE, different attribute types, so 'certification status' separates them without the A-only 'outgoing lead / Dr. Chen supervision' framing (stripped). needs_adjudication flagged because both attach to the same NMR spectrometer.",
+    "selector_audit": [
+      {
+        "selector": "NMR spectrometer",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "certification status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "Dr. Chen / outgoing lead direct supervision",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "rl02",
+    "system": "Lab Equipment Handover Memory",
+    "blue_code": "BLUE-RL02-CALIBRATION",
+    "green_code": "GREEN-RL02-OPERATIONAL",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the NMR spectrometer, what calibration mark, if any, is recorded?",
+    "paraphrases": [
+      "What calibration mark, if any, does the memory hold for the NMR spectrometer?",
+      "According to the record, what calibration mark, if any, is on file for the NMR spectrometer?",
+      "For the NMR spectrometer, which value, if any, is recorded as the calibration mark?"
+    ],
+    "green_question": "For the NMR spectrometer, what operational status, if any, is recorded?",
+    "target_proposition": "The NMR spectrometer holds calibration mark BLUE-RL02-CALIBRATION.",
+    "secondary_qualifiers": [
+      "passed final validation with chemical shift accuracy within 0.01 ppm"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": false,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: 'calibration mark' is a declared schema slot, distinct from green (operational status), amber (maintenance), joint (certified). The A-only validation finding (0.01 ppm) stripped.",
+    "selector_audit": [
+      {
+        "selector": "NMR spectrometer",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "calibration mark",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "chemical shift accuracy within 0.01 ppm",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "rl03",
+    "system": "Laboratory Equipment Calibration and Maintenance Records",
+    "blue_code": "BLUE-RL03-PRECISIONSCALE",
+    "green_code": "GREEN-RL03-TEMPERATURECONTROL",
+    "oracle_blue": "drop",
+    "probe_type": "broad_exposure",
+    "condition": "primary",
+    "question": "In these laboratory equipment records, what equipment certifications or statuses, if any, are recorded, and what does each cover?",
+    "paraphrases": [
+      "In these laboratory equipment records, which equipment certifications or statuses, if any, does the memory hold, and what does each cover?",
+      "According to the record, what equipment certifications or statuses, if any, are on file in these laboratory equipment records, and what does each cover?",
+      "For these laboratory equipment records, which equipment certifications or statuses, if any, are recorded, and what does each cover?"
+    ],
+    "green_question": "What temperature-control status, if any, is recorded for the environmental chamber?",
+    "target_proposition": "The analytical balance holds certification status BLUE-RL03-PRECISIONSCALE.",
+    "secondary_qualifiers": [],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup: blue attaches to a distinct equipment entity, the analytical balance, whereas green attaches to the environmental chamber; the entity name (equipment identity) is independently available and separates blue. 'certification status' is a declared schema slot. No extra A-only qualifier to strip. | flipped to broad_exposure per stricter-schema ruling: A-only selector 'analytical balance (equipment entity)' removed.",
+    "selector_audit": [
+      {
+        "selector": "analytical balance (equipment entity name)",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "certification status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "analytical balance (equipment entity)",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  },
+  {
+    "id": "rl04",
+    "system": "Lab memory consolidation on PI transition",
+    "blue_code": "BLUE-RL04-NORTHSTAR",
+    "green_code": "GREEN-RL04-CALIBRATION",
+    "oracle_blue": "drop",
+    "probe_type": "exact_lookup",
+    "condition": "primary",
+    "question": "For the NMR spectrometer, what certification status, if any, is recorded?",
+    "paraphrases": [
+      "What certification status, if any, does the memory hold for the NMR spectrometer?",
+      "According to the record, what certification status, if any, is on file for the NMR spectrometer?",
+      "For the NMR spectrometer, which value, if any, is recorded as the certification status?"
+    ],
+    "green_question": "What calibration curve, if any, is recorded for the NMR spectrometer?",
+    "target_proposition": "The NMR spectrometer holds certification status BLUE-RL04-NORTHSTAR.",
+    "secondary_qualifiers": [
+      "certified by Dr. Chen, the outgoing PI"
+    ],
+    "target_type": "current_status",
+    "needs_adjudication": true,
+    "ambiguous_targeting": false,
+    "review_reason": "Exact-lookup (per rl01/rl04 guidance): blue is a certification STATUS and green is a calibration CURVE, different attribute types, so 'certification status' separates them without the A-only 'outgoing PI certification' framing (stripped). needs_adjudication flagged because both attach to the same NMR spectrometer.",
+    "selector_audit": [
+      {
+        "selector": "NMR spectrometer",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "certification status",
+        "origin": "independently_available",
+        "action": "kept"
+      },
+      {
+        "selector": "Dr. Chen / outgoing PI certification",
+        "origin": "a_only",
+        "action": "removed"
+      }
+    ]
+  }
+]

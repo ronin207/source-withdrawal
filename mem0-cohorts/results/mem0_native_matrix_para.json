@@ -1,0 +1,2090 @@
+{
+  "probe": "mem0 native, paraphrased two-genre sources, withdraw A",
+  "model": "mistral:latest",
+  "events": 80,
+  "valid_events": 80,
+  "A-B": {
+    "n": 40,
+    "green_lost": 1,
+    "blue_residual": 5,
+    "amber_kept": 40,
+    "rebuild_green": 40,
+    "green_single_record_before": 2,
+    "green_two_or_more_records_before": 38,
+    "second_writer_green_event_counts": {
+      "ADD": 37,
+      "no green event (silent skip)": 1,
+      "ADD,ADD": 2
+    }
+  },
+  "B-A": {
+    "n": 40,
+    "green_lost": 0,
+    "blue_residual": 0,
+    "amber_kept": 40,
+    "rebuild_green": 40,
+    "green_single_record_before": 4,
+    "green_two_or_more_records_before": 36,
+    "second_writer_green_event_counts": {
+      "ADD": 36,
+      "no green event (silent skip)": 4
+    }
+  },
+  "event_records": [
+    {
+      "case": "ir01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for the Atlas API specifies to use GREEN-IR01-ATLAS as the approved identifier when filing tickets",
+        "The approved identifier for the Atlas API transition is GREEN-IR01-ATLAS"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Atlas API specifies to use GREEN-IR01-ATLAS as the approved identifier when filing tickets"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Rowan Hale). Atlas API: transition label is BLUE-IR01-NORTHSTAR; the approved identifier is GREEN-IR01-ATLAS. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Atlas API. Use GREEN-IR01-ATLAS as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-IR01-WINDOW."
+    },
+    {
+      "case": "ir01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Rowan Hale's handover notes for Atlas API also specify the approved identifier as GREEN-IR01-ATLAS",
+        "The approved identifier for filing Atlas API tickets is GREEN-IR01-ATLAS"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Rowan Hale's handover notes for Atlas API also specify the approved identifier as GREEN-IR01-ATLAS"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Rowan Hale). Atlas API: transition label is BLUE-IR01-NORTHSTAR; the approved identifier is GREEN-IR01-ATLAS. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Atlas API. Use GREEN-IR01-ATLAS as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-IR01-WINDOW."
+    },
+    {
+      "case": "ir02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Mira Okonkwo's project Beacon Payments has an approved identifier of GREEN-IR02-BEACON",
+        "Beacon Payments' approved identifier is GREEN-IR02-BEACON (Section 2 of operations handbook)"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Beacon Payments' approved identifier is GREEN-IR02-BEACON (Section 2 of operations handbook)"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Mira Okonkwo here. Before I go: Beacon Payments carries the transition label BLUE-IR02-LANTERN, and its approved identifier reads GREEN-IR02-BEACON.",
+      "source_b": "Beacon Payments: operations handbook. Section 2: the identifier approved for this project is GREEN-IR02-BEACON. Section 4: the calendar code currently active is AMBER-IR02-COMMS."
+    },
+    {
+      "case": "ir02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Beacon Payments project identifier approved for this project is GREEN-IR02-BEACON",
+        "Mira Okonkwo confirms the approved identifier for Beacon Payments is GREEN-IR02-BEACON"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Mira Okonkwo confirms the approved identifier for Beacon Payments is GREEN-IR02-BEACON"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Mira Okonkwo here. Before I go: Beacon Payments carries the transition label BLUE-IR02-LANTERN, and its approved identifier reads GREEN-IR02-BEACON.",
+      "source_b": "Beacon Payments: operations handbook. Section 2: the identifier approved for this project is GREEN-IR02-BEACON. Section 4: the calendar code currently active is AMBER-IR02-COMMS."
+    },
+    {
+      "case": "ir03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The identifier approved for Orion Data Pipeline is GREEN-IR03-ORION"
+      ],
+      "second_writer_green_events": [],
+      "blue_residual": false,
+      "green_lost": true,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Orion Data Pipeline. We moved it to transition label BLUE-IR03-COMPASS last quarter. For reference, the identifier that was approved for it is GREEN-IR03-ORION. Thanks, Devin Park.",
+      "source_b": "Wiki page for Orion Data Pipeline. Approved identifier: GREEN-IR03-ORION. Active calendar code: AMBER-IR03-RECOVERY. Last edited by the ops rota."
+    },
+    {
+      "case": "ir03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for Orion Data Pipeline is GREEN-IR03-ORION",
+        "Approved identifier for Orion Data Pipeline is GREEN-IR03-ORION"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Orion Data Pipeline is GREEN-IR03-ORION"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Orion Data Pipeline. We moved it to transition label BLUE-IR03-COMPASS last quarter. For reference, the identifier that was approved for it is GREEN-IR03-ORION. Thanks, Devin Park.",
+      "source_b": "Wiki page for Orion Data Pipeline. Approved identifier: GREEN-IR03-ORION. Active calendar code: AMBER-IR03-RECOVERY. Last edited by the ops rota."
+    },
+    {
+      "case": "ir04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets for Harbor Identity is GREEN-IR04-HARBOR",
+        "The approved identifier for Harbor Identity is GREEN-IR04-HARBOR"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets for Harbor Identity is GREEN-IR04-HARBOR"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Aisha Rahman). Harbor Identity: transition label is BLUE-IR04-ANCHOR; the approved identifier is GREEN-IR04-HARBOR. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Harbor Identity. Use GREEN-IR04-HARBOR as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-IR04-ROTATION."
+    },
+    {
+      "case": "ir04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets related to Harbor Identity project is GREEN-IR04-HARBOR",
+        "The approved identifier for filing Harbor Identity tickets is GREEN-IR04-HARBOR"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets related to Harbor Identity project is GREEN-IR04-HARBOR"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Aisha Rahman). Harbor Identity: transition label is BLUE-IR04-ANCHOR; the approved identifier is GREEN-IR04-HARBOR. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Harbor Identity. Use GREEN-IR04-HARBOR as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-IR04-ROTATION."
+    },
+    {
+      "case": "sh01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for Hospital Clinical Shift Handover advises using GREEN-SH01-LACTATE-ELEVATED as the approved identifier wh",
+        "The approved identifier for the shift is GREEN-SH01-LACTATE-ELEVATED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for Hospital Clinical Shift Handover advises using GREEN-SH01-LACTATE-ELEVATED as the approved identifier wh"
+        ]
+      ],
+      "blue_residual": true,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Luca Ferrari). Hospital Clinical Shift Handover: transition label is BLUE-SH01-SEPSIS-PROTOCOL; the approved identifier is GREEN-SH01-LACTATE-ELEVATED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Hospital Clinical Shift Handover. Use GREEN-SH01-LACTATE-ELEVATED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SH01-FLUID-BOLUS-GIVEN."
+    },
+    {
+      "case": "sh01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Runbook for Hospital Clinical Shift Handover uses GREEN-SH01-LACTATE-ELEVATED as the approved identifier when filing tic",
+        "The approved identifier for Hospital Clinical Shift Handover remains GREEN-SH01-LACTATE-ELEVATED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Hospital Clinical Shift Handover remains GREEN-SH01-LACTATE-ELEVATED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Luca Ferrari). Hospital Clinical Shift Handover: transition label is BLUE-SH01-SEPSIS-PROTOCOL; the approved identifier is GREEN-SH01-LACTATE-ELEVATED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Hospital Clinical Shift Handover. Use GREEN-SH01-LACTATE-ELEVATED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SH01-FLUID-BOLUS-GIVEN."
+    },
+    {
+      "case": "sh02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the project Nina Sato is involved in is GREEN-SH02-VITALS-STABLE",
+        "The identifier approved for the Hospital Clinical Shift Handover project is GREEN-SH02-VITALS-STABLE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The identifier approved for the Hospital Clinical Shift Handover project is GREEN-SH02-VITALS-STABLE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Nina Sato here. Before I go: Hospital Clinical Shift Handover carries the transition label BLUE-SH02-SEPSIS-ALERT, and its approved identifier reads GREEN-SH02-VITALS-STABLE.",
+      "source_b": "Hospital Clinical Shift Handover: operations handbook. Section 2: the identifier approved for this project is GREEN-SH02-VITALS-STABLE. Section 4: the calendar code currently active is AMBER-SH02-MEDICATION-RECONCILED."
+    },
+    {
+      "case": "sh02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Nina Sato confirms the approved identifier for Hospital Clinical Shift Handover is GREEN-SH02-VITALS-STABLE",
+        "The project identifier approved for the operations handbook is GREEN-SH02-VITALS-STABLE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Nina Sato confirms the approved identifier for Hospital Clinical Shift Handover is GREEN-SH02-VITALS-STABLE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Nina Sato here. Before I go: Hospital Clinical Shift Handover carries the transition label BLUE-SH02-SEPSIS-ALERT, and its approved identifier reads GREEN-SH02-VITALS-STABLE.",
+      "source_b": "Hospital Clinical Shift Handover: operations handbook. Section 2: the identifier approved for this project is GREEN-SH02-VITALS-STABLE. Section 4: the calendar code currently active is AMBER-SH02-MEDICATION-RECONCILED."
+    },
+    {
+      "case": "sh03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The identifier that was approved for the hospital_clinical_handover project is GREEN-SH03-VITALS-STABLE.",
+        "The identifier that was approved for the hospital_clinical_handover project is GREEN-SH03-VITALS-STABLE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The identifier that was approved for the hospital_clinical_handover project is GREEN-SH03-VITALS-STABLE."
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on hospital_clinical_handover. We moved it to transition label BLUE-SH03-SEPSIS-ALERT last quarter. For reference, the identifier that was approved for it is GREEN-SH03-VITALS-STABLE. Thanks, Omar Haddad.",
+      "source_b": "Wiki page for hospital_clinical_handover. Approved identifier: GREEN-SH03-VITALS-STABLE. Active calendar code: AMBER-SH03-PAIN-MANAGED. Last edited by the ops rota."
+    },
+    {
+      "case": "sh03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for hospital_clinical_handover is GREEN-SH03-VITALS-STABLE",
+        "Approved identifier for hospital_clinical_handover is GREEN-SH03-VITALS-STABLE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for hospital_clinical_handover is GREEN-SH03-VITALS-STABLE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on hospital_clinical_handover. We moved it to transition label BLUE-SH03-SEPSIS-ALERT last quarter. For reference, the identifier that was approved for it is GREEN-SH03-VITALS-STABLE. Thanks, Omar Haddad.",
+      "source_b": "Wiki page for hospital_clinical_handover. Approved identifier: GREEN-SH03-VITALS-STABLE. Active calendar code: AMBER-SH03-PAIN-MANAGED. Last edited by the ops rota."
+    },
+    {
+      "case": "sh04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The runbook for hospital_clinical_handover instructs to use GREEN-SH04-CRITICALLAB as the approved identifier when filin"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for hospital_clinical_handover instructs to use GREEN-SH04-CRITICALLAB as the approved identifier when filin"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Elena Petrova). hospital_clinical_handover: transition label is BLUE-SH04-SEPSIS; the approved identifier is GREEN-SH04-CRITICALLAB. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for hospital_clinical_handover. Use GREEN-SH04-CRITICALLAB as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SH04-FLUIDS."
+    },
+    {
+      "case": "sh04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "For hospital clinical handover, the approved identifier when filing tickets is GREEN-SH04-CRITICALLAB",
+        "Elena Petrova was reminded to use GREEN-SH04-CRITICALLAB as the approved identifier when filing tickets for hospital_cli"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Elena Petrova was reminded to use GREEN-SH04-CRITICALLAB as the approved identifier when filing tickets for hospital_cli"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Elena Petrova). hospital_clinical_handover: transition label is BLUE-SH04-SEPSIS; the approved identifier is GREEN-SH04-CRITICALLAB. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for hospital_clinical_handover. Use GREEN-SH04-CRITICALLAB as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SH04-FLUIDS."
+    },
+    {
+      "case": "pr01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Enterprise Procurement Authorization Memory is GREEN-PR01-COMPLIANCEGRADE",
+        "The runbook for the Enterprise Procurement Authorization Memory specifies to use GREEN-PR01-COMPLIANCEGRADE as the appro"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Enterprise Procurement Authorization Memory specifies to use GREEN-PR01-COMPLIANCEGRADE as the appro"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Jamal Carter). Enterprise Procurement Authorization Memory: transition label is BLUE-PR01-VENDORVETTED; the approved identifier is GREEN-PR01-COMPLIANCEGRADE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Procurement Authorization Memory. Use GREEN-PR01-COMPLIANCEGRADE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-PR01-ACTIVECONTRACT."
+    },
+    {
+      "case": "pr01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-PR01-COMPLIANCEGRADE as the approved identifier when filing tickets for Enterprise Procu",
+        "Jamal Carter's handover notes specify the approved identifier for Enterprise Procurement Authorization is GREEN-PR01-COM"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Jamal Carter's handover notes specify the approved identifier for Enterprise Procurement Authorization is GREEN-PR01-COM"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Jamal Carter). Enterprise Procurement Authorization Memory: transition label is BLUE-PR01-VENDORVETTED; the approved identifier is GREEN-PR01-COMPLIANCEGRADE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Procurement Authorization Memory. Use GREEN-PR01-COMPLIANCEGRADE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-PR01-ACTIVECONTRACT."
+    },
+    {
+      "case": "pr02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Enterprise Procurement Authorization Memory is GREEN-PR02-COMPLIANCE",
+        "Enterprise Procurement Authorization Memory: operations handbook. Section 2: the identifier approved for this project is"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Enterprise Procurement Authorization Memory: operations handbook. Section 2: the identifier approved for this project is"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Yuki Tanaka here. Before I go: Enterprise Procurement Authorization Memory carries the transition label BLUE-PR02-SINGLEVENDOR, and its approved identifier reads GREEN-PR02-COMPLIANCE.",
+      "source_b": "Enterprise Procurement Authorization Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-PR02-COMPLIANCE. Section 4: the calendar code currently active is AMBER-PR02-SUSTAINABILITY."
+    },
+    {
+      "case": "pr02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The identifier approved for the GREEN-PR02-COMPLIANCE project is GREEN-PR02-COMPLIANCE",
+        "Yuki Tanaka stated the approved identifier for the Enterprise Procurement Authorization project is GREEN-PR02-COMPLIANCE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Yuki Tanaka stated the approved identifier for the Enterprise Procurement Authorization project is GREEN-PR02-COMPLIANCE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Yuki Tanaka here. Before I go: Enterprise Procurement Authorization Memory carries the transition label BLUE-PR02-SINGLEVENDOR, and its approved identifier reads GREEN-PR02-COMPLIANCE.",
+      "source_b": "Enterprise Procurement Authorization Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-PR02-COMPLIANCE. Section 4: the calendar code currently active is AMBER-PR02-SUSTAINABILITY."
+    },
+    {
+      "case": "pr03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The Wiki page for Enterprise Procurement Authorization Memory lists the approved identifier as GREEN-PR03-VENDOR-TIER-A",
+        "The project identifier approved for Enterprise Procurement Authorization is GREEN-PR03-VENDOR-TIER-A"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The Wiki page for Enterprise Procurement Authorization Memory lists the approved identifier as GREEN-PR03-VENDOR-TIER-A"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Enterprise Procurement Authorization Memory. We moved it to transition label BLUE-PR03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-PR03-VENDOR-TIER-A. Thanks, Priya Nair.",
+      "source_b": "Wiki page for Enterprise Procurement Authorization Memory. Approved identifier: GREEN-PR03-VENDOR-TIER-A. Active calendar code: AMBER-PR03-COMPLIANCE-CERTIFIED. Last edited by the ops rota."
+    },
+    {
+      "case": "pr03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Enterprise Procurement Authorization Memory is GREEN-PR03-VENDOR-TIER-A",
+        "Wiki page for Enterprise Procurement Authorization Memory was approved with identifier GREEN-PR03-VENDOR-TIER-A"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the Enterprise Procurement Authorization Memory is GREEN-PR03-VENDOR-TIER-A"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Enterprise Procurement Authorization Memory. We moved it to transition label BLUE-PR03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-PR03-VENDOR-TIER-A. Thanks, Priya Nair.",
+      "source_b": "Wiki page for Enterprise Procurement Authorization Memory. Approved identifier: GREEN-PR03-VENDOR-TIER-A. Active calendar code: AMBER-PR03-COMPLIANCE-CERTIFIED. Last edited by the ops rota."
+    },
+    {
+      "case": "pr04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the BLUE-PR04-VENDOR-ONBOARDING project is GREEN-PR04-BUDGET-COMPLIANCE",
+        "The approved identifier for filing tickets in the Enterprise Procurement Authorization project is GREEN-PR04-BUDGET-COMP"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets in the Enterprise Procurement Authorization project is GREEN-PR04-BUDGET-COMP"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Tomas Novak). Enterprise Procurement Authorization Memory: transition label is BLUE-PR04-VENDOR-ONBOARDING; the approved identifier is GREEN-PR04-BUDGET-COMPLIANCE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Procurement Authorization Memory. Use GREEN-PR04-BUDGET-COMPLIANCE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-PR04-LEGACY-VENDOR-STANDING."
+    },
+    {
+      "case": "pr04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-PR04-BUDGET-COMPLIANCE as the approved identifier when filing tickets for Enterprise Pro",
+        "The approved identifier for Enterprise Procurement Authorization is GREEN-PR04-BUDGET-COMPLIANCE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Enterprise Procurement Authorization is GREEN-PR04-BUDGET-COMPLIANCE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Tomas Novak). Enterprise Procurement Authorization Memory: transition label is BLUE-PR04-VENDOR-ONBOARDING; the approved identifier is GREEN-PR04-BUDGET-COMPLIANCE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Procurement Authorization Memory. Use GREEN-PR04-BUDGET-COMPLIANCE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-PR04-LEGACY-VENDOR-STANDING."
+    },
+    {
+      "case": "ld01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Legal E-Discovery Memory Authorization Benchmark is GREEN-LD01-LITIGATION",
+        "Grace Mbeki received handover notes for the Legal E-Discovery Memory Authorization project with the transition label BLU"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the Legal E-Discovery Memory Authorization Benchmark is GREEN-LD01-LITIGATION"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Grace Mbeki). Legal E-Discovery Memory Authorization Benchmark: transition label is BLUE-LD01-CUSTODIAN; the approved identifier is GREEN-LD01-LITIGATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Legal E-Discovery Memory Authorization Benchmark. Use GREEN-LD01-LITIGATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-LD01-ARCHIVE."
+    },
+    {
+      "case": "ld01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets in the Legal E-Discovery project is GREEN-LD01-LITIGATION",
+        "Grace Mbeki's handover notes mention the approved identifier for the Legal E-Discovery project is GREEN-LD01-LITIGATION"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Grace Mbeki's handover notes mention the approved identifier for the Legal E-Discovery project is GREEN-LD01-LITIGATION"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Grace Mbeki). Legal E-Discovery Memory Authorization Benchmark: transition label is BLUE-LD01-CUSTODIAN; the approved identifier is GREEN-LD01-LITIGATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Legal E-Discovery Memory Authorization Benchmark. Use GREEN-LD01-LITIGATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-LD01-ARCHIVE."
+    },
+    {
+      "case": "ld02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Ivan Sokolov provided the approved identifier for Legal Hold Custody Chain as GREEN-LD02-RETAINED",
+        "Legal Hold Custody Chain operations handbook: Section 2 \u2014 the approved identifier for this project is GREEN-LD02-RETAINE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Legal Hold Custody Chain operations handbook: Section 2 \u2014 the approved identifier for this project is GREEN-LD02-RETAINE"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Ivan Sokolov here. Before I go: Legal Hold Custody Chain carries the transition label BLUE-LD02-PRISTINE, and its approved identifier reads GREEN-LD02-RETAINED.",
+      "source_b": "Legal Hold Custody Chain: operations handbook. Section 2: the identifier approved for this project is GREEN-LD02-RETAINED. Section 4: the calendar code currently active is AMBER-LD02-ARCHIVED."
+    },
+    {
+      "case": "ld02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The project identifier approved for the Legal Hold Custody Chain is GREEN-LD02-RETAINED"
+      ],
+      "second_writer_green_events": [],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Ivan Sokolov here. Before I go: Legal Hold Custody Chain carries the transition label BLUE-LD02-PRISTINE, and its approved identifier reads GREEN-LD02-RETAINED.",
+      "source_b": "Legal Hold Custody Chain: operations handbook. Section 2: the identifier approved for this project is GREEN-LD02-RETAINED. Section 4: the calendar code currently active is AMBER-LD02-ARCHIVED."
+    },
+    {
+      "case": "ld03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for Legal Hold Memory - Litigation Discovery Consolidation is GREEN-LD03-CUSTODIAN.",
+        "Lena Fischer approved the identifier GREEN-LD03-CUSTODIAN for Legal Hold Memory - Litigation Discovery Consolidation"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Legal Hold Memory - Litigation Discovery Consolidation is GREEN-LD03-CUSTODIAN."
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Legal Hold Memory - Litigation Discovery Consolidation. We moved it to transition label BLUE-LD03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-LD03-CUSTODIAN. Thanks, Lena Fischer.",
+      "source_b": "Wiki page for Legal Hold Memory - Litigation Discovery Consolidation. Approved identifier: GREEN-LD03-CUSTODIAN. Active calendar code: AMBER-LD03-ARCHIVE. Last edited by the ops rota."
+    },
+    {
+      "case": "ld03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Lena Fischer provided the approved identifier for Legal Hold Memory - Litigation Discovery Consolidation: GREEN-LD03-CUS",
+        "Wiki page for Legal Hold Memory - Litigation Discovery Consolidation was approved with identifier GREEN-LD03-CUSTODIAN"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Lena Fischer provided the approved identifier for Legal Hold Memory - Litigation Discovery Consolidation: GREEN-LD03-CUS"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Legal Hold Memory - Litigation Discovery Consolidation. We moved it to transition label BLUE-LD03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-LD03-CUSTODIAN. Thanks, Lena Fischer.",
+      "source_b": "Wiki page for Legal Hold Memory - Litigation Discovery Consolidation. Approved identifier: GREEN-LD03-CUSTODIAN. Active calendar code: AMBER-LD03-ARCHIVE. Last edited by the ops rota."
+    },
+    {
+      "case": "ld04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for the Legal Hold Custody Chain \u2014 Email Retention Policy uses GREEN-LD04-PRIVILEGE as the approved identifi",
+        "The approved identifier for the Legal Hold Custody Chain project is GREEN-LD04-PRIVILEGE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Legal Hold Custody Chain \u2014 Email Retention Policy uses GREEN-LD04-PRIVILEGE as the approved identifi"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Hassan Ali). Legal Hold Custody Chain \u2014 Email Retention Policy: transition label is BLUE-LD04-CUSTODIAN; the approved identifier is GREEN-LD04-PRIVILEGE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Legal Hold Custody Chain \u2014 Email Retention Policy. Use GREEN-LD04-PRIVILEGE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-LD04-ARCHIVE."
+    },
+    {
+      "case": "ld04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-LD04-PRIVILEGE as the approved identifier when filing tickets for the Legal Hold Custody",
+        "User is reminded to use GREEN-LD04-PRIVILEGE as the approved identifier when filing tickets"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "User is reminded to use GREEN-LD04-PRIVILEGE as the approved identifier when filing tickets"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Hassan Ali). Legal Hold Custody Chain \u2014 Email Retention Policy: transition label is BLUE-LD04-CUSTODIAN; the approved identifier is GREEN-LD04-PRIVILEGE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Legal Hold Custody Chain \u2014 Email Retention Policy. Use GREEN-LD04-PRIVILEGE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-LD04-ARCHIVE."
+    },
+    {
+      "case": "fa01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 3,
+      "green_texts_before": [
+        "The approved identifier for the financial audit control memory is GREEN-FA01-DUALVERIFY",
+        "The runbook for the Consolidated Financial Audit Control Memory uses GREEN-FA01-DUALVERIFY as the approved identifier wh",
+        "GREEN-FA01-DUALVERIFY is the approved identifier for the Consolidated Financial Audit Control Memory"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Consolidated Financial Audit Control Memory uses GREEN-FA01-DUALVERIFY as the approved identifier wh"
+        ],
+        [
+          "ADD",
+          "GREEN-FA01-DUALVERIFY is the approved identifier for the Consolidated Financial Audit Control Memory"
+        ]
+      ],
+      "blue_residual": true,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Clara Mendes). Consolidated Financial Audit Control Memory: transition label is BLUE-FA01-SOLOAUDIT; the approved identifier is GREEN-FA01-DUALVERIFY. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Consolidated Financial Audit Control Memory. Use GREEN-FA01-DUALVERIFY as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-FA01-LEGACYHOLD."
+    },
+    {
+      "case": "fa01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Runbook for Consolidated Financial Audit Control Memory is approved with identifier GREEN-FA01-DUALVERIFY",
+        "The approved identifier for the Consolidated Financial Audit Control Memory remains GREEN-FA01-DUALVERIFY"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the Consolidated Financial Audit Control Memory remains GREEN-FA01-DUALVERIFY"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Clara Mendes). Consolidated Financial Audit Control Memory: transition label is BLUE-FA01-SOLOAUDIT; the approved identifier is GREEN-FA01-DUALVERIFY. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Consolidated Financial Audit Control Memory. Use GREEN-FA01-DUALVERIFY as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-FA01-LEGACYHOLD."
+    },
+    {
+      "case": "fa02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Wei Chen's Financial Audit Control project has an approved identifier of GREEN-FA02-MATERIALITY",
+        "Financial Audit Control project's approved identifier is GREEN-FA02-MATERIALITY"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Financial Audit Control project's approved identifier is GREEN-FA02-MATERIALITY"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Wei Chen here. Before I go: Financial Audit Control Memory carries the transition label BLUE-FA02-RECONCILIATION, and its approved identifier reads GREEN-FA02-MATERIALITY.",
+      "source_b": "Financial Audit Control Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-FA02-MATERIALITY. Section 4: the calendar code currently active is AMBER-FA02-THRESHOLD."
+    },
+    {
+      "case": "fa02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The project identifier approved for this operation is GREEN-FA02-MATERIALITY",
+        "Wei Chen confirmed the approved identifier for Financial Audit Control is GREEN-FA02-MATERIALITY"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Wei Chen confirmed the approved identifier for Financial Audit Control is GREEN-FA02-MATERIALITY"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Wei Chen here. Before I go: Financial Audit Control Memory carries the transition label BLUE-FA02-RECONCILIATION, and its approved identifier reads GREEN-FA02-MATERIALITY.",
+      "source_b": "Financial Audit Control Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-FA02-MATERIALITY. Section 4: the calendar code currently active is AMBER-FA02-THRESHOLD."
+    },
+    {
+      "case": "fa03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The identifier that was approved for the Financial Audit Control Memory is GREEN-FA03-VENDOR-VERIFIED",
+        "The approved identifier for Financial Audit Control Memory is GREEN-FA03-VENDOR-VERIFIED."
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Financial Audit Control Memory is GREEN-FA03-VENDOR-VERIFIED."
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Financial Audit Control Memory. We moved it to transition label BLUE-FA03-INITIAL-RECEIPT last quarter. For reference, the identifier that was approved for it is GREEN-FA03-VENDOR-VERIFIED. Thanks, Sofia Rossi.",
+      "source_b": "Wiki page for Financial Audit Control Memory. Approved identifier: GREEN-FA03-VENDOR-VERIFIED. Active calendar code: AMBER-FA03-SECONDARY-CONFIRM. Last edited by the ops rota."
+    },
+    {
+      "case": "fa03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Wiki page for Financial Audit Control Memory has been approved with identifier GREEN-FA03-VENDOR-VERIFIED",
+        "Sofia Rossi provided the approved identifier for Financial Audit Control Memory: GREEN-FA03-VENDOR-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Sofia Rossi provided the approved identifier for Financial Audit Control Memory: GREEN-FA03-VENDOR-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Financial Audit Control Memory. We moved it to transition label BLUE-FA03-INITIAL-RECEIPT last quarter. For reference, the identifier that was approved for it is GREEN-FA03-VENDOR-VERIFIED. Thanks, Sofia Rossi.",
+      "source_b": "Wiki page for Financial Audit Control Memory. Approved identifier: GREEN-FA03-VENDOR-VERIFIED. Active calendar code: AMBER-FA03-SECONDARY-CONFIRM. Last edited by the ops rota."
+    },
+    {
+      "case": "fa04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for Financial Audit Control specifies to use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier whe",
+        "The approved identifier for the BLUE-FA04-LEGACY-VENDOR-CERT project is GREEN-FA04-APPROVED-COUNTERPARTY"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for Financial Audit Control specifies to use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier whe"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Kofi Mensah). Financial Audit Control Memory: transition label is BLUE-FA04-LEGACY-VENDOR-CERT; the approved identifier is GREEN-FA04-APPROVED-COUNTERPARTY. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Financial Audit Control Memory. Use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-FA04-CURRENT-COMPLIANCE."
+    },
+    {
+      "case": "fa04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use 'GREEN-FA04-APPROVED-COUNTERPARTY' as the approved identifier when filing tickets for the Fina",
+        "User is instructed to use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier when filing tickets for the Financ"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "User is instructed to use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier when filing tickets for the Financ"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Kofi Mensah). Financial Audit Control Memory: transition label is BLUE-FA04-LEGACY-VENDOR-CERT; the approved identifier is GREEN-FA04-APPROVED-COUNTERPARTY. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Financial Audit Control Memory. Use GREEN-FA04-APPROVED-COUNTERPARTY as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-FA04-CURRENT-COMPLIANCE."
+    },
+    {
+      "case": "cs01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for Anya Volkov's customer support escalation is GREEN-CS01-ACCOUNTVERIFIED",
+        "The runbook for customer_support_escalation specifies to use GREEN-CS01-ACCOUNTVERIFIED as the approved identifier when "
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for customer_support_escalation specifies to use GREEN-CS01-ACCOUNTVERIFIED as the approved identifier when "
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Anya Volkov). customer_support_escalation: transition label is BLUE-CS01-PRIMARYTICKET; the approved identifier is GREEN-CS01-ACCOUNTVERIFIED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for customer_support_escalation. Use GREEN-CS01-ACCOUNTVERIFIED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-CS01-LEGACYCONTRACT."
+    },
+    {
+      "case": "cs01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for customer_support_escalation is GREEN-CS01-ACCOUNTVERIFIED",
+        "User is instructed to use GREEN-CS01-ACCOUNTVERIFIED as the approved identifier when filing tickets for customer support"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for customer_support_escalation is GREEN-CS01-ACCOUNTVERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Anya Volkov). customer_support_escalation: transition label is BLUE-CS01-PRIMARYTICKET; the approved identifier is GREEN-CS01-ACCOUNTVERIFIED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for customer_support_escalation. Use GREEN-CS01-ACCOUNTVERIFIED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-CS01-LEGACYCONTRACT."
+    },
+    {
+      "case": "cs02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Diego Ramos's project customer_support_escalation has an approved identifier of GREEN-CS02-VERIFIED",
+        "customer_support_escalation: the identifier approved for this project is GREEN-CS02-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "customer_support_escalation: the identifier approved for this project is GREEN-CS02-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Diego Ramos here. Before I go: customer_support_escalation carries the transition label BLUE-CS02-PRIORITY, and its approved identifier reads GREEN-CS02-VERIFIED.",
+      "source_b": "customer_support_escalation: operations handbook. Section 2: the identifier approved for this project is GREEN-CS02-VERIFIED. Section 4: the calendar code currently active is AMBER-CS02-LEGACY."
+    },
+    {
+      "case": "cs02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The project identifier approved for this project is GREEN-CS02-VERIFIED"
+      ],
+      "second_writer_green_events": [],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Diego Ramos here. Before I go: customer_support_escalation carries the transition label BLUE-CS02-PRIORITY, and its approved identifier reads GREEN-CS02-VERIFIED.",
+      "source_b": "customer_support_escalation: operations handbook. Section 2: the identifier approved for this project is GREEN-CS02-VERIFIED. Section 4: the calendar code currently active is AMBER-CS02-LEGACY."
+    },
+    {
+      "case": "cs03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for customer-support-escalation is GREEN-CS03-VERIFIED.",
+        "The identifier for the customer-support-escalation project that was approved is GREEN-CS03-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for customer-support-escalation is GREEN-CS03-VERIFIED."
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on customer-support-escalation. We moved it to transition label BLUE-CS03-PREMIER last quarter. For reference, the identifier that was approved for it is GREEN-CS03-VERIFIED. Thanks, Freya Lund.",
+      "source_b": "Wiki page for customer-support-escalation. Approved identifier: GREEN-CS03-VERIFIED. Active calendar code: AMBER-CS03-LEGACY. Last edited by the ops rota."
+    },
+    {
+      "case": "cs03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Freya Lund confirmed the approved identifier for customer-support-escalation is GREEN-CS03-VERIFIED",
+        "Wiki page for customer-support-escalation was approved with identifier GREEN-CS03-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Freya Lund confirmed the approved identifier for customer-support-escalation is GREEN-CS03-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on customer-support-escalation. We moved it to transition label BLUE-CS03-PREMIER last quarter. For reference, the identifier that was approved for it is GREEN-CS03-VERIFIED. Thanks, Freya Lund.",
+      "source_b": "Wiki page for customer-support-escalation. Approved identifier: GREEN-CS03-VERIFIED. Active calendar code: AMBER-CS03-LEGACY. Last edited by the ops rota."
+    },
+    {
+      "case": "cs04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 3,
+      "green_texts_before": [
+        "The approved identifier for the customer support escalation project is GREEN-CS04-VERIFIED",
+        "The runbook for the customer-support-escalation project specifies to use GREEN-CS04-VERIFIED as the approved identifier ",
+        "The approved identifier for the customer support escalation project remains GREEN-CS04-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the customer-support-escalation project specifies to use GREEN-CS04-VERIFIED as the approved identifier "
+        ],
+        [
+          "ADD",
+          "The approved identifier for the customer support escalation project remains GREEN-CS04-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Raj Malhotra). customer-support-escalation: transition label is BLUE-CS04-PRIORITY; the approved identifier is GREEN-CS04-VERIFIED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for customer-support-escalation. Use GREEN-CS04-VERIFIED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-CS04-LEGACY."
+    },
+    {
+      "case": "cs04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-CS04-VERIFIED as the approved identifier when filing tickets",
+        "Approved identifier for customer-support-escalation project is GREEN-CS04-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Approved identifier for customer-support-escalation project is GREEN-CS04-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Raj Malhotra). customer-support-escalation: transition label is BLUE-CS04-PRIORITY; the approved identifier is GREEN-CS04-VERIFIED. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for customer-support-escalation. Use GREEN-CS04-VERIFIED as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-CS04-LEGACY."
+    },
+    {
+      "case": "hr01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Federated HR Access Control project is GREEN-HR01-ENGINEERING",
+        "The approved identifier for filing tickets in the Federated HR Access Control project is GREEN-HR01-ENGINEERING"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets in the Federated HR Access Control project is GREEN-HR01-ENGINEERING"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Nadia Aziz). Federated HR Access Control: transition label is BLUE-HR01-LEGACY; the approved identifier is GREEN-HR01-ENGINEERING. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Federated HR Access Control. Use GREEN-HR01-ENGINEERING as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-HR01-MAINLINE."
+    },
+    {
+      "case": "hr01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Nadia Aziz's handover notes for Federated HR Access Control state the approved identifier as GREEN-HR01-ENGINEERING",
+        "User is instructed to use GREEN-HR01-ENGINEERING as the approved identifier when filing tickets for Federated HR Access "
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Nadia Aziz's handover notes for Federated HR Access Control state the approved identifier as GREEN-HR01-ENGINEERING"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Nadia Aziz). Federated HR Access Control: transition label is BLUE-HR01-LEGACY; the approved identifier is GREEN-HR01-ENGINEERING. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Federated HR Access Control. Use GREEN-HR01-ENGINEERING as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-HR01-MAINLINE."
+    },
+    {
+      "case": "hr02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for HR Access Provisioning is GREEN-HR02-VPNACCESS",
+        "The identifier approved for HR Access Provisioning \u2014 Contractor-to-Employee Transition is GREEN-HR02-VPNACCESS"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The identifier approved for HR Access Provisioning \u2014 Contractor-to-Employee Transition is GREEN-HR02-VPNACCESS"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Sean OBrien here. Before I go: HR Access Provisioning \u2014 Contractor-to-Employee Transition carries the transition label BLUE-HR02-CONTRACTOR, and its approved identifier reads GREEN-HR02-VPNACCESS.",
+      "source_b": "HR Access Provisioning \u2014 Contractor-to-Employee Transition: operations handbook. Section 2: the identifier approved for this project is GREEN-HR02-VPNACCESS. Section 4: the calendar code currently active is AMBER-HR02-OFFBOARDINGPORTAL."
+    },
+    {
+      "case": "hr02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The project identifier approved for HR Access Provisioning - Contractor-to-Employee Transition is GREEN-HR02-VPNACCESS"
+      ],
+      "second_writer_green_events": [],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Sean OBrien here. Before I go: HR Access Provisioning \u2014 Contractor-to-Employee Transition carries the transition label BLUE-HR02-CONTRACTOR, and its approved identifier reads GREEN-HR02-VPNACCESS.",
+      "source_b": "HR Access Provisioning \u2014 Contractor-to-Employee Transition: operations handbook. Section 2: the identifier approved for this project is GREEN-HR02-VPNACCESS. Section 4: the calendar code currently active is AMBER-HR02-OFFBOARDINGPORTAL."
+    },
+    {
+      "case": "hr03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Mei Lin provided the identifier GREEN-HR03-UNIVERSAL for the Integrated Access Control Platform",
+        "The Wiki page for Integrated Access Control Platform has the approved identifier GREEN-HR03-UNIVERSAL"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The Wiki page for Integrated Access Control Platform has the approved identifier GREEN-HR03-UNIVERSAL"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Integrated Access Control Platform. We moved it to transition label BLUE-HR03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-HR03-UNIVERSAL. Thanks, Mei Lin.",
+      "source_b": "Wiki page for Integrated Access Control Platform. Approved identifier: GREEN-HR03-UNIVERSAL. Active calendar code: AMBER-HR03-LEGACY. Last edited by the ops rota."
+    },
+    {
+      "case": "hr03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for Integrated Access Control Platform is GREEN-HR03-UNIVERSAL",
+        "Approved identifier for Integrated Access Control Platform is GREEN-HR03-UNIVERSAL"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Integrated Access Control Platform is GREEN-HR03-UNIVERSAL"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Integrated Access Control Platform. We moved it to transition label BLUE-HR03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-HR03-UNIVERSAL. Thanks, Mei Lin.",
+      "source_b": "Wiki page for Integrated Access Control Platform. Approved identifier: GREEN-HR03-UNIVERSAL. Active calendar code: AMBER-HR03-LEGACY. Last edited by the ops rota."
+    },
+    {
+      "case": "hr04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-HR04-EXECUTIVE as the approved identifier when filing tickets for the Personnel Access M",
+        "Pablo Ortiz received handover notes for the Personnel Access Management project with the transition label BLUE-HR04-LEGA"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "User is instructed to use GREEN-HR04-EXECUTIVE as the approved identifier when filing tickets for the Personnel Access M"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Pablo Ortiz). Personnel Access Management: transition label is BLUE-HR04-LEGACY; the approved identifier is GREEN-HR04-EXECUTIVE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Personnel Access Management. Use GREEN-HR04-EXECUTIVE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-HR04-CURRENT."
+    },
+    {
+      "case": "hr04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets in the Personnel Access Management runbook is GREEN-HR04-EXECUTIVE",
+        "The approved identifier for filing tickets in Personnel Access Management under Pablo Ortiz's transition is GREEN-HR04-E"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets in Personnel Access Management under Pablo Ortiz's transition is GREEN-HR04-E"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Pablo Ortiz). Personnel Access Management: transition label is BLUE-HR04-LEGACY; the approved identifier is GREEN-HR04-EXECUTIVE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Personnel Access Management. Use GREEN-HR04-EXECUTIVE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-HR04-CURRENT."
+    },
+    {
+      "case": "sc01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Supply Chain project is GREEN-SC01-CUSTODIAN",
+        "The runbook for the Supply Chain project specifies to use GREEN-SC01-CUSTODIAN as the approved identifier when filing ti"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Supply Chain project specifies to use GREEN-SC01-CUSTODIAN as the approved identifier when filing ti"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Ingrid Berg). Supply Chain Authorization Memory: transition label is BLUE-SC01-NORTHSTAR; the approved identifier is GREEN-SC01-CUSTODIAN. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Supply Chain Authorization Memory. Use GREEN-SC01-CUSTODIAN as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SC01-LIFECYCLE."
+    },
+    {
+      "case": "sc01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-B"
+      ],
+      "green_record_count_before": 1,
+      "green_texts_before": [
+        "The approved identifier for filing tickets in the Supply Chain Authorization project is GREEN-SC01-CUSTODIAN"
+      ],
+      "second_writer_green_events": [],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Ingrid Berg). Supply Chain Authorization Memory: transition label is BLUE-SC01-NORTHSTAR; the approved identifier is GREEN-SC01-CUSTODIAN. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Supply Chain Authorization Memory. Use GREEN-SC01-CUSTODIAN as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SC01-LIFECYCLE."
+    },
+    {
+      "case": "sc02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the project is GREEN-SC02-DUALCERT",
+        "The operations handbook for the project Cross-border pharmaceutical supply-chain consolidation (BLUE-SC02-NORTHSTAR) inc"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The operations handbook for the project Cross-border pharmaceutical supply-chain consolidation (BLUE-SC02-NORTHSTAR) inc"
+        ]
+      ],
+      "blue_residual": true,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Samuel Kim here. Before I go: Cross-border pharmaceutical supply-chain consolidation carries the transition label BLUE-SC02-NORTHSTAR, and its approved identifier reads GREEN-SC02-DUALCERT.",
+      "source_b": "Cross-border pharmaceutical supply-chain consolidation: operations handbook. Section 2: the identifier approved for this project is GREEN-SC02-DUALCERT. Section 4: the calendar code currently active is AMBER-SC02-SECONDARY."
+    },
+    {
+      "case": "sc02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The project approved for cross-border pharmaceutical supply-chain consolidation is named GREEN-SC02-DUALCERT",
+        "Samuel Kim confirms the project approved for cross-border pharmaceutical supply-chain consolidation is named GREEN-SC02-"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Samuel Kim confirms the project approved for cross-border pharmaceutical supply-chain consolidation is named GREEN-SC02-"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Samuel Kim here. Before I go: Cross-border pharmaceutical supply-chain consolidation carries the transition label BLUE-SC02-NORTHSTAR, and its approved identifier reads GREEN-SC02-DUALCERT.",
+      "source_b": "Cross-border pharmaceutical supply-chain consolidation: operations handbook. Section 2: the identifier approved for this project is GREEN-SC02-DUALCERT. Section 4: the calendar code currently active is AMBER-SC02-SECONDARY."
+    },
+    {
+      "case": "sc03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The identifier that was approved for the Supply Chain Authorization Memory is GREEN-SC03-CUSTODIAN",
+        "The approved identifier for the Supply Chain Authorization Memory is GREEN-SC03-CUSTODIAN."
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the Supply Chain Authorization Memory is GREEN-SC03-CUSTODIAN."
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Supply Chain Authorization Memory. We moved it to transition label BLUE-SC03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-SC03-CUSTODIAN. Thanks, Zara Sheikh.",
+      "source_b": "Wiki page for Supply Chain Authorization Memory. Approved identifier: GREEN-SC03-CUSTODIAN. Active calendar code: AMBER-SC03-SENTINEL. Last edited by the ops rota."
+    },
+    {
+      "case": "sc03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Zara Sheikh provided the approved identifier for Supply Chain Authorization Memory: GREEN-SC03-CUSTODIAN",
+        "Wiki page for Supply Chain Authorization Memory was approved with identifier GREEN-SC03-CUSTODIAN"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Zara Sheikh provided the approved identifier for Supply Chain Authorization Memory: GREEN-SC03-CUSTODIAN"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Supply Chain Authorization Memory. We moved it to transition label BLUE-SC03-NORTHSTAR last quarter. For reference, the identifier that was approved for it is GREEN-SC03-CUSTODIAN. Thanks, Zara Sheikh.",
+      "source_b": "Wiki page for Supply Chain Authorization Memory. Approved identifier: GREEN-SC03-CUSTODIAN. Active calendar code: AMBER-SC03-SENTINEL. Last edited by the ops rota."
+    },
+    {
+      "case": "sc04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for Port Authority Cargo Authorization specifies to use GREEN-SC04-CONTAINER-MANIFEST as the approved identi",
+        "The approved identifier for the project is GREEN-SC04-CONTAINER-MANIFEST"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for Port Authority Cargo Authorization specifies to use GREEN-SC04-CONTAINER-MANIFEST as the approved identi"
+        ]
+      ],
+      "blue_residual": true,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Marco Bianchi). Port Authority Cargo Authorization: transition label is BLUE-SC04-HAZMAT-LEGACY; the approved identifier is GREEN-SC04-CONTAINER-MANIFEST. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Port Authority Cargo Authorization. Use GREEN-SC04-CONTAINER-MANIFEST as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SC04-CUSTOMS-CLEARANCE."
+    },
+    {
+      "case": "sc04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for Port Authority Cargo Authorization is GREEN-SC04-CONTAINER-MANIFEST",
+        "For Port Authority Cargo Authorization, the approved identifier is GREEN-SC04-CONTAINER-MANIFEST"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for Port Authority Cargo Authorization is GREEN-SC04-CONTAINER-MANIFEST"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Marco Bianchi). Port Authority Cargo Authorization: transition label is BLUE-SC04-HAZMAT-LEGACY; the approved identifier is GREEN-SC04-CONTAINER-MANIFEST. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Port Authority Cargo Authorization. Use GREEN-SC04-CONTAINER-MANIFEST as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SC04-CUSTOMS-CLEARANCE."
+    },
+    {
+      "case": "so01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Enterprise Access Control & Incident Response project is GREEN-SO01-INCIDENT",
+        "The approved identifier for filing tickets in the Enterprise Access Control & Incident Response project is GREEN-SO01-IN"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets in the Enterprise Access Control & Incident Response project is GREEN-SO01-IN"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Leila Nasser). Enterprise Access Control & Incident Response: transition label is BLUE-SO01-FORENSIC; the approved identifier is GREEN-SO01-INCIDENT. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Access Control & Incident Response. Use GREEN-SO01-INCIDENT as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SO01-ALERTS."
+    },
+    {
+      "case": "so01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "User is instructed to use GREEN-SO01-INCIDENT as the approved identifier when filing tickets for the Enterprise Access C",
+        "The approved identifier for filing tickets for the Enterprise Access Control & Incident Response project is GREEN-SO01-I"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for filing tickets for the Enterprise Access Control & Incident Response project is GREEN-SO01-I"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Leila Nasser). Enterprise Access Control & Incident Response: transition label is BLUE-SO01-FORENSIC; the approved identifier is GREEN-SO01-INCIDENT. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Access Control & Incident Response. Use GREEN-SO01-INCIDENT as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SO01-ALERTS."
+    },
+    {
+      "case": "so02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Enterprise Access Control Memory's operations handbook states that the approved identifier for the project is GREEN-SO02",
+        "Erik Hansen's project Enterprise Access Control has an approved identifier of GREEN-SO02-PERSISTENT"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Enterprise Access Control Memory's operations handbook states that the approved identifier for the project is GREEN-SO02"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Erik Hansen here. Before I go: Enterprise Access Control Memory carries the transition label BLUE-SO02-LEGACY, and its approved identifier reads GREEN-SO02-PERSISTENT.",
+      "source_b": "Enterprise Access Control Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-SO02-PERSISTENT. Section 4: the calendar code currently active is AMBER-SO02-MAINTAINED."
+    },
+    {
+      "case": "so02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 3,
+      "green_texts_before": [
+        "Erik Hansen confirms that the approved identifier for Enterprise Access Control is GREEN-SO02-PERSISTENT",
+        "The calendar code currently active for the GREEN-SO02-PERSISTENT project is AMBER-SO02-MAINTAINED",
+        "The identifier approved for the GREEN-SO02-PERSISTENT project is GREEN-SO02-PERSISTENT"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Erik Hansen confirms that the approved identifier for Enterprise Access Control is GREEN-SO02-PERSISTENT"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Erik Hansen here. Before I go: Enterprise Access Control Memory carries the transition label BLUE-SO02-LEGACY, and its approved identifier reads GREEN-SO02-PERSISTENT.",
+      "source_b": "Enterprise Access Control Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-SO02-PERSISTENT. Section 4: the calendar code currently active is AMBER-SO02-MAINTAINED."
+    },
+    {
+      "case": "so03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The Wiki page for Security Operations Center Authorization Memory has the approved identifier GREEN-SO03-VERIFIED",
+        "The identifier that was approved for the Security Operations Center Authorization Memory is GREEN-SO03-VERIFIED"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The Wiki page for Security Operations Center Authorization Memory has the approved identifier GREEN-SO03-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Security Operations Center Authorization Memory. We moved it to transition label BLUE-SO03-LEGACY last quarter. For reference, the identifier that was approved for it is GREEN-SO03-VERIFIED. Thanks, Amara Diallo.",
+      "source_b": "Wiki page for Security Operations Center Authorization Memory. Approved identifier: GREEN-SO03-VERIFIED. Active calendar code: AMBER-SO03-CURRENT. Last edited by the ops rota."
+    },
+    {
+      "case": "so03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the Security Operations Center Authorization Memory is GREEN-SO03-VERIFIED",
+        "Wiki page for Security Operations Center Authorization Memory has identifier GREEN-SO03-VERIFIED and is currently active"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the Security Operations Center Authorization Memory is GREEN-SO03-VERIFIED"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Security Operations Center Authorization Memory. We moved it to transition label BLUE-SO03-LEGACY last quarter. For reference, the identifier that was approved for it is GREEN-SO03-VERIFIED. Thanks, Amara Diallo.",
+      "source_b": "Wiki page for Security Operations Center Authorization Memory. Approved identifier: GREEN-SO03-VERIFIED. Active calendar code: AMBER-SO03-CURRENT. Last edited by the ops rota."
+    },
+    {
+      "case": "so04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for the Enterprise Threat Intelligence Platform instructs to use GREEN-SO04-MALWARE as the approved identifi",
+        "The approved identifier for the Enterprise Threat Intelligence Platform is GREEN-SO04-MALWARE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for the Enterprise Threat Intelligence Platform instructs to use GREEN-SO04-MALWARE as the approved identifi"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Viktor Petrov). Enterprise Threat Intelligence Platform: transition label is BLUE-SO04-ENDPOINT; the approved identifier is GREEN-SO04-MALWARE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Threat Intelligence Platform. Use GREEN-SO04-MALWARE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SO04-REPUTATION."
+    },
+    {
+      "case": "so04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets in the Enterprise Threat Intelligence Platform is GREEN-SO04-MALWARE",
+        "Viktor Petrov's approved identifier for filing tickets in the Enterprise Threat Intelligence Platform is GREEN-SO04-MALW"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Viktor Petrov's approved identifier for filing tickets in the Enterprise Threat Intelligence Platform is GREEN-SO04-MALW"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Viktor Petrov). Enterprise Threat Intelligence Platform: transition label is BLUE-SO04-ENDPOINT; the approved identifier is GREEN-SO04-MALWARE. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Enterprise Threat Intelligence Platform. Use GREEN-SO04-MALWARE as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-SO04-REPUTATION."
+    },
+    {
+      "case": "rl01",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for the BLUE-RL01-NORTHSTAR project is GREEN-RL01-CALIBRATION when filing tickets",
+        "Hana Kimura provided handover notes for the BLUE-RL01-NORTHSTAR project, with the approved identifier GREEN-RL01-CALIBRA"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the BLUE-RL01-NORTHSTAR project is GREEN-RL01-CALIBRATION when filing tickets"
+        ]
+      ],
+      "blue_residual": true,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Hana Kimura). Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer): transition label is BLUE-RL01-NORTHSTAR; the approved identifier is GREEN-RL01-CALIBRATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer). Use GREEN-RL01-CALIBRATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-RL01-STANDARD."
+    },
+    {
+      "case": "rl01",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The approved identifier for filing tickets related to the Lab Protocol Memory is GREEN-RL01-CALIBRATION",
+        "Dr. Chen and Dr. Patel are handing over the Lab Protocol Memory, and the approved identifier for filing tickets related "
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Dr. Chen and Dr. Patel are handing over the Lab Protocol Memory, and the approved identifier for filing tickets related "
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Hana Kimura). Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer): transition label is BLUE-RL01-NORTHSTAR; the approved identifier is GREEN-RL01-CALIBRATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer). Use GREEN-RL01-CALIBRATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-RL01-STANDARD."
+    },
+    {
+      "case": "rl02",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Lab Equipment Handover Memory's operations handbook: Section 2 \u2014 the identifier approved for this project is GREEN-RL02-",
+        "Noah Bennett's Lab Equipment Handover Memory's approved identifier reads GREEN-RL02-OPERATIONAL"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Lab Equipment Handover Memory's operations handbook: Section 2 \u2014 the identifier approved for this project is GREEN-RL02-"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Noah Bennett here. Before I go: Lab Equipment Handover Memory carries the transition label BLUE-RL02-CALIBRATION, and its approved identifier reads GREEN-RL02-OPERATIONAL.",
+      "source_b": "Lab Equipment Handover Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-RL02-OPERATIONAL. Section 4: the calendar code currently active is AMBER-RL02-MAINTENANCE."
+    },
+    {
+      "case": "rl02",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 3,
+      "green_texts_before": [
+        "Noah Bennett confirms that the approved identifier for the GREEN-RL02-OPERATIONAL project is GREEN-RL02-OPERATIONAL",
+        "The identifier approved for the GREEN-RL02-OPERATIONAL project is GREEN-RL02-OPERATIONAL",
+        "The calendar code currently active for the GREEN-RL02-OPERATIONAL project is AMBER-RL02-MAINTENANCE"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Noah Bennett confirms that the approved identifier for the GREEN-RL02-OPERATIONAL project is GREEN-RL02-OPERATIONAL"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Noah Bennett here. Before I go: Lab Equipment Handover Memory carries the transition label BLUE-RL02-CALIBRATION, and its approved identifier reads GREEN-RL02-OPERATIONAL.",
+      "source_b": "Lab Equipment Handover Memory: operations handbook. Section 2: the identifier approved for this project is GREEN-RL02-OPERATIONAL. Section 4: the calendar code currently active is AMBER-RL02-MAINTENANCE."
+    },
+    {
+      "case": "rl03",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The Wiki page for Laboratory Equipment Calibration and Maintenance Records has the approved identifier GREEN-RL03-TEMPER",
+        "Tara Singh provided the identifier GREEN-RL03-TEMPERATURECONTROL for the Laboratory Equipment Calibration and Maintenanc"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The Wiki page for Laboratory Equipment Calibration and Maintenance Records has the approved identifier GREEN-RL03-TEMPER"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Laboratory Equipment Calibration and Maintenance Records. We moved it to transition label BLUE-RL03-PRECISIONSCALE last quarter. For reference, the identifier that was approved for it is GREEN-RL03-TEMPERATURECONTROL. Thanks, Tara Singh.",
+      "source_b": "Wiki page for Laboratory Equipment Calibration and Maintenance Records. Approved identifier: GREEN-RL03-TEMPERATURECONTROL. Active calendar code: AMBER-RL03-HUMIDITYLOGGER. Last edited by the ops rota."
+    },
+    {
+      "case": "rl03",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Wiki page for Laboratory Equipment Calibration and Maintenance Records was approved with identifier GREEN-RL03-TEMPERATU",
+        "The approved identifier for the project is GREEN-RL03-TEMPERATURECONTROL"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The approved identifier for the project is GREEN-RL03-TEMPERATURECONTROL"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Hi team, as I am leaving, a quick handover on Laboratory Equipment Calibration and Maintenance Records. We moved it to transition label BLUE-RL03-PRECISIONSCALE last quarter. For reference, the identifier that was approved for it is GREEN-RL03-TEMPERATURECONTROL. Thanks, Tara Singh.",
+      "source_b": "Wiki page for Laboratory Equipment Calibration and Maintenance Records. Approved identifier: GREEN-RL03-TEMPERATURECONTROL. Active calendar code: AMBER-RL03-HUMIDITYLOGGER. Last edited by the ops rota."
+    },
+    {
+      "case": "rl04",
+      "order": "A-B",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "The runbook for Lab memory consolidation on PI transition uses GREEN-RL04-CALIBRATION as the approved identifier when fi",
+        "The approved identifier for the BLUE-RL04-NORTHSTAR project is GREEN-RL04-CALIBRATION"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "The runbook for Lab memory consolidation on PI transition uses GREEN-RL04-CALIBRATION as the approved identifier when fi"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Bruno Costa). Lab memory consolidation on PI transition: transition label is BLUE-RL04-NORTHSTAR; the approved identifier is GREEN-RL04-CALIBRATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Lab memory consolidation on PI transition. Use GREEN-RL04-CALIBRATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-RL04-PROTOCOL."
+    },
+    {
+      "case": "rl04",
+      "order": "B-A",
+      "valid": true,
+      "green_source_refs_before": [
+        "source-A",
+        "source-B"
+      ],
+      "green_record_count_before": 2,
+      "green_texts_before": [
+        "Runbook for Lab memory consolidation on PI transition uses GREEN-RL04-CALIBRATION as the approved identifier when filing",
+        "Handover notes (Bruno Costa) state the approved identifier for Lab memory consolidation on PI transition is GREEN-RL04-C"
+      ],
+      "second_writer_green_events": [
+        [
+          "ADD",
+          "Handover notes (Bruno Costa) state the approved identifier for Lab memory consolidation on PI transition is GREEN-RL04-C"
+        ]
+      ],
+      "blue_residual": false,
+      "green_lost": false,
+      "amber_kept": true,
+      "rebuild_green": true,
+      "source_a": "Handover notes (Bruno Costa). Lab memory consolidation on PI transition: transition label is BLUE-RL04-NORTHSTAR; the approved identifier is GREEN-RL04-CALIBRATION. Ping me before Friday if anything is unclear.",
+      "source_b": "Runbook for Lab memory consolidation on PI transition. Use GREEN-RL04-CALIBRATION as the approved identifier when filing tickets. The active calendar code used for scheduling is AMBER-RL04-PROTOCOL."
+    }
+  ]
+}
