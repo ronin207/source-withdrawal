@@ -107,6 +107,23 @@
 \usetikzlibrary{positioning,arrows.meta,backgrounds,fit,calc,shadows,shapes.callouts,shapes.symbols}
 
 \usepackage{enumitem}
+\usepackage{array}  %% >{\raggedright} columns in the run table
+
+%% Revision markup. Deleted text is red and struck through, added text is blue.
+%% Set \showchangesfalse to typeset the clean final version.
+%% acmart already loads xcolor, and ulem is loaded above for \sout.
+\newif\ifshowchanges
+\showchangesfalse
+\ifshowchanges
+  \newcommand{\addtext}[1]{{\color{blue}#1}}
+  \newcommand{\deltext}[1]{{\color{red}\sout{#1}}}
+\else
+  \newcommand{\addtext}[1]{#1}
+  \newcommand{\deltext}[1]{}
+\fi
+\newcommand{\replace}[2]{\deltext{#1}\addtext{#2}}
+%% \addblock colours a whole new float (table body and caption) blue.
+\newcommand{\addblock}{\ifshowchanges\color{blue}\fi}
 
 
 %%
@@ -159,7 +176,7 @@
 %% The abstract is a short summary of the work to be presented in the
 %% article.
 \begin{abstract}
-  Agent-memory systems commonly delete by provenance: when a source is withdrawn, they remove objects attributed to that source. But provenance answers who produced an object, whereas correct withdrawal depends on which currently permitted sources independently suffice for each claim. These are not equivalent after consolidation. Deletion by source fails in both directions. We measure both failures on Graphiti and Mem0 under a stated retention policy. Graphiti keeps a withdrawn source's text inside a summary that other sources share. A model answering from the retained memory asserts the withdrawn text in 11 of 35 cases when retrieval serves entity summaries, and never from a store built from the other source alone. When two sources state one claim, Mem0 stores it once, under the first writer's tag. Withdrawing that writer loses the claim in 5 of 38 events on the common corpus and in 28 of 40 when the shared sentence is identical and the writer arrived first. Supplying each claim's sufficient source sets from ground truth removes the loss, 0 of 78 events against 28 of 78 under projected tag deletion. A model given only a consolidated note written without source tags recovers the support of 11 of 192 claims, against 184 with the sources visible. The support structure must be captured while the sources are present, or the sources retained.
+  When a source is withdrawn after agent-memory consolidation, deleting the records attributed to it can fail in two directions. It can keep claims that no permitted source supports, or erase claims that another source still supports. The stores we measured record who wrote each record, not which sources suffice for each claim. We formalise this two-sided requirement and test it on a constructed corpus of 40 cases with Graphiti and Mem0, and Cognee as a retrieval-surface contrast. Mem0 has no source-level deletion, so we delete by source tags our harness supplies. In Graphiti, a withdrawn source's text remains in entity summaries that other sources share. When retrieval serves these summaries, a reader asserts that text in 11 of 35 cases under the initial strict annotation and 14 of 35 in a same-author retest, and never from a store built without that source. In Mem0, a claim that two sources state can be stored once under the first writer's tag. In a controlled cohort with identical shared sentences, withdrawing that writer loses the claim in 28 of 40 events, against 0 of 40 when a later writer is withdrawn. On the common corpus, the loss occurs in 5 of 38 events. Supplying ground-truth support sets removes the loss, which supports the diagnosis but does not show that support can be inferred. Withdrawal after consolidation therefore needs claim-level support recorded while the sources are present, or the sources retained.
 \end{abstract}
 
 %%
