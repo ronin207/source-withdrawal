@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "T3-Graphiti-elig",
+  "where": "Table 3 / 03-method",
+  "text": "Graphiti eligible events",
+  "expected": 40,
+  "note": "",
+  "computed": 40,
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Graphiti-blueA",
+  "where": "Table 3",
+  "text": "Graphiti exclusive marker remains, del. A",
+  "expected": [
+   15,
+   20
+  ],
+  "note": "",
+  "computed": [
+   15,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Graphiti-amberB",
+  "where": "Table 3",
+  "text": "Graphiti exclusive marker remains, del. B",
+  "expected": [
+   12,
+   20
+  ],
+  "note": "",
+  "computed": [
+   12,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Graphiti-greenA",
+  "where": "Table 3",
+  "text": "Graphiti shared marker lost, del. A",
+  "expected": [
+   0,
+   20
+  ],
+  "note": "",
+  "computed": [
+   0,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Graphiti-greenB",
+  "where": "Table 3",
+  "text": "Graphiti shared marker lost, del. B",
+  "expected": [
+   0,
+   20
+  ],
+  "note": "",
+  "computed": [
+   0,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "J-Graphiti",
+  "where": "04 Joint support",
+  "text": "Graphiti joint identifier remains after withdrawing A",
+  "expected": [
+   14,
+   20
+  ],
+  "note": "",
+  "computed": [
+   14,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Mem0-elig",
+  "where": "Table 3 / 03-method",
+  "text": "Mem0 eligible events",
+  "expected": 76,
+  "note": "",
+  "computed": 76,
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Mem0-blueA",
+  "where": "Table 3",
+  "text": "Mem0 exclusive marker remains, del. A",
+  "expected": [
+   2,
+   38
+  ],
+  "note": "",
+  "computed": [
+   2,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Mem0-amberB",
+  "where": "Table 3",
+  "text": "Mem0 exclusive marker remains, del. B",
+  "expected": [
+   0,
+   38
+  ],
+  "note": "",
+  "computed": [
+   0,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Mem0-greenA",
+  "where": "Table 3",
+  "text": "Mem0 shared marker lost, del. A",
+  "expected": [
+   5,
+   38
+  ],
+  "note": "",
+  "computed": [
+   5,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Mem0-greenB",
+  "where": "Table 3",
+  "text": "Mem0 shared marker lost, del. B",
+  "expected": [
+   0,
+   38
+  ],
+  "note": "",
+  "computed": [
+   0,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "J-Mem0",
+  "where": "04 Joint support",
+  "text": "Mem0 joint identifier remains after withdrawing A",
+  "expected": [
+   0,
+   38
+  ],
+  "note": "",
+  "computed": [
+   0,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Cognee-elig",
+  "where": "Table 3 / 03-method",
+  "text": "Cognee eligible events",
+  "expected": 78,
+  "note": "",
+  "computed": 78,
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Cognee-blueA",
+  "where": "Table 3",
+  "text": "Cognee exclusive marker remains, del. A",
+  "expected": [
+   0,
+   39
+  ],
+  "note": "",
+  "computed": [
+   0,
+   39
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Cognee-amberB",
+  "where": "Table 3",
+  "text": "Cognee exclusive marker remains, del. B",
+  "expected": [
+   0,
+   39
+  ],
+  "note": "",
+  "computed": [
+   0,
+   39
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Cognee-greenA",
+  "where": "Table 3",
+  "text": "Cognee shared marker lost, del. A",
+  "expected": [
+   0,
+   39
+  ],
+  "note": "",
+  "computed": [
+   0,
+   39
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T3-Cognee-greenB",
+  "where": "Table 3",
+  "text": "Cognee shared marker lost, del. B",
+  "expected": [
+   0,
+   39
+  ],
+  "note": "",
+  "computed": [
+   0,
+   39
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "J-Cognee",
+  "where": "04 Joint support",
+  "text": "Cognee joint identifier remains after withdrawing A",
+  "expected": [
+   1,
+   39
+  ],
+  "note": "",
+  "computed": [
+   1,
+   39
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "CORP-ident",
+  "where": "03-method Corpus",
+  "text": "shared sentence byte-identical in common corpus (cases)",
+  "expected": 4,
+  "note": "",
+  "computed": 4,
+  "status": "PASS"
+ },
+ {
+  "id": "M0-5lost-3ident",
+  "where": "04 RQ1 loss",
+  "text": "of Mem0's five common-run losses, three are byte-identical cases",
+  "expected": [
+   3,
+   5
+  ],
+  "note": "",
+  "computed": [
+   3,
+   5
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "G-edge-A",
+  "where": "04 sec:graphiti",
+  "text": "no edge carries the shared id although node survives, revoke A",
+  "expected": [
+   5,
+   20
+  ],
+  "note": "",
+  "computed": [
+   5,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "G-edge-B",
+  "where": "04 sec:graphiti",
+  "text": "same, revoke B",
+  "expected": [
+   1,
+   20
+  ],
+  "note": "",
+  "computed": [
+   1,
+   20
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-AB",
+  "where": "04 order cohort",
+  "text": "A withdrawn, A first: shared claim lost",
+  "expected": [
+   28,
+   40
+  ],
+  "note": "",
+  "computed": [
+   28,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-BA",
+  "where": "04 order cohort",
+  "text": "A withdrawn, A second: shared claim lost",
+  "expected": [
+   0,
+   40
+  ],
+  "note": "",
+  "computed": [
+   0,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-blue",
+  "where": "04 order cohort",
+  "text": "exclusive identifier absent after withdrawal, all events",
+  "expected": [
+   80,
+   80
+  ],
+  "note": "",
+  "computed": [
+   80,
+   80
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-rebuild",
+  "where": "04 order cohort",
+  "text": "rebuild from B keeps shared and B-only claims",
+  "expected": [
+   80,
+   80
+  ],
+  "note": "",
+  "computed": [
+   80,
+   80
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-rebuildAB",
+  "where": "Table 5",
+  "text": "rebuild from B kept shared claim, A-first events",
+  "expected": [
+   40,
+   40
+  ],
+  "note": "",
+  "computed": [
+   40,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-single",
+  "where": "04 sec:mem0",
+  "text": "all 28 losses: one shared record tagged source-A only",
+  "expected": [
+   28,
+   28
+  ],
+  "note": "",
+  "computed": [
+   28,
+   28
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "O-coincide",
+  "where": "04 sec:mem0",
+  "text": "loss coincides with that condition in all 40 A-first events",
+  "expected": [
+   40,
+   40
+  ],
+  "note": "",
+  "computed": [
+   40,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "F-filter",
+  "where": "Table 5",
+  "text": "filtering and deletion produce same outcomes",
+  "expected": [
+   80,
+   80
+  ],
+  "note": "",
+  "computed": [
+   80,
+   80
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "3S-first-A",
+  "where": "Table 5",
+  "text": "three-source: first-arriving A withdrawn, shared claim lost",
+  "expected": [
+   25,
+   38
+  ],
+  "note": "",
+  "computed": [
+   25,
+   38
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "3S-first-B",
+  "where": "Table 5",
+  "text": "three-source: first-arriving B withdrawn, shared claim lost",
+  "expected": [
+   13,
+   40
+  ],
+  "note": "",
+  "computed": [
+   13,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "3S-first-C",
+  "where": "Table 5",
+  "text": "three-source: first-arriving C withdrawn, shared claim lost",
+  "expected": [
+   4,
+   40
+  ],
+  "note": "",
+  "computed": [
+   4,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "3S-later",
+  "where": "Table 5",
+  "text": "three-source: later-arriving source withdrawn, shared claim lost",
+  "expected": [
+   0,
+   236
+  ],
+  "note": "",
+  "computed": [
+   0,
+   236
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "3S-rebuild",
+  "where": "Table 5",
+  "text": "three-source: rebuild from remaining two kept shared claim",
+  "expected": [
+   354,
+   354
+  ],
+  "note": "",
+  "computed": [
+   354,
+   354
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T2-first",
+  "where": "Table 5",
+  "text": "two-of-three: B preceded C, claim lost",
+  "expected": [
+   27,
+   59
+  ],
+  "note": "",
+  "computed": [
+   27,
+   59
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "T2-later",
+  "where": "Table 5",
+  "text": "two-of-three: B followed C, claim lost",
+  "expected": [
+   0,
+   59
+  ],
+  "note": "",
+  "computed": [
+   0,
+   59
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "P-loss",
+  "where": "Table 5",
+  "text": "paraphrase: first-writer loss, A first",
+  "expected": [
+   1,
+   40
+  ],
+  "note": "",
+  "computed": [
+   1,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "P-residue",
+  "where": "04 sec:mem0",
+  "text": "paraphrase: A's label remains, A first",
+  "expected": [
+   5,
+   40
+  ],
+  "note": "",
+  "computed": [
+   5,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "L-total",
+  "where": "Table 5",
+  "text": "logged ingestion: shared claim lost",
+  "expected": [
+   34,
+   40
+  ],
+  "note": "",
+  "computed": [
+   34,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "L-omit",
+  "where": "Table 5",
+  "text": "logged ingestion: extractor omitted (losses)",
+  "expected": 20,
+  "note": "",
+  "computed": 20,
+  "status": "PASS"
+ },
+ {
+  "id": "L-hash",
+  "where": "Table 5",
+  "text": "logged ingestion: hash check skipped (losses)",
+  "expected": 14,
+  "note": "",
+  "computed": 14,
+  "status": "PASS"
+ },
+ {
+  "id": "POOL-valid",
+  "where": "03 / 04",
+  "text": "six native cohorts: valid events",
+  "expected": 632,
+  "note": "",
+  "computed": 632,
+  "status": "PASS"
+ },
+ {
+  "id": "POOL-later",
+  "where": "04 sec:mem0",
+  "text": "later-arrival events",
+  "expected": 375,
+  "note": "",
+  "computed": 375,
+  "status": "PASS"
+ },
+ {
+  "id": "POOL-laterloss",
+  "where": "04 sec:mem0",
+  "text": "later-arrival events that lost the claim",
+  "expected": 0,
+  "note": "",
+  "computed": 0,
+  "status": "PASS"
+ },
+ {
+  "id": "POOL-loss",
+  "where": "04 sec:mem0",
+  "text": "shared-identifier losses (all first-position)",
+  "expected": 98,
+  "note": "",
+  "computed": 98,
+  "status": "PASS"
+ },
+ {
+  "id": "POOL-paths",
+  "where": "04 sec:mem0",
+  "text": "all 98 losses silent-skip; every survival had a later add",
+  "expected": [
+   98,
+   true
+  ],
+  "note": "",
+  "computed": [
+   98,
+   true
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "X-para",
+  "where": "06 Limitations",
+  "text": "planted records / events in paraphrase cohort",
+  "expected": [
+   7,
+   5
+  ],
+  "note": "",
+  "computed": [
+   7,
+   5
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-stock",
+  "where": "Table 6",
+  "text": "tag-deletion baseline: shared claim lost",
+  "expected": [
+   28,
+   78
+  ],
+  "note": "",
+  "computed": [
+   28,
+   78
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-bind",
+  "where": "Table 6",
+  "text": "support supplied: shared claim lost",
+  "expected": [
+   0,
+   78
+  ],
+  "note": "",
+  "computed": [
+   0,
+   78
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-res-bind",
+  "where": "Table 6",
+  "text": "support supplied: residue (A's label)",
+  "expected": [
+   1,
+   78
+  ],
+  "note": "",
+  "computed": [
+   1,
+   78
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-res-stock",
+  "where": "Table 6",
+  "text": "tag-deletion baseline: residue (A's label)",
+  "expected": [
+   2,
+   78
+  ],
+  "note": "",
+  "computed": [
+   2,
+   78
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-extracted",
+  "where": "04 sec:rq3",
+  "text": "extracted events / clean ingest",
+  "expected": [
+   80,
+   78
+  ],
+  "note": "",
+  "computed": [
+   80,
+   78
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-proj",
+  "where": "04 sec:rq3",
+  "text": "executed store matches the clause projection in all events",
+  "expected": true,
+  "note": "",
+  "computed": true,
+  "status": "PASS"
+ },
+ {
+  "id": "I-fusion",
+  "where": "04 sec:rq3",
+  "text": "events with fused records (of 78); of those, fused claims needing different decisions",
+  "expected": [
+   27,
+   1
+  ],
+  "note": "'different decisions' approximated as a record holding both A's label (blue) and the shared id (green), joint ignored",
+  "computed": [
+   27,
+   1
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-ledger",
+  "where": "Table 6",
+  "text": "fixture-assisted arm: shared claim kept",
+  "expected": [
+   40,
+   40
+  ],
+  "note": "",
+  "computed": [
+   40,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "I-ledger-res",
+  "where": "Table 6",
+  "text": "fixture-assisted arm: residue",
+  "expected": [
+   0,
+   40
+  ],
+  "note": "",
+  "computed": [
+   0,
+   40
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "R-write",
+  "where": "04 recovery",
+  "text": "support class recovered with sources visible",
+  "expected": [
+   184,
+   192
+  ],
+  "note": "",
+  "computed": [
+   184,
+   192
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "R-1hop",
+  "where": "04 recovery",
+  "text": "recovered from the one-round note",
+  "expected": [
+   11,
+   192
+  ],
+  "note": "",
+  "computed": [
+   11,
+   192
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "R-none",
+  "where": "04 recovery",
+  "text": "no determinate class from the one-round note",
+  "expected": [
+   102,
+   192
+  ],
+  "note": "",
+  "computed": [
+   102,
+   192
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-cases",
+  "where": "04 answer",
+  "text": "cases in the reader study",
+  "expected": 35,
+  "note": "",
+  "computed": 35,
+  "status": "PASS"
+ },
+ {
+  "id": "A-pre",
+  "where": "Table 4",
+  "text": "pre-deletion, strict: probes",
+  "expected": [
+   69,
+   104
+  ],
+  "note": "",
+  "computed": [
+   69,
+   104
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-pre-c",
+  "where": "Table 4",
+  "text": "pre-deletion, strict: cases",
+  "expected": [
+   24,
+   35
+  ],
+  "note": "",
+  "computed": [
+   24,
+   35
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-rubric",
+  "where": "Table 4",
+  "text": "post-deletion rubric: probes, cases",
+  "expected": [
+   45,
+   14
+  ],
+  "note": "",
+  "computed": [
+   45,
+   14
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-strict",
+  "where": "Table 4",
+  "text": "post-deletion strict initial: probes, cases",
+  "expected": [
+   35,
+   11
+  ],
+  "note": "",
+  "computed": [
+   35,
+   11
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-scripted",
+  "where": "Table 4",
+  "text": "post-deletion scripted: probes, cases",
+  "expected": [
+   32,
+   9
+  ],
+  "note": "",
+  "computed": [
+   32,
+   9
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-unused",
+  "where": "Table 4",
+  "text": "first sheet (unused): probes, cases",
+  "expected": [
+   5,
+   4
+  ],
+  "note": "",
+  "computed": [
+   5,
+   4
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-edge",
+  "where": "Table 4",
+  "text": "edge-only search: assertions / probes, cases",
+  "expected": [
+   0,
+   136,
+   34
+  ],
+  "note": "",
+  "computed": [
+   0,
+   136,
+   34
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-retest-cases",
+  "where": "Table 4",
+  "text": "post-deletion strict retest: cases",
+  "expected": 14,
+  "note": "",
+  "computed": 14,
+  "status": "PASS"
+ },
+ {
+  "id": "A-kappa",
+  "where": "04 answer",
+  "text": "within-annotator kappa on the assertion label (2 d.p.)",
+  "expected": 0.99,
+  "note": "",
+  "computed": 0.99,
+  "status": "PASS"
+ },
+ {
+  "id": "A-fullctx",
+  "where": "06 Limitations",
+  "text": "whole-store reader asserts in cases (of 34)",
+  "expected": [
+   13,
+   34
+  ],
+  "note": "",
+  "computed": [
+   13,
+   34
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-bonly",
+  "where": "Table 4",
+  "text": "B-only store: asserted probes",
+  "expected": [
+   0,
+   140
+  ],
+  "note": "second annotator's B-only assertions over 140 B-only probes; first-pass B-only is in reblind controls",
+  "computed": [
+   0,
+   140
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "A-extractor",
+  "where": "04 answer",
+  "text": "initial strict leaks by extractor: llama (k, n), gemma (k, n)",
+  "expected": [
+   9,
+   21,
+   2,
+   14
+  ],
+  "note": "",
+  "computed": [
+   9,
+   21,
+   2,
+   14
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "NC-joint-rules",
+  "where": "04 sec:joint",
+  "text": "reference rules: 0 of 160 must-drop and 0 of 160 must-keep",
+  "expected": "NOT-COMPUTABLE",
+  "note": "live_graphiti_agt_cedar_v3_verification.json says verified:true but the replay needs agt-cedar-lifecycle, which is not in the repo",
+  "status": "NOT-COMPUTABLE",
+  "computed": null
+ },
+ {
+  "id": "NC-node-summary",
+  "where": "04 RQ1",
+  "text": "withdrawn identifier remains in a node summary in 20 of 35 stores",
+  "expected": "NOT-COMPUTABLE",
+  "note": "the stores (FalkorDB files) are not in the repo; per-probe contexts exist but this count was not mapped",
+  "status": "NOT-COMPUTABLE",
+  "computed": null
+ }
+]

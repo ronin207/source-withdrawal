@@ -1,0 +1,47 @@
+# Repo-wide ignores. Complements acm-sac/.gitignore (LaTeX build output) and src/.gitignore.
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets and local credentials: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials*.json
+
+# Claude Code local-only files (CLAUDE.md and src/prep/HANDOFF.md are meant to be committed)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+envs/
+vendor/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Experiment working state (Qdrant, FalkorDB, history DBs) and run logs.
+# Run logs contain a username and hostname and must stay out of the anonymised artifact.
+state/
+src/prep/logs/
+
+# Throwaway outputs of smoke tests (real sweep results ARE meant to be committed)
+src/mem0-cohorts/results/sweep/smoke-*
+src/mem0-cohorts/results/sweep/summary-smoke*
+
+# Local scratch
+scratch/
+tmp/
+*.tmp

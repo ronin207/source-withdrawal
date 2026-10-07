@@ -4,3 +4,5 @@ envs/
 vendor/
 .venv/
 .DS_Store
+state/
+prep/logs/
