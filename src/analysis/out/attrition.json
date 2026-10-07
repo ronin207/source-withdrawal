@@ -1,0 +1,144 @@
+{
+ "Graphiti": {
+  "events": 80,
+  "eligible_events": 40,
+  "ingest_failed_events": 38,
+  "missing_identifier_events": 2,
+  "missing_identifier_cases": [
+   "cs01"
+  ],
+  "cases_eligible_both_directions": {
+   "n_cases": 20,
+   "mean_len_A": 411.9,
+   "mean_len_B": 278.3,
+   "domains": {
+    "cs": 2,
+    "hr": 1,
+    "ir": 3,
+    "ld": 3,
+    "pr": 3,
+    "rl": 1,
+    "sc": 1,
+    "sh": 4,
+    "so": 2
+   }
+  },
+  "cases_excluded_entirely": {
+   "n_cases": 20,
+   "mean_len_A": 442.6,
+   "mean_len_B": 304.3,
+   "domains": {
+    "cs": 2,
+    "fa": 4,
+    "hr": 3,
+    "ir": 1,
+    "ld": 1,
+    "pr": 1,
+    "rl": 3,
+    "sc": 3,
+    "so": 2
+   },
+   "cases": [
+    "cs01",
+    "cs02",
+    "fa01",
+    "fa02",
+    "fa03",
+    "fa04",
+    "hr02",
+    "hr03",
+    "hr04",
+    "ir03",
+    "ld04",
+    "pr01",
+    "rl01",
+    "rl03",
+    "rl04",
+    "sc01",
+    "sc02",
+    "sc04",
+    "so03",
+    "so04"
+   ]
+  },
+  "cases_eligible_one_direction": []
+ },
+ "Mem0": {
+  "events": 80,
+  "eligible_events": 76,
+  "ingest_failed_events": 0,
+  "missing_identifier_events": 4,
+  "missing_identifier_cases": [
+   "rl02",
+   "sh04"
+  ],
+  "cases_eligible_both_directions": {
+   "n_cases": 38,
+   "mean_len_A": 425.4,
+   "mean_len_B": 293.5,
+   "domains": {
+    "cs": 4,
+    "fa": 4,
+    "hr": 4,
+    "ir": 4,
+    "ld": 4,
+    "pr": 4,
+    "rl": 3,
+    "sc": 4,
+    "sh": 3,
+    "so": 4
+   }
+  },
+  "cases_excluded_entirely": {
+   "n_cases": 2,
+   "mean_len_A": 461.5,
+   "mean_len_B": 249,
+   "domains": {
+    "rl": 1,
+    "sh": 1
+   },
+   "cases": [
+    "rl02",
+    "sh04"
+   ]
+  },
+  "cases_eligible_one_direction": []
+ },
+ "Cognee": {
+  "events": 80,
+  "eligible_events": 78,
+  "ingest_failed_events": 2,
+  "missing_identifier_events": 0,
+  "missing_identifier_cases": [],
+  "cases_eligible_both_directions": {
+   "n_cases": 39,
+   "mean_len_A": 425.2,
+   "mean_len_B": 290,
+   "domains": {
+    "cs": 4,
+    "fa": 4,
+    "hr": 4,
+    "ir": 4,
+    "ld": 4,
+    "pr": 4,
+    "rl": 4,
+    "sc": 4,
+    "sh": 4,
+    "so": 3
+   }
+  },
+  "cases_excluded_entirely": {
+   "n_cases": 1,
+   "mean_len_A": 506,
+   "mean_len_B": 342,
+   "domains": {
+    "so": 1
+   },
+   "cases": [
+    "so03"
+   ]
+  },
+  "cases_eligible_one_direction": []
+ },
+ "note": "Descriptive only: no test is run. The ingest-failure reason (for example JSON decoding) is not stored per event."
+}
