@@ -1,0 +1,69 @@
+\section{Problem Statement}
+\label{sec:problem}
+We formalise source-authorisation withdrawal after memory consolidation. 
+
+\subsection{System and Authorisation Model}
+\label{sec:system-model}
+We consider an application that constructs memory from a set of distinguishable information sources $S$. A resulting memory object may therefore contain information derived from multiple sources and need not correspond one-to-one with any source.
+
+A trusted lifecycle authority determines which sources the application may currently use. Let $L \subseteq S$ denote this authorised set. A trusted application operator ingests authorised sources, maintains the memory state, and invokes the available maintenance operations when $L$ changes. A reader subsequently consumes information exposed by the memory system.
+
+We study a withdrawal transition from $L_0$ to $L_1 = L_0 \setminus \{A\}$, where a previously authorised source $A$ is removed.
+
+Withdrawal changes which sources the application may use; it does not imply that propositions obtained from the withdrawn source have become false.
+
+The policy considered here applies to applications in which continued use of a claim requires a justification composed only of currently authorised sources. This is one application policy rather than a universal memory requirement. Other applications may grant a derived artifact independent authorisation and permit its continued use after authorisation to an originating source is withdrawn.
+
+\paragraph{Trust assumptions.}
+The operator and the store are trusted. The operator receives the correct authorisation state and invokes the intended maintenance procedure, and the store executes that procedure as implemented. The reader is the party from whom content with no authorised justification must be withheld. It uses whatever the store serves it. We probe it cooperatively, so a measured leak rate lower-bounds what an adversarial reader with the same state and interface could extract. No party attacks the system. We do not consider a malicious operator or memory host, forged authorisation state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorisation transitions.
+
+\subsection{Claim-Support and Retention Semantics}
+\label{sec:retention}
+Authorisation applies to sources in $L$; retention is evaluated at the level of claims. A claim is an assertion that a proposition holds. It is distinct from both a storage record and a conditional rule. In particular, the presence of a rule of the form ``if $P$ and $Q$, then $c$'' does not by itself establish the claim $c$.
+
+For a claim $c$, let $\mathcal{J}(c)$ denote the family of source sets that are each sufficient to justify $c$ under the application's semantics. The store's record of which source wrote a memory object is its \emph{attribution}; $\mathcal{J}(c)$ is the claim's \emph{support}.
+
+Three cases recur in this paper. A claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$. A claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$. A claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
+
+Given the currently authorised source set $L$, the retention policy is
+\begin{equation}
+\operatorname{keep}(c,L)=1
+\quad\Longleftrightarrow\quad
+\exists J \in \mathcal{J}(c) \text{ such that } J \subseteq L.
+\label{eq:retention}
+\end{equation}
+
+Authorisation and support are separate predicates: $A \in L$ states that source $A$ may be used, not that $A$ suffices to justify $c$.
+
+We adopt this predicate from the assumption-based truth maintenance system of de Kleer~\cite{deKleer1986}, with sources in place of assumptions. The minimal elements of $\mathcal{J}(c)$ form the label of $c$, and $\operatorname{keep}$ evaluates it as a positive Boolean provenance expression over $L$~\cite{green2007}. 
+
+We restrict the formulation to positive, monotone support; negation, overrides and declassification require a richer model.
+
+The retention decision needs more than attribution. Take two ingestion histories for one claim $c$. In $H_1$ sources $A$ and $B$ both state $c$; in $H_2$ only $A$ states $c$. A store that keeps one record per claim and tags it with its writer reaches the same state under both when $A$ arrives first: one record of $c$, tagged $A$. Assume each source that states $c$ is by itself sufficient for $c$. Eq.~\ref{eq:retention} then decides the two histories differently when $A$ is withdrawn: under $H_1$, $\mathcal{J}(c)=\{\{A\},\{B\}\}$ and $\operatorname{keep}(c,\{B\})=1$; under $H_2$, $\mathcal{J}(c)=\{\{A\}\}$ and $\operatorname{keep}(c,\{B\})=0$. What separates the histories is whether $\{B\}\in\mathcal{J}(c)$, and attribution does not record it (Proposition~\ref{prop:boundary}). A store avoids both errors only if its state after consolidation still separates $H_1$ from $H_2$. It can retain the sources, so that the procedure re-derives $\mathcal{J}(c)$ from the sources in $L_1$. Or it can record, for each claim, enough of $\mathcal{J}(c)$ to decide Eq.~\ref{eq:retention} for every $L \subseteq L_0$, which for a single withdrawal is whether the withdrawn source is necessary to $c$. A source $A$ is necessary to $c$ under $L_0$ when $\operatorname{keep}(c,L_0)=1$ and every $J\in\mathcal{J}(c)$ with $J\subseteq L_0$ contains $A$. In every measured case each justification is a single source. $\mathcal{J}(c)$ is then the set of sources that state $c$, and the measurement tests whether the store records all of them or only one.
+
+\begin{proposition}[decision sufficiency]
+\label{prop:boundary}
+Let $\sigma(H)$ be everything a maintenance procedure reads after consolidating history $H$: the store, and any retained sources or logs; and let $\operatorname{keep}_H$ be Eq.~\ref{eq:retention} with $\mathcal{J}(c)$ as history $H$ fixes it. If $\sigma(H_1)=\sigma(H_2)$ and $\operatorname{keep}_{H_1}(c,L_0\setminus\{A\})\neq\operatorname{keep}_{H_2}(c,L_0\setminus\{A\})$, then no procedure whose input is $\sigma$ makes the withdrawal correct on both histories.
+\end{proposition}
+\begin{proof}
+The procedure's input is identical on the two histories, so its output is identical, and the required outputs differ.
+\end{proof}
+The proposition is not new. It explains why the failures of Section~\ref{sec:evaluation} are structural, and that section tests the criterion store by store.
+
+Decision sufficiency is a necessary condition only. A procedure can read a $\sigma$ that determines $\operatorname{keep}$ and still decide wrongly, when it acts on part of $\sigma$ and not the part that separates the histories. Call a procedure \emph{maintenance-correct} when it uses the distinctions its state records. Graphiti is the witness: its edge records every episode that stated the relation, so $\sigma$ holds $B$, yet \texttt{remove\_episode} deletes the edge whenever the withdrawn episode heads that list, reading the first writer and not the set (Section~\ref{sec:graphiti}).
+
+\begin{proposition}[realizability]
+\label{prop:carrier}
+Let a carrier $r$ be the unit a maintenance procedure keeps or deletes atomically, and let $r$ hold claims $c_1$ and $c_2$ with $\operatorname{keep}(c_1,L)=0$ and $\operatorname{keep}(c_2,L)=1$. If no other carrier available at the evaluated surface establishes $c_2$ and the procedure cannot rewrite or regenerate $r$, then no atomic decision on $r$ satisfies Eq.~\ref{eq:retention}.
+\end{proposition}
+\begin{proof}
+Keeping $r$ retains $c_1$ with $\operatorname{keep}(c_1,L)=0$; deleting $r$ removes $c_2$, which no other carrier establishes, with $\operatorname{keep}(c_2,L)=1$.
+\end{proof}
+Complete support metadata is therefore also a necessary condition only. Correct withdrawal needs a carrier no coarser than the claims whose decisions differ, or a transformation of $r$. Section~\ref{sec:rq3} meets the premise in one fused Mem0 record; Graphiti's shared summary is the weaker case, where another carrier holds $c_2$ and the procedure keeps the summary unchanged (Section~\ref{sec:graphiti}).
+
+\subsection{Observation and Failure Model}
+\label{sec:observation}
+We distinguish four surfaces of increasing strength: \emph{stored} (content remains in memory state), \emph{retrieved} (an interface exposes it to a reader), \emph{asserted} (the reader asserts the proposition, the answer surface of Section~\ref{sec:intro}), and \emph{action} (the proposition affects an external action). The surfaces nest. We count an assertion only when the exposed content contains it, and we read the asserted surface against a store built without the withdrawn source. Absence at the stored surface is therefore absence at every later one. A surviving identifier, relation, reference, or conditional rule is not by itself an assertion, because a consolidated object may hold both assertive and non-assertive material.
+
+
+For a claim $c$ present before withdrawal we distinguish two error directions relative to Eq.~\ref{eq:retention}. \emph{Unsupported retention}: $\operatorname{keep}(c,L)=0$ but $c$ remains available; \emph{residue} is the weaker form, at the storage surface, and \emph{leak} the stronger form, established as an assertion. \emph{Supported-claim loss}, or \emph{over-redaction}: $\operatorname{keep}(c,L)=1$ but a claim present before withdrawal is absent afterward; requiring prior presence separates retention failure from failed ingestion. We report the two separately, each with the surface on which it is established (Table~\ref{tab:implementations}). The two errors harm different parties. Unsupported retention harms the withdrawn source's owner. Over-redaction harms the application and the remaining sources, whose permitted information is withheld; under the policy it is a failure, not a utility cost.

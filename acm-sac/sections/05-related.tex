@@ -1,0 +1,46 @@
+\section{Related Work}
+\label{sec:related}
+Prior work bears on the measurement from four directions, developed in the subsections below; Table~\ref{tab:positioning} positions the study against the agent-memory work.
+
+\subsection{Provenance and truth maintenance}
+\label{sec:rw-provenance-and-truth-maintenance}
+The retention predicate of Section~\ref{sec:retention} is the assumption-based truth-maintenance label~\cite{deKleer1986} with sources as assumptions. It reads as a positive Boolean provenance expression~\cite{green2007} over the minimal witnesses of why-provenance~\cite{buneman2001why}; we take the representation, not the derivation from a query. For singleton clauses it is a reference count over sources, as in the counting algorithm of incremental view maintenance~\cite{gupta1993maintaining}. Source-tag deletion is the over-deletion step of delete-and-rederive without the rederivation, and the rebuild control of Section~\ref{sec:mem0} is the full recomputation that both avoid. Provenance standards record derivation, not which subsets suffice~\cite{provdm2013}; attribution is PROV's lineage and support is why-provenance, and consolidation applies the map from the second to the first, forgetting which subsets suffice~\cite{green2007}. The Copilot rule of Section~\ref{sec:intro}~\cite{ms2026copilotmemory} is a count over chats. At singleton support that count is the set of writers, which attribution loses after deduplication (Section~\ref{sec:retention}). The intervention of Section~\ref{sec:rq3} applies the predicate to one transition over one product's API, without nogoods or re-grant.
+
+\subsection{Authorisation and repair in agent memory}
+\label{sec:rw-authorisation-and-repair-in-agent-memory}
+Collaborative Memory serves a fragment only when every source in its provenance set is permitted~\cite{rezazadeh2025collaborative}: one conjunctive clause per fragment, joint support without alternative, and the design that frames our problem. AuthMem-Bench measures authority collapse at the consolidation boundary, before any withdrawal~\cite{zhan2026authmem}. MemoRepair defines cascade withdrawal and audits six systems, Mem0 and Graphiti among them, for leak and stale use~\cite{zhao2026memorepair}. On ToolBench deletion, invalidated content stays servable in 74.6 percent of Mem0 and 69.8 percent of Zep/Graphiti probes (Table~2 there). The audit has no support-controlled corpus, no control store, and no measure of supported loss. Its withdrawal invalidates content; ours withdraws authorisation for content that stays true (Section~\ref{sec:system-model}). Our leak result therefore differs from it in surface, control, corpus and predicate, not in existence. RECON scores reasoning over a provenance DAG of events, evidence and conclusions, asking which survive invalidation through independent support, on Mem0, Mem0-Graph, Supermemory and Hindsight~\cite{arya2026recon}, but executes no withdrawal on the store. Revoked but Still Authoritative measures soft revocation on Graphiti, Zep, Mem0, LangMem and Cognee~\cite{shen2026revoked}. It asks whether a fact marked invalid is still returned at retrieval and acted on, and finds that no system enforces the mark by default. Its event is the supersession of a fact, and it measures the retention direction. Ours is the withdrawal of a source whose claims stay true, measured in both directions. Governed Persistent Memory states five clauses for a governed view~\cite{xu2026governed}. It is a design contract: it does not measure either direction on a shipped store, and it does not ask whether a claim that another admitted source supports survives a source's deletion. Dependency-Guided Rollback preserves independently supported candidates during fault rollback~\cite{yu2026rollback}.
+
+\begin{table}[!htb]
+  \centering
+  \providecommand{\ocirc}{\tikz[baseline=-0.55ex]\draw[line width=0.5pt] (0,0) circle (0.55ex);}
+  \providecommand{\dcirc}{\tikz[baseline=-0.55ex]{\draw[line width=0.5pt] (0,0) circle (0.55ex); \draw[line width=0.5pt] (0,0) circle (0.25ex);}}
+  \providecommand{\tri}{$\triangle$}
+  \providecommand{\cross}{$\times$}
+  \caption{Prior work relative to the empirical question. A mark records whether the work addresses the column's property, by its model or by its measurement: \protect\ocirc\ addresses it; \protect\tri\ addresses it in a restricted form or setting, named below; \protect\cross\ does not. A mark never records whether a failure occurred.}
+  \label{tab:positioning}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  %% Marks: \dcirc primary focus or fully addressed; \ocirc addressed; \tri partial; \cross not addressed.
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    Work & Multi-src. & Withdr. & Altern. & Joint & Residue & Over-red. \\
+    \midrule
+    Collaborative Memory & \tri & \ocirc & \cross & \ocirc & \cross & \cross \\
+    AuthMem-Bench & \ocirc & \cross & \cross & \cross & \cross & \cross \\
+    MemoRepair & \ocirc & \ocirc & \tri & \ocirc & \ocirc & \tri \\
+    Revoked but Still Auth. & \cross & \tri & \cross & \cross & \ocirc & \cross \\
+    Dependency-Guided Rollback & \tri & \tri & \ocirc & \cross & \tri & \tri \\
+    \textbf{This study}$^{\dagger}$ & \ocirc & \ocirc & \ocirc & \tri & \ocirc & \ocirc \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Partial marks: Collaborative Memory evaluates revocation as access-matrix adherence, not residue or loss; MemoRepair repairs rather than states a retention rule, and its model preserves derived content whose retained support suffices; Revoked but Still Authoritative revokes a fact by supersession, not a source; Dependency-Guided Rollback acts on faults over memory dependencies, not source authorisation; this study specifies joint support without measuring it. $^{\dagger}$This study's surfaces: leak on Graphiti (asserted); residue on Mem0 (record, paraphrase); over-redaction on Mem0 (record); Graphiti drops a shared edge while the claim survives; Cognee neither (Section~\ref{sec:rq1}).
+
+\subsection{Deletion semantics in deployed systems}
+\label{sec:rw-deletion-semantics-in-deployed-systems}
+Deployed systems document the alternative half of the predicate at element level. Zep deletes an edge only if no other episode is associated with it~\cite{zep2026deleting}; graphiti-core, the library Zep is built on~\cite{rasmussen2025zep}, deletes an entity only when a single episode mentions it (\texttt{remove\_episode}, Section~\ref{sec:graphiti}), a cleanup a reported case shows failing~\cite{graphitiissue1083}. Cognee's \texttt{delete\_data} removes the item's nodes and edges, and a reported cache path still asserts deleted data~\cite{cogneeissue4030}. Mem0~\cite{chhikara2025mem0} has no source-level rule; its deduplication drops the second writer's add before any count exists (Section~\ref{sec:mem0}), which an independent static review located without executing~\cite{mem0issue7002}. The intervention moves the reference count from carrier to claim, storing and pruning joint clauses without interpreting them.
+
+\subsection{\texorpdfstring{Machine unlearning and memory poisoning}{Machine unlearning and memory poisoning}}
+\label{sec:rw-machine-unlearning-and-memory-poisoning}
+Exact unlearning retrains from the retained data~\cite{bourtoule2021unlearning}; a rebuild from the surviving sources is the same procedure at the store level. Forgetting Without Restarting formalises execution-state unlearning by provenance-guided selective replay~\cite{yao2026forgetting}. Its objective is counterfactual runtime equivalence for a target; ours is claim eligibility under Eq.~\ref{eq:retention}. A claim that $B$ states outside the target survives under both, so the objectives differ but do not conflict. Thudi et al.\ show that unlearning cannot be audited from the final model~\cite{thudi2022auditable}. A consolidated store that does not distinguish one-source from two-source histories has the same property: as they prescribe, it is auditable only from a write-time record. The recovery check of Section~\ref{sec:mem0} illustrates this with a note written without source tags (11 of 192). Memory provenance laundering is the inverse~\cite{xu2026laundering}: consolidation rewrites an untrusted observation as user history, and a firewall enforces source-authority non-amplification. Our writer is trusted, and our concern is that support is not lost. Memory-poisoning attacks assume an untrusted contributor, writing directly~\cite{chen2024agentpoison} or through queries~\cite{dong2025minja}, which Section~\ref{sec:system-model} excludes.

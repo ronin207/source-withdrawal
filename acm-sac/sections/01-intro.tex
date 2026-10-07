@@ -1,0 +1,23 @@
+\section{Introduction}
+\label{sec:intro}
+Agent memory systems extract, merge and summarise information from many sources into one persistent store, and an agent later answers from that store. Permission to use a source can be withdrawn after its content has been merged: a contributor revokes consent, a contract ends, a document is recalled. One deployed product already counts every contributor before deleting. Microsoft's Copilot deletes a chat-history detail only when every chat that shared or referenced it is deleted; a saved memory survives the deletion of its chat~\cite{ms2026copilotmemory}. The memory systems we study offer one operation for this, deleting records, and withdrawal applies it to the records attributed to the source.
+
+% Show a scenario that represents the incident handover and runbook example
+Deletion acts on which source wrote a memory object. Withdrawal needs which sources suffice for a claim. Consider an incident handover $A$ and a runbook $B$ for one service: only $A$ states a private investigation label, and both state the service identifier. When $A$ is withdrawn, the label must go and the identifier must remain through $B$. Deleting everything $A$ wrote loses the identifier; keeping everything shared keeps the label; the first withholds what the policy permits, the second serves what it forbids. We call the record of which source wrote a memory object its attribution and the record of which source sets each suffice for it its support; the consolidating stores we measure keep the first and not the second in their shared summaries and deduplicated records. A correct withdrawal makes neither error. To do so, the state after consolidation must still tell, for each claim, whether the withdrawn source was necessary to it. Either the sources or enough of each claim's support must therefore be retained (Section~\ref{sec:retention}).
+
+Prior work measures one direction or checks one rule: leak and stale use after withdrawal~\cite{zhao2026memorepair}, authority loss before any withdrawal~\cite{zhan2026authmem}, a conjunctive visibility rule~\cite{rezazadeh2025collaborative}, and a documented deletion boundary~\cite{zep2026deleting}. The retention predicate these questions need is the label of an assumption-based truth maintenance system~\cite{deKleer1986}. No study executes source withdrawal on shipped consolidation and measures both directions against a stated policy.
+
+The policy is that a claim remains usable exactly when at least one sufficient set of currently authorised sources remains (Section~\ref{sec:problem}). The policy admits alternative and joint support; this empirical study tests its singleton and alternative fragment, and joint support is specified and not measured (Section~\ref{sec:retention}). We build a corpus of 40 cases in which every claim's sufficient source sets are fixed by construction. We run both withdrawal directions on three open-source memory systems: Graphiti and Mem0, with Cognee as a contrast. The operator is trusted and no party attacks. Controls cover ingestion order, filtering against deletion, and reconstruction. An event is one withdrawal on one case; each Graphiti case is probed four times at the answer surface for the leak direction. We then ask three questions.
+\begin{enumerate}[label=\textbf{RQ\arabic*.},leftmargin=*,nosep]
+ \item When withdrawal is implemented by the available deletion operation, which unsupported claims remain and which supported claims are lost?
+ \item Which consolidation, attribution and maintenance choices produce those outcomes?
+ \item Is the supported loss attributional, so that recording every sufficient source set at ingest and pruning it at withdrawal removes the loss, and what remains when one record fuses claims with different support?
+\end{enumerate}
+
+We make the following contributions:
+\begin{enumerate}
+ \item a two-sided measurement of source withdrawal under a stated retention policy on shipped consolidation, with the answer-surface result and its controls;
+ \item a diagnosis of each direction to a code path, with ingestion-order and reconstruction controls over 632 withdrawal events in six Mem0 cohorts (Section~\ref{sec:method-controls}), a filtering control on 80 further events, and a recovery check on consolidated notes;
+ \item an intervention over Mem0's public API that, with the support sets supplied from ground truth, confirms the loss is attributional; it is a test of the diagnosis, not a repair.
+\end{enumerate}
+

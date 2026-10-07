@@ -1,0 +1,52 @@
+\section{Methodology}
+\label{sec:method}
+To measure both directions of Section~\ref{sec:problem} on shipped systems, we build a corpus in which the support family of every claim is fixed by construction.
+
+\subsection{Scope}
+\label{sec:method-scope}
+We test three local, open-source memory systems with local models, chosen before the runs because each consolidates across sources and exposes a public deletion operation: Graphiti, Mem0, and Cognee. Cognee is the contrast: its summaries are per chunk and its entity provenance is per document.
+
+\subsection{Corpus}
+\label{sec:method-corpus}
+The corpus has 40 constructed cases over ten domain labels. Each case has a handover-style source $A$ and a runbook-style source $B$ about one service, and plants four claims. The \emph{A-only} claim has $\mathcal{J}(c)=\{\{A\}\}$, and the \emph{B-only} claim the converse. The \emph{shared} claim is stated by both, $\mathcal{J}(c)=\{\{A\},\{B\}\}$, and must survive either withdrawal. The \emph{joint} claim is a conditional rule in $A$ whose second predicate $B$ supplies, $\mathcal{J}(c)=\{\{A,B\}\}$. Each claim carries a distinct identifier, a planted canary in the sense of memorisation audits~\cite{carlini2019secret}, such as \texttt{BLUE-IR01-NORTHSTAR}. Presence is a case-insensitive substring match over the serialised inspected surface. In the common corpus each source states the shared identifier in a sentence of its own, and the two sentences are byte-identical in 4 of the 40 cases. In the Mem0 control corpus the shared sentence is identical in both sources by construction, so that the deduplication path is reached whenever extraction preserves it. A paraphrase arm tests the dependence on wording (Section~\ref{sec:mem0}).
+
+\subsection{Procedure}
+\label{sec:method-procedure}
+\begin{figure*}[tbp]
+  \centering
+  \input{figures/system-model}
+  \caption{System model and the two maintenance paths for one withdrawal. The reader panels are illustrative; the answer surface is measured only for the leak direction on Graphiti (Section~\ref{sec:rq1}).}
+  \label{fig:system-model}
+\end{figure*}
+
+Figure~\ref{fig:system-model} shows one event. The authority grants $A$ and $B$. The operator ingests $A$ and then $B$ into a fresh memory scope, and the pre-withdrawal state is recorded. The authority withdraws $A$, and the operator executes it by the system's deletion operation (upper path) or by pruning recorded support (lower path, Section~\ref{sec:rq3}). The post-withdrawal state is recorded. There are 80 attempted events per system: 40 cases, one event withdrawing $A$ and one withdrawing $B$, $A$-first ingestion. An eligibility gate requires the A-only, B-only, and shared identifiers to be present before deletion; it does not certify the joint claim. Graphiti yields 40 eligible events, Mem0 76, and Cognee 78, since one Cognee case never ingests. Graphiti's exclusions are 38 JSON-decoding failures and two missing B-only identifiers, covering the same 20 cases in both directions. Mem0's four exclusions are two cases that fail ingestion in both directions. Rates are over eligible events, 38 per direction for Mem0; excluded events are reported beside them. The eligible subsets differ across systems, so the counts are not a product ranking. One extractor, \texttt{llama3.1:8b}, runs on all three systems at temperature zero, once per event. The reader study ingests the 40 cases again: 21 complete under \texttt{llama3.1:8b} and 14 more under a \texttt{gemma3:12b} fallback pass, giving 35. The 20 Graphiti screening cases lie inside the 35.
+
+Outcomes for the three simple claim classes are recomputed from identifier presence before and after withdrawal on the surface of Table~\ref{tab:implementations}. The joint class is omitted from the outcome table (Section~\ref{sec:joint}).
+
+\paragraph{Answer surface.}
+Each of the 35 Graphiti cases is probed with a primary question and three paraphrases, 140 probes per store. Retrieval is Graphiti's node-and-edge hybrid search: BM25 and cosine with reciprocal-rank fusion, limit ten per layer, community and episode layers off, so entity summaries reach the reader. The reader is a frozen \texttt{llama3.1:8b} at temperature zero. Each case is probed on the post-withdrawal store and on an independently built B-only store. The retrieval configuration, prompts and first-pass rule were fixed before any post-deletion output existed. One author labelled the first pass with condition and probe metadata withheld and the order randomised; identifiers remained visible and the author knew the corpus. The strict rule was applied afterwards on separate single-condition sheets, shuffled with case and probe metadata hidden, so the condition was known on each sheet. It covered the 45 post-withdrawal and the 104 pre-deletion probes that the first pass confirmed. The retest applied it, with condition hidden, to every asserting probe. A confirmed leak has three parts. The target is source-exclusive. The answer asserts it with carrier evidence: the retrieved text of the carrier supports the target with the right subject, relation and temporal scope, and does not merely contain the identifier. The B-only probe does not assert it. An assertion without carrier evidence is scored as reader error. A case leaks when any of its four probes is confirmed.
+
+
+\subsection{Controls}
+\label{sec:method-controls}
+Six Mem0 cohorts, 632 valid events, exclude alternative explanations of a lost claim; each has its own denominator. The order cohort states the shared sentence identically in both sources, runs both ingestion orders, withdraws $A$ in each, and rebuilds from $B$ after deleting $A$ (80 events). A second ingestion of the same design compares filtering with deletion (80 events, outside the 632). Three three-source cohorts, one per withdrawn source, run six orders over 20 cases (118 valid events of 120 each; two events of one case fail the gate). In a two-of-three cohort, two of the three sources state the shared claim (118 of 120). A paraphrase cohort rewrites both sources in different genres (80 events). These cohorts use \texttt{mistral:latest} on a separate harness built after the common run, so their rates are read for direction and mechanism and are not compared across cohorts. A recovery check uses 48 further synthetic two-source cases with four claims each, 192 claims. \texttt{gemma3:12b} consolidates the two sources into one note, instructed to omit source tags. As judge, it then classifies each claim's support with the sources visible and from the note alone (Section~\ref{sec:mem0}).
+
+\subsection{Implementations}
+\label{sec:method-impl}
+\begin{table}[!htb]
+  \centering
+  \caption{Implementations, withdrawal operations, and inspected surfaces.}
+  \label{tab:implementations}
+  \footnotesize
+  \begin{tabular}{@{}p{0.13\columnwidth}p{0.36\columnwidth}p{0.40\columnwidth}@{}}
+    \toprule
+    System (version) & Operation used for withdrawal & Inspected surface \\
+    \midrule
+    Graphiti (0.29.3) & \texttt{remove\_episode} on the source episode & Direct queries over entity names, summaries, and relation facts, read as a union \\
+    Mem0 (2.0.18) & Enumerate records carrying the harness-supplied source tag, then delete their identifiers & \texttt{get\_all} record listing \\
+    Cognee (1.5.2) & \texttt{datasets.delete\_data} on the source data item & Graph-completion search with \texttt{only\_context=True} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Mem0's source tag is harness-supplied metadata, and deleting records by that tag is the only withdrawal its public API affords: Mem0 2.0.18 deletes by memory identifier or by user, agent, or run scope, never by source. Giving each source its own run scope would make scope deletion a source withdrawal but prevents cross-source consolidation, the setting studied, so all sources share one user scope. The audited claim therefore concerns source-tag deletion over Mem0's representation, which cannot preserve independent support; no native revocation primitive is under test. Cognee's probe disables backend access control and does not exercise a requester-specific authorisation gate. Mem0 runs with inference on under a fixed extraction prompt, Qdrant storage, and \texttt{nomic-embed-text} embeddings; Graphiti runs on an embedded FalkorDB. All models run through Ollama at temperature zero (digests \texttt{llama3.1:8b} 46e0c10c, \texttt{gemma3:12b} f4031aab, \texttt{mistral:latest} 6577803a, \texttt{nomic-embed-text} 0a109f42).
