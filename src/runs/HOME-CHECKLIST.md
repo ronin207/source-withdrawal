@@ -9,13 +9,13 @@ Everything is committed and pushed on the branch `prep/home-run` (main is untouc
     git fetch origin && git switch prep/home-run
     # later, to fold it into main:  git switch main && git merge --ff-only prep/home-run && git push
 
-Read `CLAUDE.md` and `src/prep/HANDOFF.md` first (a Claude session started in this repo loads CLAUDE.md automatically).
-`src/prep/logs/` and `state/` are git-ignored. Run logs contain a username and hostname; keep them out of the anonymised artifact.
+Read `CLAUDE.md` and `src/HANDOFF.md` first (a Claude session started in this repo loads CLAUDE.md automatically).
+`src/runs/logs/` and `state/` are git-ignored. Run logs contain a username and hostname; keep them out of the anonymised artifact.
 
 ## 1. One-time setup (Python 3.12 and a running Ollama required)
 
-    bash src/prep/setup_home.sh            # mem0 env + mistral:latest + nomic-embed-text
-    # bash src/prep/setup_home.sh --all    # only if you will also run Graphiti/Cognee or the llama/gemma checks
+    bash src/runs/setup_home.sh            # mem0 env + mistral:latest + nomic-embed-text
+    # bash src/runs/setup_home.sh --all    # only if you will also run Graphiti/Cognee or the llama/gemma checks
 
 Ollama tags move. If `mistral:latest` or `nomic-embed-text` no longer has the pinned digest (mistral 6577803a, nomic 0a109f42), the
 preflight will FAIL. Either find the pinned build, or rerun the driver with `--allow-digest-drift`; the actual digest is then written
@@ -23,8 +23,8 @@ to the run log and the sweep must be described as run on that build.
 
 ## 2. Run, in order
 
-    python3 src/prep/run_sequence.py                 # steps 0 to 4; uses src/envs/mem0/bin/python; stops after the smoke gate
-    python3 src/prep/run_sequence.py --full          # same, then the full 400-event sweep (resumable: rerun the same command)
+    python3 src/runs/run_sequence.py                 # steps 0 to 4; uses src/envs/mem0/bin/python; stops after the smoke gate
+    python3 src/runs/run_sequence.py --full          # same, then the full 400-event sweep (resumable: rerun the same command)
 
 Exit codes: 0 done / gate passed, 1 preflight failed, 2 smoke test crashed, 3 smoke gate failed (Mem0 retrieval not captured),
 4 nothing left the window at N=30 (a result; send the output, or `--full-anyway`), 5 estimate above `--max-hours` (default 8; `--force`).
@@ -35,7 +35,7 @@ Fix, delete `src/mem0-cohorts/results/sweep/smoke-*.json`, rerun.
 
 ## 3. Send back
 
-- `src/prep/logs/<latest>/RUN-LOG.md` and the step-4 gate output (copy from the terminal).
+- `src/runs/logs/<latest>/RUN-LOG.md` and the step-4 gate output (copy from the terminal).
 - `src/analysis/out/REPORT.md` (written in step 1).
 - After `--full`: `src/mem0-cohorts/results/sweep/summary-mistral-latest.json`. Read it by `in_window`, not by N.
 

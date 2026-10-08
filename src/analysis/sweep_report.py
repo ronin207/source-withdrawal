@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the PRE-REGISTERED analysis (src/prep/SWEEP-ANALYSIS-PLAN.md, sections 4 and 5) to the stored sweep results.
+"""Apply the PRE-REGISTERED analysis (src/analysis/SWEEP-ANALYSIS-PLAN.md, sections 4 and 5) to the stored sweep results.
 
 Nothing here goes beyond the plan: Wilson 95% intervals, the baseline reproduction check, the primary contrast at N=100 per kind,
 descriptive secondary tables, and the outcome-to-claim row. One rule the plan left loose is fixed here before the results were read:
@@ -37,7 +37,7 @@ def main() -> int:
         cell[(e["kind"], e["n_distractors"])].append(e)
     elig = {k: [e for e in v if e["eligible"]] for k, v in cell.items()}
     out: list[str] = [f"# Sweep report (pre-registered analysis)", "",
-                      f"Events on disk: {len(ev)}; eligible: {sum(len(v) for v in elig.values())}. Plan: `src/prep/SWEEP-ANALYSIS-PLAN.md`. "
+                      f"Events on disk: {len(ev)}; eligible: {sum(len(v) for v in elig.values())}. Plan: `src/analysis/SWEEP-ANALYSIS-PLAN.md`. "
                       "Wilson 95% intervals in percent. One run per event, mistral:latest at temperature 0, Ollama with flash attention and a q8_0 KV cache.", ""]
 
     # 1. baseline reproduction check

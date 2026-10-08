@@ -12,7 +12,7 @@ Everything is derived, nothing typed:
   data/replay/causal_runs.json    the 440 stored events of the paired retrieval-intervention test (kit schema, booleans, counts and labels only)
   data/sweep_cases.json           the sweep's 40-case corpus (the Mem0 control corpus, where the shared sentence is identical in both sources)
   data/MANIFEST.json              sha256 of every data file
-    python3 src/prep/build_kit.py
+    python3 src/tools/build_kit.py
 """
 from __future__ import annotations
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Accept every pending tracked change in the paper sources: turn the revision macros into plain text.
 
-    python3 src/prep/accept_changes.py                  # acm-sac/ next to src/; resolves in place, sets \\showchangesfalse
-    python3 src/prep/accept_changes.py --dry-run        # count only
-    python3 src/prep/accept_changes.py --dir /path/to/copy
+    python3 src/tools/accept_changes.py                  # acm-sac/ next to src/; resolves in place, sets \\showchangesfalse
+    python3 src/tools/accept_changes.py --dry-run        # count only
+    python3 src/tools/accept_changes.py --dir /path/to/copy
 
 Rules (the macros are defined in the preamble of 'ACM SAC template.tex'):
   \\addtext{X} -> X     \\deltext{X} -> removed     \\replace{OLD}{NEW} -> NEW     \\replmark{OLD}{NEW} -> NEW

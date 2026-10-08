@@ -71,7 +71,7 @@ The Mem0 claim is narrowed (not abandoned) if: the baseline fails to reproduce (
 Fix Table 7 and the retest denominator (the data is in `src/analysis/out/REPORT.md`); a blinded second annotator on the Graphiti post-deletion probes; demote the oracle result or add a non-oracle baseline; an anonymised, runnable artifact; get to the SAC page limit; run the recency search. A referee-style assessment before this plan was: weak accept to borderline.
 
 ## 10. Amendment 1 (same day, before any result was read)
-The user set a run policy: only runs required for the Strong Accept target are run; anything that could change the paper's content or baseline is noted and deferred (`src/prep/RUN-POLICY.md`). Effect on this plan: the full sweep (R1) continues unchanged; S1 and every other arm named here are deferred.
+The user set a run policy: only runs required for the Strong Accept target are run; anything that could change the paper's content or baseline is noted and deferred (`src/runs/RUN-POLICY.md`). Effect on this plan: the full sweep (R1) continues unchanged; S1 and every other arm named here are deferred.
 
 ## 11. Branch ledger
 | Branch | Status | Could it reverse the conclusion? |

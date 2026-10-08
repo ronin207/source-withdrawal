@@ -14,7 +14,7 @@ existing `results/` files. The frozen runners write to fixed filenames, so do no
 
 ## Order at home (sequential; everything else in the plan can happen in parallel)
 
-1. `python3 src/prep/preflight.py --mem0-python <envs/mem0 python> --graphiti-python ... --cognee-python ...`
+1. `python3 src/runs/preflight.py --mem0-python <envs/mem0 python> --graphiti-python ... --cognee-python ...`
    Everything must be PASS except the interpreter and git warnings. A digest FAIL means results are not comparable.
 2. Stored-data analyses (no models): `python3 src/analysis/run_all.py`. Read `src/analysis/out/REPORT.md`.
    Any MISMATCH or NOT-COMPUTABLE line is a paper number you cannot yet reproduce from the repo.

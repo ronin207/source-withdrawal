@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Sequential run driver for the home session. One command, steps in order, stops at the first failed gate.
 
-    python3 src/prep/run_sequence.py --mem0-python src/envs/mem0/bin/python            # steps 0-4, stops after the smoke gate
-    python3 src/prep/run_sequence.py --mem0-python src/envs/mem0/bin/python --full     # continues into the full sweep
-    python3 src/prep/run_sequence.py --dry-run                                          # print the plan only
+    python3 src/runs/run_sequence.py --mem0-python src/envs/mem0/bin/python            # steps 0-4, stops after the smoke gate
+    python3 src/runs/run_sequence.py --mem0-python src/envs/mem0/bin/python --full     # continues into the full sweep
+    python3 src/runs/run_sequence.py --dry-run                                          # print the plan only
 
-Steps (each logged under src/prep/logs/<timestamp>/; the log directory is git-ignored):
+Steps (each logged under src/runs/logs/<timestamp>/; the log directory is git-ignored):
   0 preflight          blocking   Ollama up, mistral + nomic digests pinned, mem0 env pinned
   1 stored-data report non-block  src/analysis/run_all.py (no models)
   2 mem0 source check  non-block  the hash-skip code is where the paper cites it (lines 1009 to 1024)
@@ -29,8 +29,8 @@ import time
 import urllib.request
 from pathlib import Path
 
-PREP = Path(__file__).resolve().parent
-SRC = PREP.parent
+RUNS = Path(__file__).resolve().parent
+SRC = RUNS.parent
 SWEEP = SRC / "mem0-cohorts" / "run_sweep_window.py"
 BASE = Path(os.getenv("SWEEP_ROOT", str(SRC / "mem0-cohorts")))
 RES = BASE / "results" / "sweep"
@@ -39,7 +39,7 @@ SMOKE = {"SWEEP_TAG": "smoke", "SWEEP_CASES": "ir01", "SWEEP_N": "0,30", "SWEEP_
 SMOKE_EVENTS = 4
 
 STAMP = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-LOGDIR = PREP / "logs" / STAMP
+LOGDIR = RUNS / "logs" / STAMP
 journal: list[dict] = []
 
 
@@ -213,13 +213,13 @@ def _run(a: argparse.Namespace) -> int:
     if a.skip_preflight:
         note("0 preflight", "SKIPPED", "--skip-preflight (testing only)")
     else:
-        cmd = [sys.executable, str(PREP / "preflight.py"), "--only", "mem0", "--models", "mistral:latest,nomic-embed-text:latest", "--mem0-python", py]
+        cmd = [sys.executable, str(RUNS / "preflight.py"), "--only", "mem0", "--models", "mistral:latest,nomic-embed-text:latest", "--mem0-python", py]
         if a.allow_digest_drift:
             cmd.append("--allow-digest-drift")
         rc, secs, _ = run_step("0-preflight", cmd)
         note("0 preflight", "PASS" if rc == 0 else "FAIL", "", secs)
         if rc != 0:
-            say("\nSTOP: preflight failed. Fix the FAIL lines above (see src/prep/HOME-CHECKLIST.md) and rerun.")
+            say("\nSTOP: preflight failed. Fix the FAIL lines above (see src/runs/HOME-CHECKLIST.md) and rerun.")
             return 1
     # 1 stored-data report
     rc, secs, lines = run_step("1-analysis", [sys.executable, str(SRC / "analysis" / "run_all.py")])
@@ -238,7 +238,7 @@ def _run(a: argparse.Namespace) -> int:
     rc, secs_smoke, lines = run_step("3-smoke", [py, str(SWEEP)], env)
     note("3 sweep smoke test", "PASS" if rc == 0 else "FAIL", f"{SMOKE_EVENTS} events", secs_smoke)
     if rc != 0:
-        say("\nSTOP: the smoke test crashed. Read src/prep/logs/*/3-smoke.log; likely a Mem0 API difference (infer=False, get_all top_k).")
+        say("\nSTOP: the smoke test crashed. Read src/runs/logs/*/3-smoke.log; likely a Mem0 API difference (infer=False, get_all top_k).")
         return 2
     # 4 smoke gate
     verdict, problems, notes = smoke_gate(lines)

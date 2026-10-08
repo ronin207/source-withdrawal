@@ -1,6 +1,6 @@
 # Sweep report (pre-registered analysis)
 
-Events on disk: 400; eligible: 400. Plan: `src/prep/SWEEP-ANALYSIS-PLAN.md`. Wilson 95% intervals in percent. One run per event, mistral:latest at temperature 0, Ollama with flash attention and a q8_0 KV cache.
+Events on disk: 400; eligible: 400. Plan: `src/analysis/SWEEP-ANALYSIS-PLAN.md`. Wilson 95% intervals in percent. One run per event, mistral:latest at temperature 0, Ollama with flash attention and a q8_0 KV cache.
 
 ## 1. Baseline reproduction check (none, N=0)
 

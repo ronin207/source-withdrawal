@@ -4,9 +4,9 @@
 Reports PASS/WARN/FAIL for: interpreter, Ollama and the four pinned model digests, the three
 per-system environments (pinned library versions), and git state. Local setup only, as in the paper runs.
 
-    python3 src/prep/preflight.py
-    python3 src/prep/preflight.py --only mem0 --models mistral:latest,nomic-embed-text:latest   # what the sweep needs
-    python3 src/prep/preflight.py --mem0-python /path/to/envs/mem0/bin/python ...
+    python3 src/runs/preflight.py
+    python3 src/runs/preflight.py --only mem0 --models mistral:latest,nomic-embed-text:latest   # what the sweep needs
+    python3 src/runs/preflight.py --mem0-python /path/to/envs/mem0/bin/python ...
 """
 from __future__ import annotations
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-time setup on the machine that will run the experiments. Safe to rerun.
-#   bash src/prep/setup_home.sh          # mem0 env + the two models the sweep needs (mistral, nomic-embed-text)
-#   bash src/prep/setup_home.sh --all    # also graphiti and cognee envs and llama3.1:8b, gemma3:12b (large downloads)
+#   bash src/runs/setup_home.sh          # mem0 env + the two models the sweep needs (mistral, nomic-embed-text)
+#   bash src/runs/setup_home.sh --all    # also graphiti and cognee envs and llama3.1:8b, gemma3:12b (large downloads)
 # Needs Python 3.12 (set PYTHON312=/path/to/python3.12 if it is not on PATH) and a running Ollama.
 set -euo pipefail
 
@@ -37,4 +37,4 @@ echo
 echo "Pinned digest prefixes (src/README.md): mistral:latest 6577803a, nomic-embed-text 0a109f42, llama3.1:8b 46e0c10c, gemma3:12b f4031aab"
 ollama list
 echo
-echo "Next: python3 src/prep/run_sequence.py"
+echo "Next: python3 src/runs/run_sequence.py"

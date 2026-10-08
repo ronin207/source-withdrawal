@@ -1,6 +1,6 @@
 # Causal retrieval-intervention report (pre-registered analysis)
 
-Events: 440; conditions: 11; cases: 40. Plan: `src/prep/SWEEP-ANALYSIS-PLAN.md`, addendum 2. mistral:latest, temperature 0, one run per event.
+Events: 440; conditions: 11; cases: 40. Plan: `src/analysis/SWEEP-ANALYSIS-PLAN.md`, addendum 2. mistral:latest, temperature 0, one run per event.
 
 ## 1. Manipulation checks
 

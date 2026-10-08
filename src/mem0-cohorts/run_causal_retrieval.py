@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Causal retrieval-intervention test for Mem0 (design and decision rules: src/prep/SWEEP-ANALYSIS-PLAN.md, addendum 2).
+"""Causal retrieval-intervention test for Mem0 (design and decision rules: src/analysis/SWEEP-ANALYSIS-PLAN.md, addendum 2).
 
 For each case and store size the store is built ONCE (distractors, then source A), closed and copied on disk for every condition, so the store
 before B arrives is identical across conditions. Only B's add differs, by an intervention on what Mem0 receives during that add:

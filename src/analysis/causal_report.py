@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply the PRE-REGISTERED analysis of the causal retrieval-intervention test (src/prep/SWEEP-ANALYSIS-PLAN.md, addendum 2).
+"""Apply the PRE-REGISTERED analysis of the causal retrieval-intervention test (src/analysis/SWEEP-ANALYSIS-PLAN.md, addendum 2).
 
 Paired by case (every condition of a case and store size starts from one shared store). Rates carry 95% Wilson intervals; comparisons use the exact
 two-sided binomial (sign) test on discordant pairs, alpha 0.05, descriptive. Nothing beyond the plan is computed.
@@ -52,7 +52,7 @@ def main() -> int:
     for e in ev:
         by[cond(e)][e["case"]] = e
     out = ["# Causal retrieval-intervention report (pre-registered analysis)", "",
-           f"Events: {len(ev)}; conditions: {len(by)}; cases: {len({e['case'] for e in ev})}. Plan: `src/prep/SWEEP-ANALYSIS-PLAN.md`, addendum 2. mistral:latest, temperature 0, one run per event.", ""]
+           f"Events: {len(ev)}; conditions: {len(by)}; cases: {len({e['case'] for e in ev})}. Plan: `src/analysis/SWEEP-ANALYSIS-PLAN.md`, addendum 2. mistral:latest, temperature 0, one run per event.", ""]
 
     # manipulation checks
     out += ["## 1. Manipulation checks", "", "| condition | events | A's record in what Mem0 received | A's raw text in the prompt |", "|---|---|---|---|"]
