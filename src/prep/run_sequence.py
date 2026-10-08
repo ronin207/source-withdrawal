@@ -67,6 +67,48 @@ def note(step: str, status: str, detail: str = "", seconds: float = 0.0) -> None
     journal.append({"step": step, "status": status, "detail": detail, "seconds": round(seconds, 1)})
 
 
+def environment_lines(mem0_py: str) -> list[str]:
+    """Machine, Ollama and env facts that decide whether two runs are comparable. Best effort; '?' when unknown."""
+    def sh(*a: str) -> str:
+        try:
+            return subprocess.run(a, capture_output=True, text=True, timeout=20).stdout.strip() or "?"
+        except Exception:  # noqa: BLE001
+            return "?"
+    ver_code = "import importlib.metadata as m; print(m.version('mem0ai'))"
+    chip = sh("sysctl", "-n", "machdep.cpu.brand_string")
+    if chip == "?":
+        chip = platform.processor() or platform.machine() or "?"
+    mem = sh("sysctl", "-n", "hw.memsize")
+    ram = f"{int(mem) / 2 ** 30:.0f} GB RAM" if mem.isdigit() else "RAM ?"
+    try:
+        with urllib.request.urlopen("http://localhost:11434/api/version", timeout=3) as r:
+            ollama_ver = json.load(r).get("version", "?")
+    except Exception:  # noqa: BLE001
+        ollama_ver = "? (server not reachable)"
+    plist_settings: dict[str, str] = {}
+    try:  # settings the brew service passes to Ollama (they change generation, e.g. a quantised KV cache)
+        import plistlib
+        plist = Path.home() / "Library" / "LaunchAgents" / "sh.brew.ollama.plist"
+        if plist.exists():
+            plist_settings = {k: str(v) for k, v in plistlib.loads(plist.read_bytes()).get("EnvironmentVariables", {}).items() if k.startswith("OLLAMA_")}
+    except Exception:  # noqa: BLE001
+        plist_settings = {"plist": "unreadable"}
+    svc = sh("brew", "services", "list")
+    started = any(l.split()[0] == "ollama" and "started" in l for l in svc.splitlines() if l.strip())
+    shell_settings = {k: v for k, v in os.environ.items() if k.startswith("OLLAMA_")}
+    return [
+        f"- machine: {chip}, {ram}, {platform.platform()}",
+        f"- Ollama server version: {ollama_ver}",
+        f"- Ollama brew-service plist settings: {json.dumps(plist_settings) if plist_settings else 'none'}; brew service is "
+        + ("RUNNING, so these apply to the server" if started else "not running, so these do NOT apply unless the server was started that way"),
+        f"- OLLAMA_* in the shell that launched this driver: {json.dumps(shell_settings) if shell_settings else 'none'} "
+        "(settings of a server started elsewhere cannot be read from here)",
+        f"- mem0 env: python {sh(mem0_py, '-c', 'import sys; print(sys.version.split()[0])')}, "
+        f"mem0ai {sh(mem0_py, '-c', ver_code)}",
+        f"- driver python: {platform.python_version()}",
+    ]
+
+
 def write_run_log(args: argparse.Namespace, exit_code: int) -> None:
     def sh(*a: str) -> str:
         try:
@@ -84,6 +126,7 @@ def write_run_log(args: argparse.Namespace, exit_code: int) -> None:
           f"- git: {sh('git', '-C', str(SRC), 'rev-parse', '--short', 'HEAD')}"
           + (", uncommitted changes present" if sh("git", "-C", str(SRC), "status", "--porcelain", "--", ".") else ", clean"),
           f"- endpoint: local Ollama only; digests: {json.dumps(digests)}",
+          *environment_lines(args.mem0_python),
           f"- args: {' '.join(sys.argv[1:])}", f"- exit code: {exit_code}", "",
           "| step | status | seconds | detail |", "|---|---|---|---|"]
     md += [f"| {j['step']} | {j['status']} | {j['seconds']} | {j['detail']} |" for j in journal]
@@ -217,7 +260,11 @@ def _run(a: argparse.Namespace) -> int:
         say("\nGate passed. Rerun with --full to start the full sweep (resumable).")
         return 0
     # 5 full sweep
-    est = secs_smoke / SMOKE_EVENTS * FULL_EVENTS
+    per_event = secs_smoke / SMOKE_EVENTS
+    if per_event < 10:  # the smoke events were already on disk, so this timing says nothing about real events
+        per_event = 60.0
+        say("\nsmoke events were cached; using a conservative 60 s per event for the estimate")
+    est = per_event * FULL_EVENTS
     say(f"\nestimate for {FULL_EVENTS} events: {est / 3600:.1f} h (from the smoke run; distractor inserts add a little)")
     if est > a.max_hours * 3600 and not a.force:
         say(f"STOP: estimate exceeds --max-hours {a.max_hours}. Rerun with --force, or reduce scope with SWEEP_N / SWEEP_KINDS / SWEEP_CASES.")
