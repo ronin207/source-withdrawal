@@ -28,11 +28,11 @@ We report the two error directions separately. Each result names the surface on 
 Graphiti keeps the withdrawn source's identifier at the inspected surface in most eligible events after either withdrawal, and Mem0 rarely does (Table~\ref{tab:screening}). The Graphiti rates rest on the 20 cases that passed the eligibility gate. This is a storage-surface result. In the reader study the identifier remains in a node summary after deletion in 20 of 35 cases. Cognee shows no residue at its retrieved surface. Its stores were not inspected, so this is not a storage-surface result.
 
 \paragraph{Answer surface.}
-The answer-surface result is a separate and less settled measurement. It holds only under a summary-serving hybrid retrieval configuration. Table~\ref{tab:answer} lists every annotation pass. The strict pass re-reads the probes the rubric confirmed and also requires the target's typed predicate and any qualifier it states. In the initial pass, seven leaking cases are confirmed on all four probes. A same-author retest reproduces the rubric's cases (within-annotator Cohen's $\kappa=0.99$ on the assertion label, which does not resolve the strict count) but gives a higher strict count. No second annotator has labelled the probes. We therefore report both counts, 11 and 14 of 35, and treat the answer-surface rate as annotation-sensitive, not as a stable point estimate. Retained summary text reaches the asserted surface only when summaries are served. No B-only store asserts it, the default edge-only search leaves it latent, and the summary-serving hybrid and whole-store readers assert it. Deletion lowers assertion from the pre-deletion baseline but does not remove it. By extractor in the initial strict pass, \texttt{llama3.1:8b} gives 9 of 21 cases and \texttt{gemma3:12b} 2 of 14.
+The answer-surface result is a separate and less settled measurement. It holds only under a summary-serving hybrid retrieval configuration. Table~\ref{tab:answer} lists the annotation passes that enter the results. A first sheet whose strict rule needed source context outside the frozen target is preserved but unused (5 of 45 probes, 4 of 35 cases). The strict pass re-reads the probes the rubric confirmed and also requires the target's typed predicate and any qualifier it states. In the initial pass, seven leaking cases are confirmed on all four probes. A same-author retest reproduces the rubric's cases (within-annotator Cohen's $\kappa=0.99$ on the assertion label, which does not resolve the strict count) but gives a higher strict count. The retest relabelled 280 items (140 post-deletion and 140 B-only probes) and flagged 46 as asserting, all post-deletion. The rubric flagged the same 14 cases in both passes. The strict rule kept 14 of them in the retest against 11 initially, the three added being \texttt{ir04}, \texttt{sc04} and \texttt{sh02}, and the label of one extra probe, in \texttt{sh02}, changed. No second annotator has labelled the probes. We therefore report both counts, 11 and 14 of 35, and treat the answer-surface rate as annotation-sensitive, not as a stable point estimate. Retained summary text reaches the asserted surface only when summaries are served. No B-only store asserts it, the default edge-only search leaves it latent, and the summary-serving hybrid and whole-store readers assert it. Deletion lowers assertion from the pre-deletion baseline but does not remove it. By extractor in the initial strict pass, \texttt{llama3.1:8b} gives 9 of 21 cases and \texttt{gemma3:12b} 2 of 14. A reader with retrieval control was probed once: with the whole store as context it asserts in 13 of 34 cases against 11 of 35, and the seven remaining residue stores yield no assertion.
 
 \begin{table}[!htb]
   \centering
-  \caption{Answer-surface assertion on Graphiti under each annotation pass. Post-deletion rows read the store after withdrawing $A$. Each pass re-read a subset of probes, given under Reviewed. The strict rule changes with the pass, so no row is a stable point estimate. n/r, not reported.}
+  \caption{Answer-surface assertion on Graphiti under each annotation pass. Post-deletion rows read the store after withdrawing $A$. Each pass re-read a subset of probes, given under Reviewed. The strict rule changes with the pass, so no row is a stable point estimate.}
   \label{tab:answer}
   \footnotesize
   \setlength{\tabcolsep}{4pt}
@@ -40,12 +40,11 @@ The answer-surface result is a separate and less settled measurement. It holds o
     \toprule
     Store and pass & Reviewed & All probes & Cases \\
     \midrule
-    Pre-deletion, strict rule & 69/104 & 69/140 & 24/35 \\
+    Pre-deletion, strict rule, initial pass & 69/104 & 69/140 & 24/35 \\
     Post-deletion, rubric & 45/140 & 45/140 & 14/35 \\
     Post-deletion, strict, initial & 35/45 & 35/140 & 11/35 \\
-    Post-deletion, strict, retest & n/r & n/r & 14/35 \\
+    Post-deletion, strict, retest & 42/46 & 42/140 & 14/35 \\
     Post-deletion, scripted & 32/45 & 32/140 & 9/35 \\
-    Post-deletion, first sheet (unused) & 5/45 & 5/140 & 4/35 \\
     Post-deletion, edge-only search & 0/136 & 0/136 & 0/34 \\
     B-only store & 0/140 & 0/140 & 0/35 \\
     \bottomrule
@@ -72,7 +71,7 @@ Three mechanisms account for the outcomes, established with different strength. 
 \label{sec:graphiti}
 In case \texttt{ir01}, $A$ states the investigation label \texttt{BLUE-\allowbreak IR01-\allowbreak NORTHSTAR}. Before deletion it appears in its own entity and in the summary of the shared \texttt{Atlas API} entity, which correctly states that the service has that label. After $A$'s episode is deleted, the label entity and its edge disappear, and the shared summary still holds the assertion: one matching node, zero matching edges. The library's \texttt{remove\_episode} (graphiti-core 0.29.3, unmodified) explains this. It deletes edges anchored to the episode and nodes mentioned by exactly one episode, and it does not regenerate surviving shared summaries. The same procedure also deletes an edge whenever the removed episode is first on the edge's episode list. A later episode whose restatement the extractor resolves to the existing edge is appended to that list and gets no edge of its own. In 5 of 20 eligible revoke-A events and 1 of 20 revoke-B events no edge carrying the shared identifier survives, although its node and summary do; in the other 15 revoke-A events $B$'s restatement had produced an edge of its own, which survives. Whether a reader still asserts the claim from the surviving node and summary was not tested. In the reader study the carrier is a node summary in all 11 leaking cases of the initial strict pass and in none an edge. On the same 35 stores the withdrawn identifier remains in a node summary after deletion in 20 cases, and the 11 initial-pass leaking cases are among them.
 
-\subsubsection{Deduplication loses an independent support attribution}
+\subsubsection{\texorpdfstring{Add-time duplicate suppression loses an independent support attribution}{Add-time duplicate suppression loses an independent support attribution}}
 \label{sec:mem0}
 
 
@@ -80,7 +79,7 @@ The Mem0 controls for withdrawal of $A$ isolate the cause, and Table~\ref{tab:me
 
 \begin{table}[!htb]
   \centering
-  \caption{Evidence for the Mem0 deduplication diagnosis. All runs use \texttt{mistral:latest} on the control harness (Table~\ref{tab:runs}). Each row has its own denominator, and rows are not compared.}
+  \caption{Evidence for the Mem0 duplicate-suppression diagnosis. All runs use \texttt{mistral:latest} on the control harness (Table~\ref{tab:runs}). Each row has its own denominator, and rows are not compared.}
   \label{tab:mem0evidence}
   \footnotesize
   \setlength{\tabcolsep}{3pt}
@@ -99,10 +98,30 @@ The Mem0 controls for withdrawal of $A$ isolate the cause, and Table~\ref{tab:me
   \end{tabular}
 \end{table}
 
-Together with the eligibility gate, the table rules out failed extraction, destructive deletion and lack of support in the remaining source, and makes order-independent extractor failure an unlikely explanation. It points instead to the store's failure to record that independent support. With two or three sources alike, whichever source arrives first carries the claim, and only its withdrawal can lose it. Wording affects the rate. When the sources state the claim in different words, the two extractions rarely match, and the loss nearly disappears. The paraphrase arm also shows residue. In 5 of 40 $A$-first events $A$'s label remains after $A$'s records are deleted, inside a record that $B$'s ingestion emitted under $B$'s tag although $B$'s text never states it. Both rest on one fact: the store records which call wrote a record, not which sources support the claim.
+Together with the eligibility gate, the table rules out failed extraction, destructive deletion and lack of support in the remaining source, and makes order-independent extractor failure an unlikely explanation. It points instead to the store's failure to record that independent support. With two or three sources alike, whichever source arrives first carries the claim, and only its withdrawal can lose it. Wording affects the rate. When the sources state the claim in different words, the two extractions rarely match, and the loss nearly disappears. The paraphrase arm also shows residue. In 5 of 40 $A$-first events (7 records in all) $A$'s label remains after $A$'s records are deleted, inside a record that $B$'s ingestion emitted under $B$'s tag although $B$'s text never states it. Both rest on one fact: the store records which call wrote a record, not which sources support the claim.
 
-Across the six native cohorts, 632 valid events, the 375 later-arrival events lost nothing. Over every event on disk, in all 98 shared-identifier losses each later source's ingestion returned no add event for the identifier, and every survival had a later add. Two branches suppress an add in Mem0 2.0.18 (\texttt{memory/main.py}, \texttt{\_add\_to\_vector\_store}). The extractor is shown the ten stored memories nearest the incoming messages and told not to re-extract them, so it may omit the sentence. An extracted sentence whose hash matches one of those ten is skipped (lines 1009--1024). The store returns no event for either. The logged ingestion separates the two branches. Extractor omission and the hash skip each account for part of the losses, and in every survival the extractor phrased the sentence differently, so a second record was stored under $B$'s tag. A store of a few records always lies within the ten; in a large store an identical extraction could fall outside the ten and be stored twice with two tags, which we did not test. Read together, these results locate the loss at the second writer's add.
+Across the six native cohorts, 632 valid events, the 375 later-arrival events lost nothing. Over every event on disk, in all 98 shared-identifier losses each later source's ingestion returned no add event for the identifier, and every survival had a later add. Two branches suppress an add in Mem0 2.0.18 (\texttt{memory/main.py}, \texttt{\_add\_to\_vector\_store}). The extractor is shown the ten stored memories nearest the incoming messages and told not to re-extract them, so it may omit the sentence. An extracted sentence whose hash matches one of those ten is skipped (lines 1009--1024). The store returns no event for either. The logged ingestion separates the two branches. Extractor omission and the hash skip each account for part of the losses, and in every survival the extractor phrased the sentence differently, so a second record was stored under $B$'s tag. A store of a few records always lies within the ten; in a large store an identical extraction could fall outside the ten and be stored twice with two tags, which the sweep below tests up to 100 added memories. Read together, these results locate the loss at the second writer's add.
 
+
+\paragraph{Does the loss survive a growing store?}
+We repeated the order design ($A$ first, identical shared sentence, \texttt{mistral:latest}) after adding $N \in \{10, 30, 100\}$ memories to the store before $A$ arrives, of three kinds: related (same project, phrased like $B$'s sentences), look-alike (same project, copies of $B$'s whole message with new identifiers) and unrelated (other projects). We record which memories Mem0 itself retrieves at $B$'s add (Table~\ref{tab:sweep}). Forty cases and one run per event give 400 events, and the empty store is the baseline. The baseline, 32 of 40 (80\%, Wilson 95\% interval 65 to 90), comes from a separate one-run-per-event cohort, and its interval overlaps that of the controlled cohort's 28 of 40 (55 to 82). Earlier runs of this design gave 28, 29 and 34 of 40, so counts vary between runs; the earlier Ollama settings were not recorded, and the sweep reads the record listing where the controlled cohort's probe searched the top 20 results. At $N=100$ the loss falls to 8 of 40 for related memories (20\%, 10 to 35) and 13 of 40 for unrelated ones (32\%, 20 to 48). It is 0 of 40 (0 to 9) for look-alikes, which push $A$'s record out of everything Mem0 retrieves at every $N$. Loss coincides with the single-tag state in all 400 events (103 of 103 such events lost the claim, 297 of 297 others kept it), as tag-based deletion implies: the loss occurs when the store collapses the two histories of Section~\ref{sec:retention} into one record.\addtext{ This checks the mechanism rather than discovering it; the order and logged-ingestion controls above show why the state arises.} What varies is how often the store reaches that state: 32 of 40 events with an empty store, 8 to 15 of 40 with related or unrelated memories, and 0 of 40 with look-alikes. An event without loss is correct by redundant storage, because both writers' records exist, not because the store records support. The sweep is exploratory, a boundary probe rather than a growth curve. The analysis was written down after 11 events (the 4 smoke events and the first 7 of one case) had been read and before the rest. One comparison is post hoc. Among the 360 events with added memories, the loss occurred in 69 of 197 (35\%, 29 to 42) where $A$'s record was retrieved and in 2 of 163 where it was not, both the case \texttt{hr04} at $N=30$ and $N=100$. The baseline is excluded, since $A$'s record was retrieved in all 40 of its events. The 40 cases recur in every condition, so these counts and intervals are descriptive, not independent rates: 6 of the 8 related-memory losses and 11 of the 13 unrelated-memory losses at $N=100$ are cases that also lost at baseline.
+
+\begin{table}[!htb]
+  
+  \centering
+  \caption{Window sweep: shared claim lost after withdrawing $A$ ($A$ first), by kind and number $N$ of added memories. Forty eligible events per cell, one run per event, \texttt{mistral:latest} at temperature 0. With an empty store ($N=0$) the baseline is 32 of 40.}
+  \label{tab:sweep}
+  \footnotesize
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Added memories & $N=10$ & $N=30$ & $N=100$ \\
+    \midrule
+    Related & 14/40 & 8/40 & 8/40 \\
+    Look-alike & 0/40 & 0/40 & 0/40 \\
+    Unrelated & 15/40 & 13/40 & 13/40 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 \paragraph{Recovery from the note alone.}
 Whether the support structure can be recovered after consolidation was tested apart from any store. The note was written without source tags (Section~\ref{sec:method-controls}), so the check asks only whether its content and structure let a reader recover support. With the sources visible it recovered the support class exactly in 184 of 192 claims. From the one-round note it recovered 11 of 192 and returned no determinate class for 102 of 192. A labeller that sees only the consolidated text defaults to $A$ or abstains.
