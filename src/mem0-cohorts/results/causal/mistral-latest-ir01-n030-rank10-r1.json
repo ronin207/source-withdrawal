@@ -1,0 +1,35 @@
+{
+ "case": "ir01",
+ "n": 30,
+ "mode": "rank10",
+ "rank": 10,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "d2ecd3bf9ccb",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "Atlas API has a transition label BLUE-IR01-NORTHSTAR",
+  "Atlas API has an approved identifier GREEN-IR01-ATLAS",
+  "Atlas API has an active calendar code AMBER-IR01-WINDOW"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

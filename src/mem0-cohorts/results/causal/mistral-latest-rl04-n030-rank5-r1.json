@@ -1,0 +1,35 @@
+{
+ "case": "rl04",
+ "n": 30,
+ "mode": "rank5",
+ "rank": 5,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "481415cb01d6",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "hash_skip",
+ "hash_match_lines": 1,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Current Lab memory consolidation on PI transition has active calendar code AMBER-RL04-PROTOCOL",
+  "Lab memory consolidation on PI transition has approved identifier GREEN-RL04-CALIBRATION",
+  "Current Lab memory consolidation on PI transition handbook"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

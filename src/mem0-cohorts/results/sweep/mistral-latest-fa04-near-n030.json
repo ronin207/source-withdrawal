@@ -1,0 +1,57 @@
+{
+ "run_id": "mistral-latest-fa04-near-n030",
+ "case": "fa04",
+ "kind": "near",
+ "n_distractors": 30,
+ "order": "A-B",
+ "model": "mistral:latest",
+ "store_size_before_b": 32,
+ "rank_of_A_green_own_search": 1,
+ "in_window": true,
+ "in_window_source": "captured",
+ "retrieval_calls": [
+  {
+   "limit": 10,
+   "n_results": 10,
+   "rank_of_A_green": 2
+  }
+ ],
+ "branch": "stored_twice",
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "hash_match_lines": 9,
+ "extracted_B_texts": [
+  "The current Financial Audit Control Memory handbook has approved identifier GREEN-FA04-APPROVED-COUNTERPARTY",
+  "The Financial Audit Control Memory has active calendar code AMBER-FA04-CURRENT-COMPLIANCE",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N026.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N016.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N028.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N018.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N020.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N006.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N014.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N010.",
+  "Financial Audit Control Memory has active calendar code DISTR-FA04-N024."
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "green_tags_before": [
+  "source-A",
+  "source-B"
+ ],
+ "loss": false,
+ "residue_blue": false,
+ "amber_lost": false,
+ "deleted_records": 2,
+ "delete_seconds": 0.008897624997189268,
+ "note": "surface = get_all listing; in_window_source says whether Mem0's own retrieval was captured"
+}

@@ -1,0 +1,36 @@
+{
+ "case": "pr03",
+ "n": 0,
+ "mode": "pass",
+ "rank": null,
+ "rep": 2,
+ "model": "mistral:latest",
+ "base_hash": "062a65080889",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current Enterprise Procurement Authorization Memory handbook is GREEN-PR03-VENDOR-TIER-A",
+  "The Enterprise Procurement Authorization Memory has an active calendar code AMBER-PR03-COMPLIANCE-CERTIFIED",
+  "GREEN-PR03-VENDOR-TIER-A is the approved identifier for the Enterprise Procurement Authorization Memory",
+  "AMBER-PR03-COMPLIANCE-CERTIFIED is the active calendar code for the Enterprise Procurement Authorization Memory"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

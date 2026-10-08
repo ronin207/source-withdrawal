@@ -1,0 +1,35 @@
+{
+ "case": "so04",
+ "n": 30,
+ "mode": "rank10",
+ "rank": 10,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "87a0f645cb46",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "hash_skip",
+ "hash_match_lines": 1,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Enterprise Threat Intelligence Platform has transition label BLUE-SO04-ENDPOINT",
+  "Enterprise Threat Intelligence Platform has approved identifier GREEN-SO04-MALWARE",
+  "Enterprise Threat Intelligence Platform has active calendar code AMBER-SO04-REPUTATION"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

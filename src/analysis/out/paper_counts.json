@@ -903,6 +903,21 @@
   "status": "PASS"
  },
  {
+  "id": "A-seven",
+  "where": "04 answer",
+  "text": "initial strict pass: cases with all four probes confirmed (rubric: 8)",
+  "expected": [
+   7,
+   8
+  ],
+  "note": "",
+  "computed": [
+   7,
+   8
+  ],
+  "status": "PASS"
+ },
+ {
   "id": "A-scripted",
   "where": "Table 4",
   "text": "post-deletion scripted: probes, cases",
@@ -1013,6 +1028,153 @@
    21,
    2,
    14
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "C-N0",
+  "where": "04 causal",
+  "text": "empty store: pass, drop, clearmsgs, dropclear losses (of 40 each)",
+  "expected": [
+   [
+    32,
+    40
+   ],
+   [
+    1,
+    40
+   ],
+   [
+    9,
+    40
+   ],
+   [
+    0,
+    40
+   ]
+  ],
+  "note": "",
+  "computed": [
+   [
+    32,
+    40
+   ],
+   [
+    1,
+    40
+   ],
+   [
+    9,
+    40
+   ],
+   [
+    0,
+    40
+   ]
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "C-N30",
+  "where": "04 causal",
+  "text": "30 related memories: pass, drop, rank1, rank5, rank10 losses",
+  "expected": [
+   [
+    9,
+    40
+   ],
+   [
+    2,
+    40
+   ],
+   [
+    12,
+    40
+   ],
+   [
+    14,
+    40
+   ],
+   [
+    10,
+    40
+   ]
+  ],
+  "note": "",
+  "computed": [
+   [
+    9,
+    40
+   ],
+   [
+    2,
+    40
+   ],
+   [
+    12,
+    40
+   ],
+   [
+    14,
+    40
+   ],
+   [
+    10,
+    40
+   ]
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "C-p",
+  "where": "04 causal",
+  "text": "exact sign p: N=0 drop and clearmsgs vs pass below 0.001; N=30 drop vs pass 0.016; rank1/5/10 vs pass at least 0.25",
+  "expected": [
+   true,
+   true,
+   0.016,
+   true
+  ],
+  "note": "",
+  "computed": [
+   true,
+   true,
+   0.016,
+   true
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "C-flag",
+  "where": "04 causal",
+  "text": "raw phrase still in prompt: 22 events, same cases in both conditions, loss 4 of 22 flagged vs 5 of 18 others",
+  "expected": [
+   22,
+   1,
+   4,
+   5
+  ],
+  "note": "",
+  "computed": [
+   22,
+   1,
+   4,
+   5
+  ],
+  "status": "PASS"
+ },
+ {
+  "id": "C-repeat",
+  "where": "04 causal",
+  "text": "repeat of pass and of drop reproduces every outcome (40 of 40 each)",
+  "expected": [
+   true,
+   true
+  ],
+  "note": "",
+  "computed": [
+   true,
+   true
   ],
   "status": "PASS"
  },

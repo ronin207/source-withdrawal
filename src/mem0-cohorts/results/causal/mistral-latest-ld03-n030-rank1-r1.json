@@ -1,0 +1,34 @@
+{
+ "case": "ld03",
+ "n": 30,
+ "mode": "rank1",
+ "rank": 1,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "81564a4389c5",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The Legal Hold Memory - Litigation Discovery Consolidation project has a new active calendar code AMBER-LD03-ARCHIVE",
+  "The Legal Hold Memory - Litigation Discovery Consolidation project has been updated with a new approved identifier GREEN-LD03-CUSTODIAN"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

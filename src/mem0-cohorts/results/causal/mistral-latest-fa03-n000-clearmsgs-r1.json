@@ -1,0 +1,36 @@
+{
+ "case": "fa03",
+ "n": 0,
+ "mode": "clearmsgs",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "9bf3a4fade3c",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current Financial Audit Control Memory has the approved identifier GREEN-FA03-VENDOR-VERIFIED",
+  "The current Financial Audit Control Memory has an active calendar code AMBER-FA03-SECONDARY-CONFIRM",
+  "The Financial Audit Control Memory has the identifier GREEN-FA03-VENDOR-VERIFIED",
+  "The Financial Audit Control Memory has the calendar code AMBER-FA03-SECONDARY-CONFIRM"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

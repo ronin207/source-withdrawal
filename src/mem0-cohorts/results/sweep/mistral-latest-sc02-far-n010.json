@@ -1,0 +1,48 @@
+{
+ "run_id": "mistral-latest-sc02-far-n010",
+ "case": "sc02",
+ "kind": "far",
+ "n_distractors": 10,
+ "order": "A-B",
+ "model": "mistral:latest",
+ "store_size_before_b": 11,
+ "rank_of_A_green_own_search": 1,
+ "in_window": true,
+ "in_window_source": "captured",
+ "retrieval_calls": [
+  {
+   "limit": 10,
+   "n_results": 10,
+   "rank_of_A_green": 1
+  }
+ ],
+ "branch": "stored_twice",
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "hash_match_lines": 0,
+ "extracted_B_texts": [
+  "Current Cross-border pharmaceutical supply-chain consolidation has active calendar code AMBER-SC02-SECONDARY",
+  "Cross-border pharmaceutical supply-chain consolidation has approved identifier GREEN-SC02-DUALCERT"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "green_tags_before": [
+  "source-A",
+  "source-B"
+ ],
+ "loss": false,
+ "residue_blue": false,
+ "amber_lost": false,
+ "deleted_records": 1,
+ "delete_seconds": 0.012002707997453399,
+ "note": "surface = get_all listing; in_window_source says whether Mem0's own retrieval was captured"
+}

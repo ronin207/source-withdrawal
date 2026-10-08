@@ -1,0 +1,183 @@
+{
+ "tag": "mistral-latest",
+ "events_on_disk": 400,
+ "eligible_events": 400,
+ "window": 10,
+ "cells": [
+  {
+   "kind": "clone",
+   "n": 10,
+   "eligible": 40,
+   "in_window": 0,
+   "loss_in_window": 0,
+   "outside_window": 40,
+   "loss_outside_window": 0,
+   "loss_total": 0,
+   "branches": {
+    "stored_twice": 40
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "clone",
+   "n": 30,
+   "eligible": 40,
+   "in_window": 0,
+   "loss_in_window": 0,
+   "outside_window": 40,
+   "loss_outside_window": 0,
+   "loss_total": 0,
+   "branches": {
+    "stored_twice": 40
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "clone",
+   "n": 100,
+   "eligible": 40,
+   "in_window": 0,
+   "loss_in_window": 0,
+   "outside_window": 40,
+   "loss_outside_window": 0,
+   "loss_total": 0,
+   "branches": {
+    "stored_twice": 40
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "far",
+   "n": 10,
+   "eligible": 40,
+   "in_window": 40,
+   "loss_in_window": 15,
+   "outside_window": 0,
+   "loss_outside_window": 0,
+   "loss_total": 15,
+   "branches": {
+    "stored_twice": 25,
+    "extractor_omitted": 3,
+    "hash_skip": 12
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "far",
+   "n": 30,
+   "eligible": 40,
+   "in_window": 39,
+   "loss_in_window": 13,
+   "outside_window": 1,
+   "loss_outside_window": 0,
+   "loss_total": 13,
+   "branches": {
+    "stored_twice": 27,
+    "hash_skip": 9,
+    "extractor_omitted": 4
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "far",
+   "n": 100,
+   "eligible": 40,
+   "in_window": 39,
+   "loss_in_window": 13,
+   "outside_window": 1,
+   "loss_outside_window": 0,
+   "loss_total": 13,
+   "branches": {
+    "stored_twice": 27,
+    "hash_skip": 10,
+    "extractor_omitted": 3
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "near",
+   "n": 10,
+   "eligible": 40,
+   "in_window": 33,
+   "loss_in_window": 14,
+   "outside_window": 7,
+   "loss_outside_window": 0,
+   "loss_total": 14,
+   "branches": {
+    "stored_twice": 26,
+    "hash_skip": 10,
+    "extractor_omitted": 4
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "near",
+   "n": 30,
+   "eligible": 40,
+   "in_window": 24,
+   "loss_in_window": 7,
+   "outside_window": 16,
+   "loss_outside_window": 1,
+   "loss_total": 8,
+   "branches": {
+    "stored_twice": 32,
+    "hash_skip": 4,
+    "extractor_omitted": 4
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "near",
+   "n": 100,
+   "eligible": 40,
+   "in_window": 22,
+   "loss_in_window": 7,
+   "outside_window": 18,
+   "loss_outside_window": 1,
+   "loss_total": 8,
+   "branches": {
+    "stored_twice": 32,
+    "hash_skip": 4,
+    "extractor_omitted": 4
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  },
+  {
+   "kind": "none",
+   "n": 0,
+   "eligible": 40,
+   "in_window": 40,
+   "loss_in_window": 32,
+   "outside_window": 0,
+   "loss_outside_window": 0,
+   "loss_total": 32,
+   "branches": {
+    "extractor_omitted": 22,
+    "hash_skip": 10,
+    "stored_twice": 8
+   },
+   "in_window_source": {
+    "captured": 40
+   }
+  }
+ ],
+ "note": "in_window_source 'own_search' means Mem0's retrieval was not captured for that event"
+}

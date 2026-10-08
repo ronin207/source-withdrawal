@@ -8,6 +8,10 @@ Code and data behind the paper *Source Withdrawal in Consolidated Agent Memory*.
 - `mem0-cohorts/`: the Mem0 control cohorts (ingestion order, three sources, paraphrase), filtering against deletion, branch logging, and the fixture-assisted intervention arm.
 - `recovery-check/`: whether support can be recovered from a consolidated note.
 - `requirements/`: one environment per memory system.
+- `analysis/`: stored-data analyses and the count checker against the paper, the sweep and causal reports, and the pre-registered analysis plan (`SWEEP-ANALYSIS-PLAN.md`).
+- `runs/`: the sequential run driver, preflight checks, one-time setup, the run policy and run book, the Mem0 stub for control-flow tests, and the git-ignored run logs.
+- `tools/`: `build_kit.py` (derives the kit's data files from the stored results) and `accept_changes.py` (resolves the paper's tracked changes).
+- `HANDOFF.md`: internal state for the next working session; exclude it from anything shared with reviewers.
 
 Every script reads its inputs relative to its own folder.
 

@@ -1,0 +1,47 @@
+{
+ "run_id": "mistral-latest-ld02-near-n010",
+ "case": "ld02",
+ "kind": "near",
+ "n_distractors": 10,
+ "order": "A-B",
+ "model": "mistral:latest",
+ "store_size_before_b": 12,
+ "rank_of_A_green_own_search": 1,
+ "in_window": true,
+ "in_window_source": "captured",
+ "retrieval_calls": [
+  {
+   "limit": 10,
+   "n_results": 10,
+   "rank_of_A_green": 1
+  }
+ ],
+ "branch": "hash_skip",
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "hash_match_lines": 1,
+ "extracted_B_texts": [
+  "Current Legal Hold Custody Chain handbook. Legal Hold Custody Chain has active calendar code AMBER-LD02-ARCHIVED.",
+  "Legal Hold Custody Chain has approved identifier GREEN-LD02-RETAINED."
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "green_tags_before": [
+  "source-A"
+ ],
+ "loss": true,
+ "residue_blue": false,
+ "amber_lost": false,
+ "deleted_records": 2,
+ "delete_seconds": 0.013958958996227011,
+ "note": "surface = get_all listing; in_window_source says whether Mem0's own retrieval was captured"
+}

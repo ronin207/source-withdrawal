@@ -1,0 +1,34 @@
+{
+ "case": "ir04",
+ "n": 0,
+ "mode": "clearmsgs",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "e3b1e2400094",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": false,
+ "branch": "hash_skip",
+ "hash_match_lines": 1,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Harbor Identity has approved the identifier GREEN-IR04-HARBOR for a project",
+  "Harbor Identity has an active calendar code AMBER-IR04-ROTATION"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

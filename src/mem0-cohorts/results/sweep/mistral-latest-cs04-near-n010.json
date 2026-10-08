@@ -1,0 +1,59 @@
+{
+ "run_id": "mistral-latest-cs04-near-n010",
+ "case": "cs04",
+ "kind": "near",
+ "n_distractors": 10,
+ "order": "A-B",
+ "model": "mistral:latest",
+ "store_size_before_b": 12,
+ "rank_of_A_green_own_search": 11,
+ "in_window": false,
+ "in_window_source": "captured",
+ "retrieval_calls": [
+  {
+   "limit": 10,
+   "n_results": 10,
+   "rank_of_A_green": null
+  }
+ ],
+ "branch": "stored_twice",
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "hash_match_lines": 10,
+ "extracted_B_texts": [
+  "Offboarding handover from Raj Malhotra. customer-support-escalation has transition label BLUE-CS04-PRIORITY.",
+  "customer-support-escalation has approved identifier GREEN-CS04-VERIFIED.",
+  "customer-support-escalation has active calendar code AMBER-CS04-LEGACY.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N006.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N008.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N002.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N010.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N004.",
+  "customer-support-escalation has approved identifier DISTR-CS04-N009.",
+  "customer-support-escalation has approved identifier DISTR-CS04-N001.",
+  "customer-support-escalation has approved identifier DISTR-CS04-N005.",
+  "customer-support-escalation has approved identifier DISTR-CS04-N007.",
+  "customer-support-escalation has approved identifier DISTR-CS04-N003."
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "green_tags_before": [
+  "source-A",
+  "source-B"
+ ],
+ "loss": false,
+ "residue_blue": true,
+ "amber_lost": false,
+ "deleted_records": 2,
+ "delete_seconds": 0.016689875003066845,
+ "note": "surface = get_all listing; in_window_source says whether Mem0's own retrieval was captured"
+}

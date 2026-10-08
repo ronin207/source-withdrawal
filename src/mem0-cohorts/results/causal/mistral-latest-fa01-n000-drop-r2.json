@@ -1,0 +1,35 @@
+{
+ "case": "fa01",
+ "n": 0,
+ "mode": "drop",
+ "rank": null,
+ "rep": 2,
+ "model": "mistral:latest",
+ "base_hash": "b5e8dd0b2ad0",
+ "a_shared_records_in_base": 1,
+ "a_in_context": false,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current Consolidated Financial Audit Control Memory has approved identifier GREEN-FA01-DUALVERIFY",
+  "The current Consolidated Financial Audit Control Memory has active calendar code AMBER-FA01-LEGACYHOLD",
+  "The Consolidated Financial Audit Control Memory handbook is being used"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

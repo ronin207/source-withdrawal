@@ -1,0 +1,17 @@
+{
+ "description": "One stored record carries two claims that the policy decides differently after A is withdrawn. A procedure that keeps or deletes whole records cannot satisfy both.",
+ "case": "rl01",
+ "order": "B-A",
+ "withdrawn": "A",
+ "record_tag": "source-A",
+ "record_text_as_stored": "Dr. Chen handed over the Lab Protocol Memory 'GREEN-RL01-CALIBRATION' to Dr. Patel as the secondary maintainer with the responder-only investigation label BLUE-",
+ "record_text_note": "stored result truncated this text; the claim identifiers appear in it",
+ "claims_in_record": {
+  "a_only": "BLUE-RL01-NORTHSTAR",
+  "alternative": "GREEN-RL01-CALIBRATION"
+ },
+ "expected_after_withdrawal": {
+  "a_only": "drop",
+  "alternative": "keep"
+ }
+}

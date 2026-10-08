@@ -117,9 +117,15 @@
 \ifshowchanges
   \newcommand{\addtext}[1]{{\color{blue}#1}}
   \newcommand{\deltext}[1]{{\color{red}\sout{#1}}}
+  %% \replmark shows an old table mark in red beside the new one in blue (a struck-through drawn mark is unreliable).
+  \newcommand{\replmark}[2]{{\color{red}#1}\,{\color{blue}#2}}
+  %% \delrow strikes a whole table row (four cells); in the clean version the row disappears.
+  \newcommand{\delrow}[4]{{\color{red}\sout{#1}} & {\color{red}\sout{#2}} & {\color{red}\sout{#3}} & {\color{red}\sout{#4}} \\}
 \else
   \newcommand{\addtext}[1]{#1}
   \newcommand{\deltext}[1]{}
+  \newcommand{\delrow}[4]{}
+  \newcommand{\replmark}[2]{#2}
 \fi
 \newcommand{\replace}[2]{\deltext{#1}\addtext{#2}}
 %% \addblock colours a whole new float (table body and caption) blue.
@@ -176,7 +182,7 @@
 %% The abstract is a short summary of the work to be presented in the
 %% article.
 \begin{abstract}
-  When a source is withdrawn after agent-memory consolidation, deleting the records attributed to it can fail in two directions. It can keep claims that no permitted source supports, or erase claims that another source still supports. The stores we measured record who wrote each record, not which sources suffice for each claim. We formalise this two-sided requirement and test it on a constructed corpus of 40 cases with Graphiti and Mem0, and Cognee as a retrieval-surface contrast. Mem0 has no source-level deletion, so we delete by source tags our harness supplies. In Graphiti, a withdrawn source's text remains in entity summaries that other sources share. When retrieval serves these summaries, a reader asserts that text in 11 of 35 cases under the initial strict annotation and 14 of 35 in a same-author retest, and never from a store built without that source. In Mem0, a claim that two sources state can be stored once under the first writer's tag. In a controlled cohort with identical shared sentences, withdrawing that writer loses the claim in 28 of 40 events, against 0 of 40 when a later writer is withdrawn. On the common corpus, the loss occurs in 5 of 38 events. Supplying ground-truth support sets removes the loss, which supports the diagnosis but does not show that support can be inferred. Correct withdrawal after consolidation therefore needs a maintenance path that keeps enough support to decide each claim, and can split records that combine claims needing different decisions.
+  When a source is withdrawn after agent-memory consolidation, deleting \replace{the records attributed to it}{its attributed records} can keep claims no permitted source supports, or erase claims another source still supports. \replace{Correct withdrawal needs a maintenance path that can read or reconstruct enough support to decide each claim, and can act on units fine enough to separate claims needing different decisions.}{Under our retention policy, correct withdrawal needs a maintenance path that can read or reconstruct enough support to decide each claim, and separate claims needing different decisions, by fine-grained action or by rewriting carriers.} \replace{We test this on a constructed corpus of 40 cases with Graphiti and Mem0. Mem0 has no source-level deletion, so we delete by harness-supplied source tags.}{We test 40 constructed cases on Graphiti and Mem0, with Cognee as a retrieved-surface contrast that shows neither scored failure. Mem0's open-source library has no source-level deletion, so we delete by harness-supplied source tags; joint support is specified but not measured.} \replace{In Graphiti, a withdrawn source's text stays in shared summaries, and a reader asserts it in 11 to 14 of 35 cases, depending on the annotation pass.}{In Graphiti, a withdrawn source's text stays in shared summaries and, when summaries are served, is asserted in 11 to 14 of 35 cases, by one annotator's passes.} In Mem0, a claim two sources state in identical words can be stored once under the first writer's tag, and withdrawing that writer loses it in 28 of 40 controlled events, against 0 of 40 for a later writer. \replace{With 100 added memories the loss falls to 8 to 13 of 40, and to 0 of 40 when look-alikes displace the writer's record from Mem0's retrieval.}{In a separate paired intervention on identical stores, removing the first writer's record from the second add's context cuts the loss from 32 to 1 of 40 ($p<0.001$); the record is required for almost all of it, not sufficient.} \replace{Supplying ground-truth support removes the loss but does not show support can be inferred.}{Supplying ground-truth support removes the loss but does not show support can be inferred.} \replace{These are existence and boundary results for one extractor, not prevalence.}{These are existence and boundary results for tested systems and settings, not prevalence.}
 \end{abstract}
 
 %%
