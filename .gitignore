@@ -17,7 +17,8 @@ Thumbs.db
 secrets.*
 credentials*.json
 
-# Claude Code local-only files (CLAUDE.md and src/HANDOFF.md are meant to be committed)
+# Claude Code local-only files
+CLAUDE.md
 CLAUDE.local.md
 .claude/settings.local.json
 
