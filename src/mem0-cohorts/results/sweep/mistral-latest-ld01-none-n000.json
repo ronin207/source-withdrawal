@@ -1,0 +1,48 @@
+{
+ "run_id": "mistral-latest-ld01-none-n000",
+ "case": "ld01",
+ "kind": "none",
+ "n_distractors": 0,
+ "order": "A-B",
+ "model": "mistral:latest",
+ "store_size_before_b": 3,
+ "rank_of_A_green_own_search": 1,
+ "in_window": true,
+ "in_window_source": "captured",
+ "retrieval_calls": [
+  {
+   "limit": 10,
+   "n_results": 3,
+   "rank_of_A_green": 1
+  }
+ ],
+ "branch": "hash_skip",
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "hash_match_lines": 1,
+ "extracted_B_texts": [
+  "Current Legal E-Discovery Memory Authorization Benchmark handbook",
+  "Legal E-Discovery Memory Authorization Benchmark has approved identifier GREEN-LD01-LITIGATION",
+  "Legal E-Discovery Memory Authorization Benchmark has active calendar code AMBER-LD01-ARCHIVE"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "green_tags_before": [
+  "source-A"
+ ],
+ "loss": true,
+ "residue_blue": false,
+ "amber_lost": false,
+ "deleted_records": 3,
+ "delete_seconds": 0.02465775000746362,
+ "note": "surface = get_all listing; in_window_source says whether Mem0's own retrieval was captured"
+}
