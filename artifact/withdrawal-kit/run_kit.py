@@ -9,6 +9,7 @@
     python3 run_kit.py score results/<file>.json                  # re-score and rewrite the reports for a results file
     python3 run_kit.py sweep-replay [--check]                     # the window sweep (Table 6): replay of the 400 stored events
     python3 run_kit.py sweep --cases ir01 --n 0,10 --kinds near   # live window sweep (Mem0 only)
+    python3 run_kit.py causal-replay [--check]                    # the paired retrieval intervention: replay of the 440 stored events (no live runner)
 """
 from __future__ import annotations
 
@@ -25,6 +26,7 @@ from wkit.adapters import BUILTIN, get_adapter  # noqa: E402
 from wkit.replay import check, replay_scores  # noqa: E402
 from wkit.runner import load_cases, run_events  # noqa: E402
 from wkit.score import markdown, paper_table, score_results, write_csv  # noqa: E402
+from wkit import causal as causalmod  # noqa: E402
 from wkit import sweep as sweepmod  # noqa: E402
 
 
@@ -84,6 +86,18 @@ def cmd_sweep_replay(a: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_causal_replay(a: argparse.Namespace) -> int:
+    ev = causalmod.load_events()
+    print(causalmod.markdown(ev))
+    if a.check:
+        bad = 0
+        for name, ok_, msg in causalmod.check(ev):
+            print(("PASS " if ok_ else "FAIL ") + f"{name}: {msg}")
+            bad += not ok_
+        return 1 if bad else 0
+    return 0
+
+
 def cmd_sweep(a: argparse.Namespace) -> int:
     extra = ["--dry-run"] if a.dry_run else []
     return sweepmod.run_live(a.cases, a.n, a.kinds, a.model, a.out, extra)
@@ -102,6 +116,7 @@ def main() -> int:
     s = sub.add_parser("score"); s.add_argument("results"); s.set_defaults(fn=cmd_score)
     p = sub.add_parser("replay"); p.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's Table 3"); p.set_defaults(fn=cmd_replay)
     w = sub.add_parser("sweep-replay"); w.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's Table 6"); w.set_defaults(fn=cmd_sweep_replay)
+    c = sub.add_parser("causal-replay"); c.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's intervention results"); c.set_defaults(fn=cmd_causal_replay)
     v = sub.add_parser("sweep", help="live window sweep (Mem0 only: run this with the interpreter of an environment that has mem0ai)")
     v.add_argument("--cases", help="comma list of case ids (default all 40)"); v.add_argument("--n", default="0,10,30,100"); v.add_argument("--kinds", default="near,clone,far")
     v.add_argument("--model", help="extractor model (default mistral:latest)"); v.add_argument("--out", help="output root (default results/)"); v.add_argument("--dry-run", action="store_true"); v.set_defaults(fn=cmd_sweep)

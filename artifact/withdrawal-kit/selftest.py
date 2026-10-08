@@ -15,6 +15,7 @@ from wkit.policy import SCORED, expected_decisions, keep  # noqa: E402
 from wkit.replay import check, replay_scores  # noqa: E402
 from wkit.runner import DATA, load_cases, run_events  # noqa: E402
 from wkit.score import load_expected, score_results  # noqa: E402
+from wkit import causal as causalmod  # noqa: E402
 from wkit import sweep as sweepmod  # noqa: E402
 
 results: list[tuple[bool, str]] = []
@@ -65,6 +66,12 @@ for name, good, msg in check(replay_scores()):
 for name, good, msg in sweepmod.check(sweepmod.load_events()):
     ok(good, f"sweep replay {name}: {msg}")
 ok(len(json.loads((DATA / "sweep_cases.json").read_text())) == 40, "the sweep corpus has 40 cases")
+
+# 7. replay of the paper's paired retrieval-intervention test equals the paper's figures
+cev = causalmod.load_events()
+ok(len(cev) == 440, "the intervention replay holds 440 stored events")
+for name, good, msg in causalmod.check(cev):
+    ok(good, f"causal replay {name}: {msg}")
 
 bad = sum(1 for g, _ in results if not g)
 print(f"\n{len(results) - bad} passed, {bad} failed")

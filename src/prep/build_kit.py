@@ -9,6 +9,7 @@ Everything is derived, nothing typed:
   data/fixtures/fused_record.json the one fused record whose claims need different decisions (from the support-oracle run)
   data/replay/paper_runs.json     the paper's stored Graphiti, Mem0 and Cognee runs converted to the kit's result schema
   data/replay/sweep_runs.json     the 400 stored events of the window sweep (kit schema, booleans and labels only)
+  data/replay/causal_runs.json    the 440 stored events of the paired retrieval-intervention test (kit schema, booleans, counts and labels only)
   data/sweep_cases.json           the sweep's 40-case corpus (the Mem0 control corpus, where the shared sentence is identical in both sources)
   data/MANIFEST.json              sha256 of every data file
     python3 src/prep/build_kit.py
@@ -83,6 +84,19 @@ def convert_sweep() -> dict:
     return {"kit_version": "1", "note": "converted from the paper's stored sweep (mistral:latest, temperature 0, one run per event, Ollama 0.40.0 with flash attention and a q8_0 KV cache)", "events": evs}
 
 
+def convert_causal() -> dict:
+    """The paired retrieval-intervention test's 440 stored events, reduced to the fields the replay needs (no extracted text)."""
+    import glob
+    evs = []
+    for f in sorted(glob.glob(str(SRC / "mem0-cohorts" / "results" / "causal" / "mistral-latest-*.json"))):
+        e = json.loads(Path(f).read_text())
+        evs.append({"case": e["case"], "n": e["n"], "mode": e["mode"], "rep": e["rep"], "eligible": bool(e["eligible"]), "a_records_in_base": e["a_shared_records_in_base"],
+                    "a_in_context": bool(e["a_in_context"]), "prompt_has_A_raw_text": bool(e["prompt_has_A_raw_text"]), "loss": bool(e["loss"]), "branch": e["branch"], "base_hash": e["base_hash"]})
+    if len(evs) != 440:
+        raise SystemExit(f"expected 440 causal events, found {len(evs)}")
+    return {"kit_version": "1", "note": "converted from the paper's stored intervention test (mistral:latest, temperature 0, one run per event); the store before the second source arrives is identical across the conditions of a case and size", "events": evs}
+
+
 def build_fixture() -> dict:
     d = json.loads((CC / "results" / "b_core_infer_true_binding.json").read_text())
     for e in d["events"]:
@@ -119,6 +133,7 @@ def main() -> int:
     }
     (DATA / "replay" / "paper_runs.json").write_text(json.dumps({"kit_version": "1", "note": "converted from the paper's stored runs; booleans only", "systems": runs}, indent=1) + "\n")
     (DATA / "replay" / "sweep_runs.json").write_text(json.dumps(convert_sweep(), indent=0) + "\n")
+    (DATA / "replay" / "causal_runs.json").write_text(json.dumps(convert_causal(), indent=0) + "\n")
     (DATA / "sweep_cases.json").write_text(json.dumps(json.loads((SRC / "mem0-cohorts" / "offboarding_corpus_v3.json").read_text()), indent=1) + "\n")
     files = sorted(p for p in DATA.rglob("*.json") if p.name != "MANIFEST.json")
     (DATA / "MANIFEST.json").write_text(json.dumps({str(p.relative_to(DATA)): sha(p) for p in files}, indent=1) + "\n")

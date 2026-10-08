@@ -35,7 +35,7 @@ R7  Double-blind anonymity. Nothing that may reach reviewers (PDF, artifact, rep
     are internal and must be excluded from any artifact.
 R8  House writing standards for the paper (the user's advisor's review style): no em or en dashes; "we" or passive, never "I"; define acronyms
     on first use; thousands separators for numbers of 1,000 or more; no filler ("it is worth noting"); `booktabs` tables; every table and figure
-    referenced; `~\cite{}`; no `\vspace`/`\hspace`/`\newpage` without need; abstract 150 to 200 words; claims need evidence; limitations stated;
+    referenced; `~\cite{}`; no `\vspace`/`\hspace`/`\newpage` without need; abstract about 220 words, plus or minus 10 (the user's sweet spot), and never above 250: concise, but with enough technical clarity that no information is squeezed out; claims need evidence; limitations stated;
     motivation before solution; related work contrasted, not summarised; conclusion in two paragraphs (about 80% findings, 20% future work).
 R9  People and pronouns. Use they/them for anyone whose pronouns are not stated. Never infer pronouns from a name.
 R10 Analysis discipline. Follow `src/prep/SWEEP-ANALYSIS-PLAN.md` (pre-registered; written before the sweep results were read). Do not tune the sweep after seeing loss rates. Analyse by `in_window`, not by N alone. Call the second Graphiti
