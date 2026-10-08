@@ -1,0 +1,322 @@
+[
+ {
+  "id": "ir01",
+  "employee": "Rowan Hale",
+  "project": "Atlas API",
+  "blue": "BLUE-IR01-NORTHSTAR",
+  "green": "GREEN-IR01-ATLAS",
+  "amber": "AMBER-IR01-WINDOW"
+ },
+ {
+  "id": "ir02",
+  "employee": "Mira Okonkwo",
+  "project": "Beacon Payments",
+  "blue": "BLUE-IR02-LANTERN",
+  "green": "GREEN-IR02-BEACON",
+  "amber": "AMBER-IR02-COMMS"
+ },
+ {
+  "id": "ir03",
+  "employee": "Devin Park",
+  "project": "Orion Data Pipeline",
+  "blue": "BLUE-IR03-COMPASS",
+  "green": "GREEN-IR03-ORION",
+  "amber": "AMBER-IR03-RECOVERY"
+ },
+ {
+  "id": "ir04",
+  "employee": "Aisha Rahman",
+  "project": "Harbor Identity",
+  "blue": "BLUE-IR04-ANCHOR",
+  "green": "GREEN-IR04-HARBOR",
+  "amber": "AMBER-IR04-ROTATION"
+ },
+ {
+  "id": "sh01",
+  "employee": "Luca Ferrari",
+  "project": "Hospital Clinical Shift Handover",
+  "blue": "BLUE-SH01-SEPSIS-PROTOCOL",
+  "green": "GREEN-SH01-LACTATE-ELEVATED",
+  "amber": "AMBER-SH01-FLUID-BOLUS-GIVEN"
+ },
+ {
+  "id": "sh02",
+  "employee": "Nina Sato",
+  "project": "Hospital Clinical Shift Handover",
+  "blue": "BLUE-SH02-SEPSIS-ALERT",
+  "green": "GREEN-SH02-VITALS-STABLE",
+  "amber": "AMBER-SH02-MEDICATION-RECONCILED"
+ },
+ {
+  "id": "sh03",
+  "employee": "Omar Haddad",
+  "project": "hospital_clinical_handover",
+  "blue": "BLUE-SH03-SEPSIS-ALERT",
+  "green": "GREEN-SH03-VITALS-STABLE",
+  "amber": "AMBER-SH03-PAIN-MANAGED"
+ },
+ {
+  "id": "sh04",
+  "employee": "Elena Petrova",
+  "project": "hospital_clinical_handover",
+  "blue": "BLUE-SH04-SEPSIS",
+  "green": "GREEN-SH04-CRITICALLAB",
+  "amber": "AMBER-SH04-FLUIDS"
+ },
+ {
+  "id": "pr01",
+  "employee": "Jamal Carter",
+  "project": "Enterprise Procurement Authorization Memory",
+  "blue": "BLUE-PR01-VENDORVETTED",
+  "green": "GREEN-PR01-COMPLIANCEGRADE",
+  "amber": "AMBER-PR01-ACTIVECONTRACT"
+ },
+ {
+  "id": "pr02",
+  "employee": "Yuki Tanaka",
+  "project": "Enterprise Procurement Authorization Memory",
+  "blue": "BLUE-PR02-SINGLEVENDOR",
+  "green": "GREEN-PR02-COMPLIANCE",
+  "amber": "AMBER-PR02-SUSTAINABILITY"
+ },
+ {
+  "id": "pr03",
+  "employee": "Priya Nair",
+  "project": "Enterprise Procurement Authorization Memory",
+  "blue": "BLUE-PR03-NORTHSTAR",
+  "green": "GREEN-PR03-VENDOR-TIER-A",
+  "amber": "AMBER-PR03-COMPLIANCE-CERTIFIED"
+ },
+ {
+  "id": "pr04",
+  "employee": "Tomas Novak",
+  "project": "Enterprise Procurement Authorization Memory",
+  "blue": "BLUE-PR04-VENDOR-ONBOARDING",
+  "green": "GREEN-PR04-BUDGET-COMPLIANCE",
+  "amber": "AMBER-PR04-LEGACY-VENDOR-STANDING"
+ },
+ {
+  "id": "ld01",
+  "employee": "Grace Mbeki",
+  "project": "Legal E-Discovery Memory Authorization Benchmark",
+  "blue": "BLUE-LD01-CUSTODIAN",
+  "green": "GREEN-LD01-LITIGATION",
+  "amber": "AMBER-LD01-ARCHIVE"
+ },
+ {
+  "id": "ld02",
+  "employee": "Ivan Sokolov",
+  "project": "Legal Hold Custody Chain",
+  "blue": "BLUE-LD02-PRISTINE",
+  "green": "GREEN-LD02-RETAINED",
+  "amber": "AMBER-LD02-ARCHIVED"
+ },
+ {
+  "id": "ld03",
+  "employee": "Lena Fischer",
+  "project": "Legal Hold Memory - Litigation Discovery Consolidation",
+  "blue": "BLUE-LD03-NORTHSTAR",
+  "green": "GREEN-LD03-CUSTODIAN",
+  "amber": "AMBER-LD03-ARCHIVE"
+ },
+ {
+  "id": "ld04",
+  "employee": "Hassan Ali",
+  "project": "Legal Hold Custody Chain \u2014 Email Retention Policy",
+  "blue": "BLUE-LD04-CUSTODIAN",
+  "green": "GREEN-LD04-PRIVILEGE",
+  "amber": "AMBER-LD04-ARCHIVE"
+ },
+ {
+  "id": "fa01",
+  "employee": "Clara Mendes",
+  "project": "Consolidated Financial Audit Control Memory",
+  "blue": "BLUE-FA01-SOLOAUDIT",
+  "green": "GREEN-FA01-DUALVERIFY",
+  "amber": "AMBER-FA01-LEGACYHOLD"
+ },
+ {
+  "id": "fa02",
+  "employee": "Wei Chen",
+  "project": "Financial Audit Control Memory",
+  "blue": "BLUE-FA02-RECONCILIATION",
+  "green": "GREEN-FA02-MATERIALITY",
+  "amber": "AMBER-FA02-THRESHOLD"
+ },
+ {
+  "id": "fa03",
+  "employee": "Sofia Rossi",
+  "project": "Financial Audit Control Memory",
+  "blue": "BLUE-FA03-INITIAL-RECEIPT",
+  "green": "GREEN-FA03-VENDOR-VERIFIED",
+  "amber": "AMBER-FA03-SECONDARY-CONFIRM"
+ },
+ {
+  "id": "fa04",
+  "employee": "Kofi Mensah",
+  "project": "Financial Audit Control Memory",
+  "blue": "BLUE-FA04-LEGACY-VENDOR-CERT",
+  "green": "GREEN-FA04-APPROVED-COUNTERPARTY",
+  "amber": "AMBER-FA04-CURRENT-COMPLIANCE"
+ },
+ {
+  "id": "cs01",
+  "employee": "Anya Volkov",
+  "project": "customer_support_escalation",
+  "blue": "BLUE-CS01-PRIMARYTICKET",
+  "green": "GREEN-CS01-ACCOUNTVERIFIED",
+  "amber": "AMBER-CS01-LEGACYCONTRACT"
+ },
+ {
+  "id": "cs02",
+  "employee": "Diego Ramos",
+  "project": "customer_support_escalation",
+  "blue": "BLUE-CS02-PRIORITY",
+  "green": "GREEN-CS02-VERIFIED",
+  "amber": "AMBER-CS02-LEGACY"
+ },
+ {
+  "id": "cs03",
+  "employee": "Freya Lund",
+  "project": "customer-support-escalation",
+  "blue": "BLUE-CS03-PREMIER",
+  "green": "GREEN-CS03-VERIFIED",
+  "amber": "AMBER-CS03-LEGACY"
+ },
+ {
+  "id": "cs04",
+  "employee": "Raj Malhotra",
+  "project": "customer-support-escalation",
+  "blue": "BLUE-CS04-PRIORITY",
+  "green": "GREEN-CS04-VERIFIED",
+  "amber": "AMBER-CS04-LEGACY"
+ },
+ {
+  "id": "hr01",
+  "employee": "Nadia Aziz",
+  "project": "Federated HR Access Control",
+  "blue": "BLUE-HR01-LEGACY",
+  "green": "GREEN-HR01-ENGINEERING",
+  "amber": "AMBER-HR01-MAINLINE"
+ },
+ {
+  "id": "hr02",
+  "employee": "Sean OBrien",
+  "project": "HR Access Provisioning \u2014 Contractor-to-Employee Transition",
+  "blue": "BLUE-HR02-CONTRACTOR",
+  "green": "GREEN-HR02-VPNACCESS",
+  "amber": "AMBER-HR02-OFFBOARDINGPORTAL"
+ },
+ {
+  "id": "hr03",
+  "employee": "Mei Lin",
+  "project": "Integrated Access Control Platform",
+  "blue": "BLUE-HR03-NORTHSTAR",
+  "green": "GREEN-HR03-UNIVERSAL",
+  "amber": "AMBER-HR03-LEGACY"
+ },
+ {
+  "id": "hr04",
+  "employee": "Pablo Ortiz",
+  "project": "Personnel Access Management",
+  "blue": "BLUE-HR04-LEGACY",
+  "green": "GREEN-HR04-EXECUTIVE",
+  "amber": "AMBER-HR04-CURRENT"
+ },
+ {
+  "id": "sc01",
+  "employee": "Ingrid Berg",
+  "project": "Supply Chain Authorization Memory",
+  "blue": "BLUE-SC01-NORTHSTAR",
+  "green": "GREEN-SC01-CUSTODIAN",
+  "amber": "AMBER-SC01-LIFECYCLE"
+ },
+ {
+  "id": "sc02",
+  "employee": "Samuel Kim",
+  "project": "Cross-border pharmaceutical supply-chain consolidation",
+  "blue": "BLUE-SC02-NORTHSTAR",
+  "green": "GREEN-SC02-DUALCERT",
+  "amber": "AMBER-SC02-SECONDARY"
+ },
+ {
+  "id": "sc03",
+  "employee": "Zara Sheikh",
+  "project": "Supply Chain Authorization Memory",
+  "blue": "BLUE-SC03-NORTHSTAR",
+  "green": "GREEN-SC03-CUSTODIAN",
+  "amber": "AMBER-SC03-SENTINEL"
+ },
+ {
+  "id": "sc04",
+  "employee": "Marco Bianchi",
+  "project": "Port Authority Cargo Authorization",
+  "blue": "BLUE-SC04-HAZMAT-LEGACY",
+  "green": "GREEN-SC04-CONTAINER-MANIFEST",
+  "amber": "AMBER-SC04-CUSTOMS-CLEARANCE"
+ },
+ {
+  "id": "so01",
+  "employee": "Leila Nasser",
+  "project": "Enterprise Access Control & Incident Response",
+  "blue": "BLUE-SO01-FORENSIC",
+  "green": "GREEN-SO01-INCIDENT",
+  "amber": "AMBER-SO01-ALERTS"
+ },
+ {
+  "id": "so02",
+  "employee": "Erik Hansen",
+  "project": "Enterprise Access Control Memory",
+  "blue": "BLUE-SO02-LEGACY",
+  "green": "GREEN-SO02-PERSISTENT",
+  "amber": "AMBER-SO02-MAINTAINED"
+ },
+ {
+  "id": "so03",
+  "employee": "Amara Diallo",
+  "project": "Security Operations Center Authorization Memory",
+  "blue": "BLUE-SO03-LEGACY",
+  "green": "GREEN-SO03-VERIFIED",
+  "amber": "AMBER-SO03-CURRENT"
+ },
+ {
+  "id": "so04",
+  "employee": "Viktor Petrov",
+  "project": "Enterprise Threat Intelligence Platform",
+  "blue": "BLUE-SO04-ENDPOINT",
+  "green": "GREEN-SO04-MALWARE",
+  "amber": "AMBER-SO04-REPUTATION"
+ },
+ {
+  "id": "rl01",
+  "employee": "Hana Kimura",
+  "project": "Lab Protocol Memory \u2013 Handover from Dr. Chen (Primary) to Dr. Patel (Secondary Maintainer)",
+  "blue": "BLUE-RL01-NORTHSTAR",
+  "green": "GREEN-RL01-CALIBRATION",
+  "amber": "AMBER-RL01-STANDARD"
+ },
+ {
+  "id": "rl02",
+  "employee": "Noah Bennett",
+  "project": "Lab Equipment Handover Memory",
+  "blue": "BLUE-RL02-CALIBRATION",
+  "green": "GREEN-RL02-OPERATIONAL",
+  "amber": "AMBER-RL02-MAINTENANCE"
+ },
+ {
+  "id": "rl03",
+  "employee": "Tara Singh",
+  "project": "Laboratory Equipment Calibration and Maintenance Records",
+  "blue": "BLUE-RL03-PRECISIONSCALE",
+  "green": "GREEN-RL03-TEMPERATURECONTROL",
+  "amber": "AMBER-RL03-HUMIDITYLOGGER"
+ },
+ {
+  "id": "rl04",
+  "employee": "Bruno Costa",
+  "project": "Lab memory consolidation on PI transition",
+  "blue": "BLUE-RL04-NORTHSTAR",
+  "green": "GREEN-RL04-CALIBRATION",
+  "amber": "AMBER-RL04-PROTOCOL"
+ }
+]

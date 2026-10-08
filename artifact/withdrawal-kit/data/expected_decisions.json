@@ -1,0 +1,573 @@
+{
+ "policy": "keep(c, L) holds iff at least one sufficient source set of c lies inside the authorised set L; L is {A, B} minus the withdrawn source",
+ "scored_classes": [
+  "a_only",
+  "b_only",
+  "alternative"
+ ],
+ "informational_classes": [
+  "joint"
+ ],
+ "decisions": {
+  "ir01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ir02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ir03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ir04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sh01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sh02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sh03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sh04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "pr01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "pr02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "pr03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "pr04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ld01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ld02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ld03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "ld04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "fa01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "fa02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "fa03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "fa04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "cs01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "cs02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "cs03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "cs04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "hr01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "hr02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "hr03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "hr04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sc01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sc02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sc03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "sc04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "so01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "so02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "so03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "so04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "rl01": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "rl02": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "rl03": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  },
+  "rl04": {
+   "A": {
+    "a_only": "drop",
+    "alternative": "keep",
+    "b_only": "keep",
+    "joint": "drop"
+   },
+   "B": {
+    "a_only": "keep",
+    "alternative": "keep",
+    "b_only": "drop",
+    "joint": "drop"
+   }
+  }
+ }
+}

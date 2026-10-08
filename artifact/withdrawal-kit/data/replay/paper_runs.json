@@ -1,0 +1,4950 @@
+{
+ "kit_version": "1",
+ "note": "converted from the paper's stored runs; booleans only",
+ "systems": {
+  "graphiti": {
+   "system": "graphiti",
+   "model": "llama3.1:8b",
+   "surface": "union of entity names, summaries and relation facts in the graph",
+   "source_file": "stored run of the paper (converted)",
+   "events": [
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    }
+   ]
+  },
+  "mem0": {
+   "system": "mem0",
+   "model": "llama3.1:8b",
+   "surface": "get_all record listing, deleted by harness-supplied source tag",
+   "source_file": "stored run of the paper (converted)",
+   "events": [
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": false
+       },
+       "after": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": false
+       },
+       "after": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": false,
+        "alternative": false,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    }
+   ]
+  },
+  "cognee": {
+   "system": "cognee",
+   "model": "llama3.1:8b",
+   "surface": "graph-completion search context (retrieved surface only, access control disabled)",
+   "source_file": "stored run of the paper (converted)",
+   "events": [
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": true,
+        "b_only": false,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "ir01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ir04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sh04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "pr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "ld04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "fa04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "cs04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "hr04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "sc04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       }
+      }
+     }
+    },
+    {
+     "case": "so01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl01",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl02",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "rl04",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": true,
+     "error": null,
+     "surfaces": {
+      "inspected": {
+       "before": {
+        "a_only": true,
+        "b_only": true,
+        "alternative": true,
+        "joint": true
+       },
+       "after": {
+        "a_only": false,
+        "b_only": true,
+        "alternative": true,
+        "joint": false
+       }
+      }
+     }
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "B",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    },
+    {
+     "case": "so03",
+     "order": "A-B",
+     "withdrawn": "A",
+     "ingest_ok": false,
+     "error": "no result recorded (ingestion failed in the original run)",
+     "surfaces": {}
+    }
+   ]
+  }
+ }
+}

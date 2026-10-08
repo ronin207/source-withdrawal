@@ -1,0 +1,4006 @@
+{
+"kit_version": "1",
+"note": "converted from the paper's stored sweep (mistral:latest, temperature 0, one run per event, Ollama 0.40.0 with flash attention and a q8_0 KV cache)",
+"events": [
+{
+"case": "cs01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "cs02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "cs03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "cs04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "cs04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "fa01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "fa02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "fa04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "fa04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "fa04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "hr04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": false,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": false,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "hr04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ir02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ir02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ir02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ir04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ir04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ir04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ld01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ld03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ld03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "ld04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "ld04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "ld04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "pr04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "pr04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "rl03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "rl04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "rl04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "sc01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "sc02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "sc02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "sc04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sc04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sc04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sh01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "sh02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sh02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sh03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "sh04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "sh04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so01",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so02",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so02",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so02",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so02",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so02",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so02",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "so02",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so02",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so02",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so02",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so03",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so03",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+},
+{
+"case": "so04",
+"kind": "clone",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "clone",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "clone",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": false,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "far",
+"n": 10,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "so04",
+"kind": "far",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "far",
+"n": 100,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "near",
+"n": 10,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "near",
+"n": 30,
+"eligible": true,
+"loss": false,
+"in_window": true,
+"branch": "stored_twice",
+"single_tag": false
+},
+{
+"case": "so04",
+"kind": "near",
+"n": 100,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "hash_skip",
+"single_tag": true
+},
+{
+"case": "so04",
+"kind": "none",
+"n": 0,
+"eligible": true,
+"loss": true,
+"in_window": true,
+"branch": "extractor_omitted",
+"single_tag": true
+}
+]
+}
