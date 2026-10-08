@@ -1,0 +1,33 @@
+{
+ "case": "so02",
+ "n": 30,
+ "mode": "pass",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "3882090b07fd",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "extractor_omitted",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": false,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Enterprise Access Control Memory has active calendar code AMBER-SO02-MAINTAINED"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

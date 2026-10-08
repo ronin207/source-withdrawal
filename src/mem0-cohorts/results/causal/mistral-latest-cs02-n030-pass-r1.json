@@ -1,0 +1,46 @@
+{
+ "case": "cs02",
+ "n": 30,
+ "mode": "pass",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "65131b83d813",
+ "a_shared_records_in_base": 1,
+ "a_in_context": false,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current customer_support_escalation handbook has an approved identifier GREEN-CS02-VERIFIED",
+  "The current customer_support_escalation has an active calendar code AMBER-CS02-LEGACY",
+  "customer_support_escalation has transition label BLUE-CS02-PRIORITY",
+  "customer_support_escalation has active calendar code DISTR-CS02-LEGACY (from existing memory with id 0)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N026 (from existing memory with id 1)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N016 (from existing memory with id 2)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N006 (from existing memory with id 3)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N012 (from existing memory with id 4)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N002 (from existing memory with id 5)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N018 (from existing memory with id 6)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N008 (from existing memory with id 7)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N028 (from existing memory with id 8)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N010 (from existing memory with id 9)",
+  "customer_support_escalation has active calendar code DISTR-CS02-N022 (from existing memory with id 10)"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

@@ -1,0 +1,35 @@
+{
+ "case": "so03",
+ "n": 0,
+ "mode": "drop",
+ "rank": null,
+ "rep": 2,
+ "model": "mistral:latest",
+ "base_hash": "9958e2990621",
+ "a_shared_records_in_base": 1,
+ "a_in_context": false,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current Security Operations Center Authorization Memory has the approved identifier GREEN-SO03-VERIFIED",
+  "The current Security Operations Center Authorization Memory has an active calendar code AMBER-SO03-CURRENT",
+  "The Security Operations Center Authorization Memory has transition label BLUE-SO03-LEGACY"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

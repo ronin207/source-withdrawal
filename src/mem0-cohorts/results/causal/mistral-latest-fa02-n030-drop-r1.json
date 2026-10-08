@@ -1,0 +1,34 @@
+{
+ "case": "fa02",
+ "n": 30,
+ "mode": "drop",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "2d6438615037",
+ "a_shared_records_in_base": 1,
+ "a_in_context": false,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "Financial Audit Control Memory has the approved identifier GREEN-FA02-MATERIALITY",
+  "Financial Audit Control Memory has the active calendar code AMBER-FA02-THRESHOLD"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

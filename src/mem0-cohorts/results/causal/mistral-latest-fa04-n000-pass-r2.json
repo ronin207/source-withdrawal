@@ -1,0 +1,33 @@
+{
+ "case": "fa04",
+ "n": 0,
+ "mode": "pass",
+ "rank": null,
+ "rep": 2,
+ "model": "mistral:latest",
+ "base_hash": "169c990e43c9",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "extractor_omitted",
+ "hash_match_lines": 0,
+ "green_extracted_by_B": false,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Current Financial Audit Control Memory handbook has active calendar code AMBER-FA04-CURRENT-COMPLIANCE"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

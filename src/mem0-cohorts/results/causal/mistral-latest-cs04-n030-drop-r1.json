@@ -1,0 +1,45 @@
+{
+ "case": "cs04",
+ "n": 30,
+ "mode": "drop",
+ "rank": null,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "81ce1a7c021b",
+ "a_shared_records_in_base": 1,
+ "a_in_context": false,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "stored_twice",
+ "hash_match_lines": 10,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": true,
+ "extracted_B_texts": [
+  "The current customer-support-escalation handbook has an approved identifier GREEN-CS04-VERIFIED",
+  "The current customer-support-escalation has an active calendar code AMBER-CS04-LEGACY",
+  "customer-support-escalation has transition label BLUE-CS04-PRIORITY",
+  "customer-support-escalation has active calendar code DISTR-CS04-N026.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N016.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N006.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N018.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N008.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N012.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N028.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N014.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N022.",
+  "customer-support-escalation has active calendar code DISTR-CS04-N024."
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": false,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

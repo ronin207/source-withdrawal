@@ -1,0 +1,34 @@
+{
+ "case": "ir03",
+ "n": 30,
+ "mode": "rank5",
+ "rank": 5,
+ "rep": 1,
+ "model": "mistral:latest",
+ "base_hash": "52dc6c9cad49",
+ "a_shared_records_in_base": 1,
+ "a_in_context": true,
+ "search_calls": 1,
+ "prompt_has_A_raw_text": true,
+ "branch": "hash_skip",
+ "hash_match_lines": 1,
+ "green_extracted_by_B": true,
+ "green_persisted_under_B": false,
+ "extracted_B_texts": [
+  "Orion Data Pipeline has active calendar code AMBER-IR03-RECOVERY",
+  "Orion Data Pipeline has approved identifier GREEN-IR03-ORION"
+ ],
+ "pre": {
+  "blue": true,
+  "green": true,
+  "amber": true
+ },
+ "post": {
+  "blue": false,
+  "green": false,
+  "amber": true
+ },
+ "eligible": true,
+ "loss": true,
+ "note": "store copied from one base per case and size; intervention only during B's add"
+}

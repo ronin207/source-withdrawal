@@ -275,6 +275,9 @@ claim("A-pre", "Table 4", "pre-deletion, strict: probes", (69, 104), lambda: (an
 claim("A-pre-c", "Table 4", "pre-deletion, strict: cases", (24, 35), lambda: (ana("nativereader_strict_baseline_ANALYSIS.json")["n_strict_cases"], CASES35()))
 claim("A-rubric", "Table 4", "post-deletion rubric: probes, cases", (45, 14), lambda: (ana("nativereader_strict_human_ANALYSIS_v2.json")["rubric_confirmed_probes"], ana("nativereader_strict_human_ANALYSIS_v2.json")["n_rubric_cases"]))
 claim("A-strict", "Table 4", "post-deletion strict initial: probes, cases", (35, 11), lambda: (ana("nativereader_strict_human_ANALYSIS_v2.json")["strict_confirmed_probes"], ana("nativereader_strict_human_ANALYSIS_v2.json")["n_strict_cases"]))
+claim("A-seven", "04 answer", "initial strict pass: cases with all four probes confirmed (rubric: 8)", (7, 8),
+      lambda: (sum(1 for c in ana("nativereader_strict_human_ANALYSIS_v2.json")["per_case"].values() if c["strict_yes"] == 4),
+               sum(1 for c in ana("nativereader_strict_human_ANALYSIS_v2.json")["per_case"].values() if c["probes"] == 4)))
 claim("A-scripted", "Table 4", "post-deletion scripted: probes, cases", (32, 9), lambda: (ana("nativereader_strict_predicate_ANALYSIS.json")["strict_confirmed_probes"], ana("nativereader_strict_predicate_ANALYSIS.json")["n_strict_cases"]))
 claim("A-unused", "Table 4", "first sheet (unused): probes, cases", (5, 4), lambda: (ana("nativereader_strict_human_ANALYSIS_v1_secondary-qualifier-reading.json")["strict_confirmed_probes"], ana("nativereader_strict_human_ANALYSIS_v1_secondary-qualifier-reading.json")["n_strict_cases"]))
 claim("A-edge", "Table 4", "edge-only search: assertions / probes, cases", (0, 136, 34), lambda: (ana("nativereader_defaultsearch_AUTO.json")["post_probes_answer_contains_identifier"], ana("nativereader_defaultsearch_AUTO.json")["post_probes"], ana("nativereader_defaultsearch_AUTO.json")["stores_post"]))
@@ -297,6 +300,53 @@ def by_extractor() -> tuple:
 
 
 claim("A-extractor", "04 answer", "initial strict leaks by extractor: llama (k, n), gemma (k, n)", (9, 21, 2, 14), by_extractor)
+
+# ---- Causal retrieval-intervention test (04 "Is the retrieved window the cause?"; 06 window sweep) ------------
+def causal_events() -> dict:
+    import glob
+    d = {}
+    for f in glob.glob(str(RES_M / "causal" / "mistral-latest-*.json")):
+        e = json.loads(Path(f).read_text())
+        d[(e["case"], e["n"], e["mode"], e["rep"])] = e
+    assert len(d) == 440, f"expected 440 causal events, found {len(d)}"
+    return d
+
+
+def causal_loss(n: int, mode: str, rep: int = 1) -> tuple[int, int]:
+    es = [e for k, e in causal_events().items() if k[1:] == (n, mode, rep) and e["eligible"] and e["a_shared_records_in_base"] >= 1]
+    return sum(e["loss"] for e in es), len(es)
+
+
+def causal_sign_p(n: int, x: str, y: str) -> float:
+    import math
+    ev = causal_events()
+    cs = sorted({k[0] for k in ev})
+    b = sum(1 for c in cs if ev[(c, n, x, 1)]["loss"] and not ev[(c, n, y, 1)]["loss"])
+    c_ = sum(1 for c in cs if not ev[(c, n, x, 1)]["loss"] and ev[(c, n, y, 1)]["loss"])
+    m = b + c_
+    return 1.0 if m == 0 else min(1.0, 2 * sum(math.comb(m, i) for i in range(min(b, c_) + 1)) / 2 ** m)
+
+
+def causal_flagged() -> tuple[int, int, int, int]:
+    ev = causal_events()
+    cs = sorted({k[0] for k in ev})
+    fl = [c for c in cs if ev[(c, 0, "clearmsgs", 1)]["prompt_has_A_raw_text"]]
+    same = [c for c in cs if ev[(c, 0, "dropclear", 1)]["prompt_has_A_raw_text"]] == fl
+    un = [c for c in cs if c not in fl]
+    return len(fl), int(same), sum(ev[(c, 0, "clearmsgs", 1)]["loss"] for c in fl), sum(ev[(c, 0, "clearmsgs", 1)]["loss"] for c in un)
+
+
+claim("C-N0", "04 causal", "empty store: pass, drop, clearmsgs, dropclear losses (of 40 each)", ((32, 40), (1, 40), (9, 40), (0, 40)),
+      lambda: tuple(causal_loss(0, m) for m in ("pass", "drop", "clearmsgs", "dropclear")))
+claim("C-N30", "04 causal", "30 related memories: pass, drop, rank1, rank5, rank10 losses", ((9, 40), (2, 40), (12, 40), (14, 40), (10, 40)),
+      lambda: tuple(causal_loss(30, m) for m in ("pass", "drop", "rank1", "rank5", "rank10")))
+claim("C-p", "04 causal", "exact sign p: N=0 drop and clearmsgs vs pass below 0.001; N=30 drop vs pass 0.016; rank1/5/10 vs pass at least 0.25", (True, True, 0.016, True),
+      lambda: (causal_sign_p(0, "drop", "pass") < 0.001 and causal_sign_p(0, "clearmsgs", "pass") < 0.001, causal_sign_p(0, "dropclear", "pass") < 0.001,
+               round(causal_sign_p(30, "drop", "pass"), 3), all(causal_sign_p(30, r, "pass") >= 0.25 - 1e-9 for r in ("rank1", "rank5", "rank10"))))
+claim("C-flag", "04 causal", "raw phrase still in prompt: 22 events, same cases in both conditions, loss 4 of 22 flagged vs 5 of 18 others", (22, 1, 4, 5), causal_flagged)
+claim("C-repeat", "04 causal", "repeat of pass and of drop reproduces every outcome (40 of 40 each)", (True, True),
+      lambda: tuple(all(causal_events()[(c, 0, m, 1)]["loss"] == causal_events()[(c, 0, m, 2)]["loss"] for c in {k[0] for k in causal_events()}) for m in ("pass", "drop")))
+
 
 # ---- Not recomputable from the repo -----------------------------------------------------------------
 claim("NC-joint-rules", "04 sec:joint", "reference rules: 0 of 160 must-drop and 0 of 160 must-keep", NC,
