@@ -1,31 +1,39 @@
 \section{Problem Statement}
 \label{sec:problem}
-We formalise source-authorisation withdrawal after memory consolidation. 
+We formalize source-authorization withdrawal after memory consolidation. 
 
-\subsection{System and Authorisation Model}
+\subsection{System and Authorization Model}
 \label{sec:system-model}
-We consider an application that constructs memory from a set of distinguishable information sources $S$. A resulting memory object may therefore contain information derived from multiple sources and need not correspond one-to-one with any source.
 
-A trusted lifecycle authority determines which sources the application may currently use. Let $L \subseteq S$ denote this authorised set. A trusted application operator ingests authorised sources, maintains the memory state, and invokes the available maintenance operations when $L$ changes. A reader subsequently consumes information exposed by the memory system.
+\begin{figure}[t]
+  \centering
+  \input{figures/system-entities}
+  \caption{The five entities of the system model and the flows between them.}
+  \label{fig:entities}
+\end{figure}
 
-We study a withdrawal transition from $L_0$ to $L_1 = L_0 \setminus \{A\}$, where a previously authorised source $A$ is removed.
+We consider an application that constructs memory from information sources. Figure~\ref{fig:entities} shows the five entities and the flows between them that we assume in this work. 
+\begin{itemize}
+  \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document, a conversation log, a tool output, or a knowledge-base entry, and all information inside one source carries the source's authorization. In our experiments (Section~\ref{sec:method}), each source is a document in the style of an incident handover or a runbook.
+  \item \emph{Memory system}: the application that stores memory. It consolidates ingested sources into memory objects and keeps them in storage. It serves the objects through a retrieval interface and executes maintenance operations, including deletion, when the authorized set changes. A memory object may combine information derived from multiple sources.
+  \item \emph{Lifecycle authority}: a trusted party that determines which sources the application may currently use. Let $L \subseteq S$ denote this authorized set. The authority revises $L$ when the underlying permission changes, for example, after a role change, an employee's departure, the expiration of a contract or license, or a data-subject erasure request.
+  \item \emph{Application operator}: the party that runs the application (not the application itself). It may be a human administrator or an automated service. The operator ingests only authorized sources and invokes the available maintenance operations when $L$ changes.
+  \item \emph{Reader}: the party that consumes information exposed by the memory system. The reader could be a memory-augmented language-model agent that processes tasks over retrieved content, a human analyst querying the memory, or a downstream application that consumes retrieved objects.
+\end{itemize}
 
-Withdrawal changes which sources the application may use; it does not imply that propositions obtained from the withdrawn source have become false.
+We study a withdrawal event in which a previously authorized source $A$ is removed, so that $L_1 = L_0 \setminus \{A\}$. Withdrawal changes which sources the application may use.
 
-The policy considered here applies to applications in which continued use of a claim requires a justification composed only of currently authorised sources. This is one application policy rather than a universal memory requirement. Other applications may grant a derived artifact independent authorisation and permit its continued use after authorisation to an originating source is withdrawn.
-
-\paragraph{Trust assumptions.}
-The operator and the store are trusted. The operator receives the correct authorisation state and invokes the intended maintenance procedure, and the store executes that procedure as implemented. The reader is the party from whom content with no authorised justification must be withheld. It uses whatever the store serves it. We probe it cooperatively, so a measured leak rate lower-bounds what an adversarial reader with the same state and interface could extract. No party attacks the system. We do not consider a malicious operator or memory host, forged authorisation state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorisation transitions.
+The objective of our research is to observe what happens in the memory system when such a withdrawal event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host, forged authorization state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorization transitions. 
 
 \subsection{Claim-Support and Retention Semantics}
 \label{sec:retention}
-Authorisation applies to sources in $L$; retention is evaluated at the level of claims. A claim is an assertion that a proposition holds. It is distinct from both a storage record and a conditional rule. In particular, the presence of a rule of the form ``if $P$ and $Q$, then $c$'' does not by itself establish the claim $c$.
+Authorization applies to sources in $L$; retention is evaluated at the level of claims. A claim is an assertion that a proposition holds. It is distinct from both a storage record and a conditional rule. In particular, the presence of a rule of the form ``if $P$ and $Q$, then $c$'' does not by itself establish the claim $c$.
 
 For a claim $c$, let $\mathcal{J}(c)$ denote the family of source sets that are each sufficient to justify $c$ under the application's semantics. The store's record of which source wrote a memory object is its \emph{attribution}; $\mathcal{J}(c)$ is the claim's \emph{support}.
 
 Three cases recur in this paper. A claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$. A claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$. A claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
 
-Given the currently authorised source set $L$, the retention policy is
+Given the currently authorized source set $L$, the retention policy is
 \begin{equation}
 \operatorname{keep}(c,L)=1
 \quad\Longleftrightarrow\quad
@@ -33,7 +41,7 @@ Given the currently authorised source set $L$, the retention policy is
 \label{eq:retention}
 \end{equation}
 
-Authorisation and support are separate predicates: $A \in L$ states that source $A$ may be used, not that $A$ suffices to justify $c$.
+Authorization and support are separate predicates: $A \in L$ states that source $A$ may be used, not that $A$ suffices to justify $c$.
 
 We adopt this predicate from the assumption-based truth maintenance system of de Kleer~\cite{deKleer1986}, with sources in place of assumptions. The minimal elements of $\mathcal{J}(c)$ form the label of $c$, and $\operatorname{keep}$ evaluates it as a positive Boolean provenance expression over $L$~\cite{green2007}. 
 

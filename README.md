@@ -11,7 +11,7 @@ LaTeX source for the paper "Source Withdrawal in Consolidated Agent Memory" (ACM
 ## Layout
 
 - `main.tex`: main file (preamble, abstract, `\input` of sections).
-- `sections/01-intro.tex` … `07-conclusion.tex`: body sections.
+- `sections/intro.tex` … `conclusion.tex`: body sections.
 - `figures/system-model.tex`, `figures/mem0-cohorts.tex`: TikZ/pgfplots figures.
 - `refs.bib`: bibliography.
 - `acmart.cls`, `ACM-Reference-Format.bst`, `acmdatamodel.dbx`, `acmnumeric.bbx`, `acmnumeric.cbx`: ACM template files.

@@ -105,6 +105,7 @@
 \usepackage[normalem]{ulem}
 \usepackage{fontawesome5}
 \usetikzlibrary{positioning,arrows.meta,backgrounds,fit,calc,shadows,shapes.callouts,shapes.symbols}
+\input{pipeline-preamble.tex}  %% house TikZ style: palette and named box/arrow styles
 
 \usepackage{enumitem}
 
@@ -183,14 +184,13 @@
 %% This command processes the author and affiliation and title
 %% information and builds the first part of the formatted document.
 \maketitle
-\input{sections/01-intro}
-\input{sections/02-problem}
-\input{sections/03-method}
-\input{sections/04-evaluations}
-\input{sections/05-related}
-\input{sections/06-limitations}
-\input{sections/07-conclusion}
-
+\input{sections/intro}
+\input{sections/problem}
+\input{sections/method}
+\input{sections/evaluations}
+\input{sections/related}
+\input{sections/limitations}
+\input{sections/conclusion}
 
 %%
 %% The acknowledgments section is defined using the "acks" environment
