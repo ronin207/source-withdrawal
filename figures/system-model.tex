@@ -84,7 +84,7 @@
 \foreach \n in {r1a,r1b,r1c,r1d}{\draw[rule] (\n.south west) -- (\n.south east);}
 % \node[note=cW!85!black, below=3pt of card1] {GREEN kept only $A$'s tag; $B$'s duplicate was skipped};
 
-% withdrawal: one policy act, then a fork into two maintenance paths
+% revocation: one policy act, then a fork into two maintenance paths
 \draw[flowthick, -] ([xshift=2pt]card1.east) -- (12.6,3.8);
 \fill[txtdark!75] (12.6,3.8) circle (2.2pt);
 % card1 centre line is y=3.8 by construction: header 0.5 + four rows of 0.46 below a top at 4.97
@@ -120,7 +120,7 @@
 \node[note=txtdark!85, below=3pt of card4, text width=4.9cm, align=left] {\textcolor{cG!70!black}{\faCheck}\; \textbf{kept}: both sources recorded \hfill \textcolor{cG!70!black}{\faCheck}\; no summary carries $A$};
 \node[cardhdr=cS, text width=3.6cm] (h5) at (20.8,2.22) {\faRobot\; Reader \hfill {\tiny\mdseries after intervention}};
 \node[chatq] (q3) at ([xshift=4pt,yshift=-4pt]h5.south west) {What is the investigation label?};
-\node[chata=cG] (a3) at ([yshift=-3pt]q3.south east -| h5.east) [xshift=-4pt] {No record. \hfill {\tiny\textcolor{cG!70!black}{\textbf{withdrawn}}}};
+\node[chata=cG] (a3) at ([yshift=-3pt]q3.south east -| h5.east) [xshift=-4pt] {No record. \hfill {\tiny\textcolor{cG!70!black}{\textbf{revoked}}}};
 \node[chatq] (q4) at ([yshift=-3pt]a3.south west -| h5.west) [xshift=4pt] {What is the approved id?};
 \node[chata=cG] (a4) at ([yshift=-3pt]q4.south east -| h5.east) [xshift=-4pt] {It is \textbf{GREEN}. \hfill {\tiny\textcolor{cG!70!black}{\textbf{kept}}}};
 \coordinate (chatbot2) at ([yshift=-5pt]a4.south);
@@ -131,8 +131,8 @@
 \draw[flowthick] (12.6,3.8) to[out=-90,in=180] ([xshift=-2pt]card4.west);
 \draw[flowthick] ([xshift=2pt]card2.east) -- (card3.west |- card2.east);
 \draw[flowthick] ([xshift=2pt]card4.east) -- (card5.west |- card4.east);
-% the same L withdraws A: policy line from the L entity along the top, down onto the fork
-\node[font=\sffamily\scriptsize, text=txtdark, anchor=south east, align=center] at (12.3,3.98) {\textbf{$A$ withdrawn}\\[1pt]{\tiny $L=\{A,B\}\to\{B\}$}};
+% the same L revokes A: policy line from the L entity along the top, down onto the fork
+\node[font=\sffamily\scriptsize, text=txtdark, anchor=south east, align=center] at (12.3,3.98) {\textbf{$A$ revoked}\\[1pt]{\tiny $L=\{A,B\}\to\{B\}$}};
 
 \end{tikzpicture}%
 }

@@ -108,6 +108,9 @@
 \input{pipeline-preamble.tex}  %% house TikZ style: palette and named box/arrow styles
 
 \usepackage{enumitem}
+%% Left-aligned variant of a p{} column: ragged right, no hyphenation.
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
 
 %%
@@ -117,9 +120,9 @@
 %%
 %% The "title" command has an optional parameter,
 %% allowing the author to define a "short title" to be used in page headers.
-\title{Source Withdrawal in Consolidated Agent Memory}
+\title{Source Revocation in Consolidated Agent Memory}
 % Please make sure that the short title does not exceed the width of one column
-\renewcommand{\shorttitle}{Source Withdrawal in Consolidated Agent Memory}
+\renewcommand{\shorttitle}{Source Revocation in Consolidated Agent Memory}
 
 %%
 %% The "author" command and its associated commands are used to define
@@ -160,7 +163,7 @@
 %% The abstract is a short summary of the work to be presented in the
 %% article.
 \begin{abstract}
-  Agent-memory systems commonly delete by provenance: when a source is withdrawn, they remove objects attributed to that source. But provenance answers who produced an object, whereas correct withdrawal depends on which currently permitted sources independently suffice for each claim. These are not equivalent after consolidation. Deletion by source fails in both directions. We measure both failures on Graphiti and Mem0 under a stated retention policy. Graphiti keeps a withdrawn source's text inside a summary that other sources share. A model answering from the retained memory asserts the withdrawn text in 11 of 35 cases when retrieval serves entity summaries, and never from a store built from the other source alone. When two sources state one claim, Mem0 stores it once, under the first writer's tag. Withdrawing that writer loses the claim in 5 of 38 events on the common corpus and in 28 of 40 when the shared sentence is identical and the writer arrived first. Supplying each claim's sufficient source sets from ground truth removes the loss, 0 of 78 events against 28 of 78 under projected tag deletion. A model given only a consolidated note written without source tags recovers the support of 11 of 192 claims, against 184 with the sources visible. The support structure must be captured while the sources are present, or the sources retained.
+  Agent-memory systems commonly delete by provenance: when a source is revoked, they remove objects attributed to that source. But provenance answers who produced an object, whereas correct revocation depends on which currently permitted sources independently suffice for each claim. These are not equivalent after consolidation. Deletion by source fails in both directions. We measure both failures on Graphiti and Mem0 under a stated retention policy. Graphiti keeps a revoked source's text inside a summary that other sources share. A model answering from the retained memory asserts the revoked text in 11 of 35 cases when retrieval serves entity summaries, and never from a store built from the other source alone. When two sources state one claim, Mem0 stores it once, under the first writer's tag. revoking that writer loses the claim in 5 of 38 events on the common corpus and in 28 of 40 when the shared sentence is identical and the writer arrived first. Supplying each claim's sufficient source sets from ground truth removes the loss, 0 of 78 events against 28 of 78 under projected tag deletion. A model given only a consolidated note written without source tags recovers the support of 11 of 192 claims, against 184 with the sources visible. The support structure must be captured while the sources are present, or the sources retained.
 \end{abstract}
 
 %%
@@ -177,7 +180,7 @@
 %%
 %% Keywords. The author(s) should pick words that accurately describe
 %% the work being presented. Separate the keywords with commas.
-\keywords{agent memory, source withdrawal, revocation, memory consolidation, data provenance, truth maintenance, over-redaction, LLM agents}
+\keywords{agent memory, source revocation, memory consolidation, data provenance, truth maintenance, over-redaction, LLM agents}
 
 
 %%
@@ -185,10 +188,10 @@
 %% information and builds the first part of the formatted document.
 \maketitle
 \input{sections/intro}
-\input{sections/problem}
-\input{sections/method}
-\input{sections/evaluations}
 \input{sections/related}
+\input{sections/method}
+% \input{sections/problem}
+\input{sections/evaluations}
 \input{sections/limitations}
 \input{sections/conclusion}
 

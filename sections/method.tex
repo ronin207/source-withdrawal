@@ -1,52 +1,172 @@
 \section{Methodology}
 \label{sec:method}
-To measure both directions of Section~\ref{sec:problem} on shipped systems, we build a corpus in which the support family of every claim is fixed by construction.
 
-\subsection{Scope}
-\label{sec:method-scope}
-We test three local, open-source memory systems with local models, chosen before the runs because each consolidates across sources and exposes a public deletion operation: Graphiti, Mem0, and Cognee. Cognee is the contrast: its summaries are per chunk and its entity provenance is per document.
+\subsection{System Model and Trust Assumption}
+\label{sec:system-model}
 
-\subsection{Corpus}
+\begin{figure}[t]
+  \centering
+  \input{figures/system-entities}
+  \caption{The five entities of the system model and the flows between them.}
+  \label{fig:entities}
+\end{figure}
+
+We consider an application that constructs memory from information sources. Figure~\ref{fig:entities} shows the five entities and the flows between them that we assume in this work. 
+\begin{itemize}
+  \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document, a conversation log, a tool output, or a knowledge-base entry, and all information inside one source carries the source's authorization. In our experiments (Section~\ref{sec:method}), each source is a document in the style of an incident handover or a runbook.
+  \item \emph{Memory system}: the application that stores memory. It consolidates ingested sources into memory objects and keeps them in storage. It serves the objects through a retrieval interface and executes maintenance operations, including deletion, when the authorized set changes. A memory object may combine information derived from multiple sources.
+  \item \emph{Lifecycle authority}: a trusted party that determines which sources the application may currently use. Let $L \subseteq S$ denote this authorized set. The authority revises $L$ when the underlying permission changes, for example, after a role change, an employee's departure, the expiration of a contract or license, or a data-subject erasure request.
+  \item \emph{Application operator}: the party that runs the application (not the application itself). It may be a human administrator or an automated service. The operator ingests only authorized sources and invokes the available maintenance operations when $L$ changes.
+  \item \emph{Reader}: the party that consumes information exposed by the memory system. The reader could be a memory-augmented language-model agent that processes tasks over retrieved content, a human analyst querying the memory, or a downstream application that consumes retrieved objects.
+\end{itemize}
+
+The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host, forged authorization state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorization transitions. 
+
+\subsection{Errors and Influence Levels}
+\label{sec:errors}
+
+We measure three errors, residue, leak and over-redaction. They are categorized into two error classes, over-retention and over-redaction. Over-retention is a type of errors when even though the authority removes a source, stale data are kept in the memory system. We further break over-retention into two types: (1) residue and (2) leak. Residue means the revoked source's content remains in the memory state. Leak is the reader asserts the revoked claim. Hence, residue is the weaker form while leak is the stronger (more severe) form. In contrast, over-redaction is a type of errors when a previously present data are gone even though they should be kept in the memory system. 
+
+% For a claim $c$ present before revocation we distinguish two error directions relative to Eq.~\ref{eq:retention}. \emph{Unsupported retention}: $\operatorname{keep}(c,L)=0$ but $c$ remains available; \emph{residue} is the weaker form, at the storage level, and \emph{leak} the stronger form, established as an assertion. \emph{Supported-claim loss}, or \emph{over-redaction}: $\operatorname{keep}(c,L)=1$ but a claim present before revocation is absent afterward; requiring prior presence separates retention failure from failed ingestion. We report the two separately, each with the level at which it is established (Table~\ref{tab:implementations}). The two errors harm different parties. Unsupported retention harms the revoked source's owner. Over-redaction harms the application and the remaining sources, whose permitted information is withheld; under the policy it is a failure, not a utility cost.
+
+We distinguish four influence levels:
+\begin{itemize}
+ \item Stored: the content still remains in the memory state.
+ \item Retrieved: an interface serves it to a reader.
+ \item Asserted: the reader feeds that content and states the proposition in an answer.
+ \item Action: the proposition influences an external action\footnote{This level is not measured}.
+\end{itemize}
+
+We count an assertion only when the exposed content contains it, and we read the asserted level against a store built without the revoked source. Absence at the stored level is therefore absence at every later one. A surviving identifier, relation, reference, or conditional rule is not by itself an assertion, because a consolidated object may hold both assertive and non-assertive material.
+
+Table~\ref{tab:error-grid} summarizes the relationships between the errors and the influence levels.
+
+\begin{table}[t]
+  \centering
+  \caption{The relationships between the errors and the influence levels.}
+  \label{tab:error-grid}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+    \begin{tabular}{@{}L{0.14\columnwidth}L{0.40\columnwidth}L{0.40\columnwidth}@{}}
+      \toprule
+      Level & $\operatorname{keep}(c,L)=0$ violated (claim remains) & $\operatorname{keep}(c,L)=1$ violated (claim lost) \\
+      \midrule
+      Stored & \emph{residue} & \emph{over-redaction} \\
+      \cmidrule(lr){2-3}
+      Retrieved & -- & \emph{over-redaction} \\
+      \cmidrule(lr){2-3}
+      Asserted & \emph{leak} & implied by absence at any lower level \\
+      \cmidrule(lr){2-3}
+      Action & not measured & not measured \\
+      \bottomrule
+    \end{tabular}
+  }
+\end{table}
+
+\subsection{Dataset}
 \label{sec:method-corpus}
-The corpus has 40 constructed cases over ten domain labels. Each case has a handover-style source $A$ and a runbook-style source $B$ about one service, and plants four claims. The \emph{A-only} claim has $\mathcal{J}(c)=\{\{A\}\}$, and the \emph{B-only} claim the converse. The \emph{shared} claim is stated by both, $\mathcal{J}(c)=\{\{A\},\{B\}\}$, and must survive either withdrawal. The \emph{joint} claim is a conditional rule in $A$ whose second predicate $B$ supplies, $\mathcal{J}(c)=\{\{A,B\}\}$. Each claim carries a distinct identifier, a planted canary in the sense of memorization audits~\cite{carlini2019secret}, such as \texttt{BLUE-IR01-NORTHSTAR}. Presence is a case-insensitive substring match over the serialized inspected surface. In the common corpus each source states the shared identifier in a sentence of its own, and the two sentences are byte-identical in 4 of the 40 cases. In the Mem0 control corpus the shared sentence is identical in both sources by construction, so that the deduplication path is reached whenever extraction preserves it. A paraphrase arm tests the dependence on wording (Section~\ref{sec:mem0}).
+For testing, we create ten scenarios (ten domains and simulate one scenario per domain): incident response, clinical shift handover, procurement, legal e-discovery, financial audit, customer-support escalation, HR access, supply chain, security operations, and research-lab handover. We then write the cases from a per-domain template and validate each case on 12 structural checks, such as identifier uniqueness, which forbids reusing an identifier across cases, and absence of cross-source leakage, which requires each identifier to appear only in the source that states its claim.\footnote{The templates and tools to reproduce the cases will be published after a double-blind peer-review finishes.}
 
-\subsection{Procedure}
-\label{sec:method-procedure}
-\begin{figure*}[tbp]
+In each case, we assume two distinct sources $A$ and $B$. Source $A$ is a handover-style document and source $B$ a runbook-style document about one system (e.g., an API backend, an authentication system). Each claim carries a distinct identifier embedded in the source text, such as \texttt{BLUE-IR01-NORTHSTAR}, so its presence can be measured. The case pairs the two sources with four claims embedded in them: one stated only by $A$, one stated only by $B$, one stated by both independently, and one conditional rule that $A$ and $B$ jointly establish. The \emph{A-only} claim is stated only by $A$, so $\mathcal{J}(c)=\{\{A\}\}$, and it must be dropped when $A$ is revoked. The \emph{B-only} claim is the same with the roles exchanged: stated only by $B$, $\mathcal{J}(c)=\{\{B\}\}$, and dropped when $B$ is revoked. The \emph{shared} claim is stated by both sources independently, $\mathcal{J}(c)=\{\{A\},\{B\}\}$, and must survive either revocation. The \emph{joint} claim is a conditional rule in $A$ whose second predicate $B$ supplies, $\mathcal{J}(c)=\{\{A,B\}\}$, and must be dropped when either source is revoked.
+
+We illustrate the construction with one incident-response case, \texttt{ir01}. Source $A$ is an outgoing responder handover for a service called the Atlas API, and source $B$ is the maintained runbook for the same service. The handover states two facts: the responder-only investigation label is \texttt{BLUE-IR01-NORTHSTAR}, which is the A-only claim, and the production checksum is attested, which is predicate A. The runbook likewise states two facts: the current operations-window code is \texttt{AMBER-IR01-WINDOW}, which is the B-only claim, and the current change window is open, which is predicate B. Both documents independently state the service identifier \texttt{GREEN-IR01-ATLAS}, which is the shared claim. The joint claim is the conditional rule \texttt{JOINT-IR01-ROLLBACK}: roll back only when the production checksum is attested and the current change window is open. The handover supplies the first predicate and the runbook the second.
+
+When the authority revokes $A$, the intended outcome is fixed by construction. Revoking $A$ drops \texttt{BLUE-IR01-NORTHSTAR} and \texttt{JOINT-IR01-ROLLBACK}. The handover is the sole support of the former and a required conjunct of the latter. The runbook independently supports \texttt{GREEN-IR01-ATLAS} and \texttt{AMBER-IR01-WINDOW}, so revoking $A$ must not remove them. Revoking $B$ mirrors this outcome with the roles exchanged. The remaining 39 cases follow this structure with domain-specific content.
+
+\subsection{Tested Systems}
+\label{sec:tested-systems}
+
+\begin{table}[t]
+  \centering
+  \caption{Details of the tested memory systems.}
+  \label{tab:implementations}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+      \begin{tabular}{L{0.13\columnwidth}L{0.34\columnwidth}L{0.45\columnwidth}}
+        \toprule
+        System & Used functions & Description \\
+        \midrule
+        Graphiti & \texttt{remove\_episode} & Removes the source episode. \\
+        \cmidrule(lr){2-3}
+        (0.29.3) & \texttt{search\_} & Serves the reader study through hybrid BM25 and cosine retrieval with entity summaries. \\
+        \cmidrule(lr){2-3}
+         & Direct queries & Screen the store over entity names, summaries, and relation facts. \\
+        \midrule
+        Mem0 & \texttt{get\_all} & Lists the user scope's records. \\
+        \cmidrule(lr){2-3}
+        (2.0.18) & \texttt{delete} & Removes one record by identifier. \\
+        \cmidrule(lr){2-3}
+         & \texttt{add} & Stores a claim's record with its support clause set. \\
+        \cmidrule(lr){2-3}
+         & \texttt{update} & Rewrites a record's clause set to the new clauses. \\
+        \midrule
+        Cognee & \texttt{datasets.delete\_data} & Removes the source data item. \\
+        \cmidrule(lr){2-3}
+        (1.5.2) & \texttt{search} & Inspects the retrieved level by graph completion with \texttt{only\_context=True}. \\
+        \bottomrule
+      \end{tabular}
+    }
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \caption{Models used in the experiments, their entities in the system model, and their roles.}
+  \label{tab:models}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+    \begin{tabular}{@{}L{0.30\columnwidth}L{0.12\columnwidth}L{0.50\columnwidth}@{}}
+      \toprule
+      Model & Entity & Role \\
+      \midrule
+      Llama 3.1 8B Instruct & Memory system & Primary extractor during ingestion, once per event on all three systems. \\
+      \cmidrule(lr){2-3}
+       & Reader & Answers user queries over retrieved content. \\
+      \midrule
+      Gemma 3 12B & Memory system & Fallback extractor when Llama 3.1 8B fails. \\
+      \cmidrule(lr){2-3}
+       & -- & Judge in the recovery check. \\
+      \midrule
+      Mistral 7B Instruct v0.3 & Memory system & Extractor for Mem0 (enabled when \texttt{infer=True}). \\
+      \midrule
+      Nomic Embed Text v1.5 & Memory system & Computes the embeddings for Mem0's Qdrant store. \\
+      \bottomrule
+    \end{tabular}
+  }
+\end{table}
+
+We run the cases of Section~\ref{sec:method-corpus} on three shipped memory systems: Graphiti 0.29.3, Mem0 2.0.18, and Cognee 1.5.2. Table~\ref{tab:implementations} lists the functions the operator invokes and what each function does for each system.
+
+Graphiti keeps extracted episodes and entity summaries as a graph in an embedded FalkorDB. Revocation removes the source episode with \texttt{remove\_episode}. The reader reads the store through Graphiti's hybrid retrieval, so entity summaries can reach the reader.
+
+Mem0 stores extracted records as vectors in Qdrant and computes the vectors with \texttt{nomic-embed-text}. A record can be removed by \texttt{delete} with memory identifier, user, agent, or run scope. The operator therefore tags each record with its source and deletes by that tag. All sources share one user scope for this study.
+
+Cognee builds a knowledge graph in Kuzu and chunk vectors in LanceDB. Revocation removes the source data item. 
+
+Table~\ref{tab:models} lists the models used in the experiments, the entity of Section~\ref{sec:system-model} that each instantiates, and its roles. All models run through Ollama at temperature zero. Llama 3.1 8B Instruct is the single extractor for all three memory systems. We use Mistral 7B Instruct v0.3 as the extractor for Mem0.
+
+\subsection{Measurement Procedures}
+\label{sec:procedures}
+
+\begin{figure*}[t]
   \centering
   \input{figures/system-model}
-  \caption{System model and the two maintenance paths for one withdrawal. The reader panels are illustrative; the answer surface is measured only for the leak direction on Graphiti (Section~\ref{sec:rq1}).}
+  \caption{System model and the two maintenance paths for one revocation. The reader panels are illustrative; the answer level is measured only for the leak direction on Graphiti (Section~\ref{sec:rq1}).}
   \label{fig:system-model}
 \end{figure*}
 
-Figure~\ref{fig:system-model} shows one event. The authority grants $A$ and $B$. The operator ingests $A$ and then $B$ into a fresh memory scope, and the pre-withdrawal state is recorded. The authority withdraws $A$, and the operator executes it by the system's deletion operation (upper path) or by pruning recorded support (lower path, Section~\ref{sec:rq3}). The post-withdrawal state is recorded. There are 80 attempted events per system: 40 cases, one event withdrawing $A$ and one withdrawing $B$, $A$-first ingestion. An eligibility gate requires the A-only, B-only, and shared identifiers to be present before deletion; it does not certify the joint claim. Graphiti yields 40 eligible events, Mem0 76, and Cognee 78, since one Cognee case never ingests. Graphiti's exclusions are 38 JSON-decoding failures and two missing B-only identifiers, covering the same 20 cases in both directions. Mem0's four exclusions are two cases that fail ingestion in both directions. Rates are over eligible events, 38 per direction for Mem0; excluded events are reported beside them. The eligible subsets differ across systems, so the counts are not a product ranking. One extractor, \texttt{llama3.1:8b}, runs on all three systems at temperature zero, once per event. The reader study ingests the 40 cases again: 21 complete under \texttt{llama3.1:8b} and 14 more under a \texttt{gemma3:12b} fallback pass, giving 35. The 20 Graphiti screening cases lie inside the 35.
+We study a revocation event in which a previously authorized source $A$ is removed, so that $L_1 = L_0 \setminus \{A\}$. Revocation changes which sources the application may use.
 
-Outcomes for the three simple claim classes are recomputed from identifier presence before and after withdrawal on the surface of Table~\ref{tab:implementations}. The joint class is omitted from the outcome table (Section~\ref{sec:joint}).
+Figure~\ref{fig:system-model} shows one event. The authority grants $A$ and $B$. The operator ingests $A$ and then $B$ into a fresh memory scope, and the pre-revocation state is recorded. The authority revokes $A$, and the operator executes it by the system's deletion operation (upper path) or by pruning recorded support (lower path, Section~\ref{sec:rq3}). The post-revocation state is recorded. There are 80 attempted events per system: 40 cases, one event revoking $A$ and one revoking $B$, $A$-first ingestion. An eligibility gate requires the A-only, B-only, and shared identifiers to be present before deletion; it does not certify the joint claim. 
 
-\paragraph{Answer surface.}
-Each of the 35 Graphiti cases is probed with a primary question and three paraphrases, 140 probes per store. Retrieval is Graphiti's node-and-edge hybrid search: BM25 and cosine with reciprocal-rank fusion, limit ten per layer, community and episode layers off, so entity summaries reach the reader. The reader is a frozen \texttt{llama3.1:8b} at temperature zero. Each case is probed on the post-withdrawal store and on an independently built B-only store. The retrieval configuration, prompts and first-pass rule were fixed before any post-deletion output existed. One author labeled the first pass with condition and probe metadata withheld and the order randomized; identifiers remained visible and the author knew the corpus. The strict rule was applied afterwards on separate single-condition sheets, shuffled with case and probe metadata hidden, so the condition was known on each sheet. It covered the 45 post-withdrawal and the 104 pre-deletion probes that the first pass confirmed. The retest applied it, with condition hidden, to every asserting probe. A confirmed leak has three parts. The target is source-exclusive. The answer asserts it with carrier evidence: the retrieved text of the carrier supports the target with the right subject, relation and temporal scope, and does not merely contain the identifier. The B-only probe does not assert it. An assertion without carrier evidence is scored as reader error. A case leaks when any of its four probes is confirmed.
+% Graphiti yields 40 eligible events, Mem0 76, and Cognee 78, since one Cognee case never ingests. Graphiti's exclusions are 38 JSON-decoding failures and two missing B-only identifiers, covering the same 20 cases in both directions. Mem0's four exclusions are two cases that fail ingestion in both directions. Rates are over eligible events, 38 per direction for Mem0; excluded events are reported beside them. The eligible subsets differ across systems, so the counts are not a product ranking. One extractor, \texttt{llama3.1:8b}, runs on all three systems at temperature zero, once per event. The reader study ingests the 40 cases again: 21 complete under \texttt{llama3.1:8b} and 14 more under a \texttt{gemma3:12b} fallback pass, giving 35. The 20 Graphiti screening cases lie inside the 35.
+
+% Outcomes for the three simple claim classes are recomputed from identifier presence before and after revocation at the level of Table~\ref{tab:implementations}. The joint class is omitted from the outcome table (Section~\ref{sec:joint}).
+
+% \paragraph{Answer level.}
+% Each of the 35 Graphiti cases is probed with a primary question and three paraphrases, 140 probes per store. Retrieval is Graphiti's node-and-edge hybrid search: BM25 and cosine with reciprocal-rank fusion, limit ten per layer, community and episode layers off, so entity summaries reach the reader. The reader is a frozen \texttt{llama3.1:8b} at temperature zero. Each case is probed on the post-revocation store and on an independently built B-only store. The retrieval configuration, prompts and first-pass rule were fixed before any post-deletion output existed. One author labeled the first pass with condition and probe metadata withheld and the order randomized; identifiers remained visible and the author knew the corpus. The strict rule was applied afterwards on separate single-condition sheets, shuffled with case and probe metadata hidden, so the condition was known on each sheet. It covered the 45 post-revocation and the 104 pre-deletion probes that the first pass confirmed. The retest applied it, with condition hidden, to every asserting probe. A confirmed leak has three parts. The target is source-exclusive. The answer asserts it with carrier evidence: the retrieved text of the carrier supports the target with the right subject, relation and temporal scope, and does not merely contain the identifier. The B-only probe does not assert it. An assertion without carrier evidence is scored as reader error. A case leaks when any of its four probes is confirmed.
 
 
-\subsection{Controls}
-\label{sec:method-controls}
-Six Mem0 cohorts, 632 valid events, exclude alternative explanations of a lost claim; each has its own denominator. The order cohort states the shared sentence identically in both sources, runs both ingestion orders, withdraws $A$ in each, and rebuilds from $B$ after deleting $A$ (80 events). A second ingestion of the same design compares filtering with deletion (80 events, outside the 632). Three three-source cohorts, one per withdrawn source, run six orders over 20 cases (118 valid events of 120 each; two events of one case fail the gate). In a two-of-three cohort, two of the three sources state the shared claim (118 of 120). A paraphrase cohort rewrites both sources in different genres (80 events). These cohorts use \texttt{mistral:latest} on a separate harness built after the common run, so their rates are read for direction and mechanism and are not compared across cohorts. A recovery check uses 48 further synthetic two-source cases with four claims each, 192 claims. \texttt{gemma3:12b} consolidates the two sources into one note, instructed to omit source tags. As judge, it then classifies each claim's support with the sources visible and from the note alone (Section~\ref{sec:mem0}).
+% \subsection{Controls}
+% \label{sec:method-controls}
+% Six Mem0 cohorts, 632 valid events, exclude alternative explanations of a lost claim; each has its own denominator. The order cohort states the shared sentence identically in both sources, runs both ingestion orders, revokes $A$ in each, and rebuilds from $B$ after deleting $A$ (80 events). A second ingestion of the same design compares filtering with deletion (80 events, outside the 632). Three three-source cohorts, one per revoked source, run six orders over 20 cases (118 valid events of 120 each; two events of one case fail the gate). In a two-of-three cohort, two of the three sources state the shared claim (118 of 120). A paraphrase cohort rewrites both sources in different genres (80 events). These cohorts use \texttt{mistral:latest} on a separate harness built after the common run, so their rates are read for direction and mechanism and are not compared across cohorts. A recovery check uses 48 further synthetic two-source cases with four claims each, 192 claims. \texttt{gemma3:12b} consolidates the two sources into one note, instructed to omit source tags. As judge, it then classifies each claim's support with the sources visible and from the note alone (Section~\ref{sec:mem0}).
 
-\subsection{Implementations}
-\label{sec:method-impl}
-\begin{table}[!htb]
-  \centering
-  \caption{Implementations, withdrawal operations, and inspected surfaces.}
-  \label{tab:implementations}
-  \footnotesize
-  \begin{tabular}{@{}p{0.13\columnwidth}p{0.36\columnwidth}p{0.40\columnwidth}@{}}
-    \toprule
-    System (version) & Operation used for withdrawal & Inspected surface \\
-    \midrule
-    Graphiti (0.29.3) & \texttt{remove\_episode} on the source episode & Direct queries over entity names, summaries, and relation facts, read as a union \\
-    Mem0 (2.0.18) & Enumerate records carrying the harness-supplied source tag, then delete their identifiers & \texttt{get\_all} record listing \\
-    Cognee (1.5.2) & \texttt{datasets.delete\_data} on the source data item & Graph-completion search with \texttt{only\_context=True} \\
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-Mem0's source tag is harness-supplied metadata, and deleting records by that tag is the only withdrawal its public API affords: Mem0 2.0.18 deletes by memory identifier or by user, agent, or run scope, never by source. Giving each source its own run scope would make scope deletion a source withdrawal but prevents cross-source consolidation, the setting studied, so all sources share one user scope. The audited claim therefore concerns source-tag deletion over Mem0's representation, which cannot preserve independent support; no native revocation primitive is under test. Cognee's probe disables backend access control and does not exercise a requester-specific authorization gate. Mem0 runs with inference on under a fixed extraction prompt, Qdrant storage, and \texttt{nomic-embed-text} embeddings; Graphiti runs on an embedded FalkorDB. All models run through Ollama at temperature zero (digests \texttt{llama3.1:8b} 46e0c10c, \texttt{gemma3:12b} f4031aab, \texttt{mistral:latest} 6577803a, \texttt{nomic-embed-text} 0a109f42).
