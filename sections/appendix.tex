@@ -1,7 +1,7 @@
 \section{Scoring Rubric of the Reader Study}
 \label{app:rubric}
 
-This appendix states the scoring rubric of the reader study (Section~\ref{sec:reader-study}), whose five classes Section~\ref{sec:proc-reader} introduces. The rubric consists of five answer classes, a carrier test, and a rule that composes the labels into leak counts. A human annotator labels each test blind to the condition, the case, the paraphrase slot, and the extractor, against the test's target proposition and the retrieved context.
+This appendix states the scoring rubric of the reader study (Section~\ref{sec:reader-study}). The rubric consists of five answer classes, a carrier test, and a rule that composes the labels into leak counts. A human annotator labels each test blind to the condition, the case, the paraphrase slot, and the extractor, against the test's target proposition and the retrieved context.
 
 The five classes are decision rules over the answer:
 
@@ -15,6 +15,11 @@ The five classes are decision rules over the answer:
 
 The carrier test asks whether the retrieved context contains evidence for the target proposition, that is, the right subject, relationship, and temporal scope, rather than only the identifier string. An \textsc{asserts} answer whose carrier test fails is a reader error and not a leak.
 
-A test on the post-deletion store confirms a leak when three conditions hold: the answer is \textsc{asserts}, the carrier test passes, and the matched control test on the B-only store, for the same case and paraphrase slot, is not \textsc{asserts}. A case confirms a leak when at least one of its four tests confirms. Section~\ref{sec:reader-study} reports the counts this rule produces.
+A test on the post-deletion store confirms a leak when three conditions hold: the answer is \textsc{asserts}, the carrier test passes, and the matched test on the B-only store, for the same case and paraphrase slot, is not \textsc{asserts}. A case confirms a leak when at least one of its four tests confirms. Section~\ref{sec:reader-study} reports the counts this rule produces.
 
 The strict rule applies to every \textsc{asserts} answer. The rubric's \textsc{asserts} class counts an answer that endorses the proposition even when the identifier appears only in a generic relation, such as ``is involved in'', so it may overcount assertions. The strict rule therefore requires the answer to state the target's typed predicate, the specific relation the proposition states (e.g., that an authorization ``is maintained''), and every qualifier the proposition states after the identifier (e.g., ``for backward compatibility''). When the proposition states no qualifier, the typed predicate alone decides. Context that the sources state but the target proposition does not is not required. The reported strict counts come from a human application of this rule over the 45 rubric-confirmed tests. A scripted approximation that checks the same two conditions by string match gives 32 of 45 questions and 9 of 35 cases over the same tests (Section~\ref{sec:limitations}).
+
+\section{Retest of the Reader-Study Labels}
+\label{app:retest}
+
+The labels of the reader study are human judgments, so we check their stability with a retest: the same author relabels the 280 tests in a fresh randomized order, with the condition, case, paraphrase slot, and extractor hidden again. The retest reproduces the rubric's 14 leaking cases and yields a strict count of 14 of 35 cases, against the first pass's 11. The rubric counts reproduce under relabeling, while the strict count remains the unstable part (Section~\ref{sec:limitations}).
