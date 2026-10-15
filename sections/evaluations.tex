@@ -5,7 +5,7 @@ We report the outcomes of the experiments described in the previous section and 
 
 \subsection{Marker Screening (RQ1)}
 \label{sec:rq1}
-\begin{table}[tbp]
+\begin{table}[t]
   \centering
   \caption{Marker screening on the common corpus, $A$-first ingestion, at each system's inspected level (Table~\ref{tab:implementations}); Graphiti's edge sub-level alone is reported in Section~\ref{sec:graphiti}.}
   \label{tab:screening}
@@ -23,7 +23,7 @@ We report the outcomes of the experiments described in the previous section and 
   \end{tabular}
 \end{table}
 
-Table~\ref{tab:screening} shows marker screening on the common corpus with $A$-first ingestion, at each system's inspected level. We read the table by revocation direction. The third and fourth columns show the exclusive marker that remains (residue). The fifth and sixth report the shared marker that is lost (over-redaction). Graphiti keeps the revoked source's exclusive identifier in 15 of 20 events after deleting $A$ and 12 of 20 after deleting $B$, and it loses no shared identifier. Mem0 keeps the exclusive identifier in 2 of 38 events and loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it. Cognee shows neither error at its retrieved level. Hence, we investigate Graphiti's residue and Mem0's over-redaction further in Sections~\ref{sec:graphiti} and~\ref{sec:mem0}.
+Table~\ref{tab:screening} shows marker screening on the common corpus with $A$-first ingestion, at each system's inspected level. We read the table by revocation direction. The third and fourth columns show the exclusive marker that remains (residue). The fifth and sixth report the shared marker that is lost (over-redaction). Graphiti keeps the revoked source's exclusive identifier in 15 of 20 events after deleting $A$ and 12 of 20 after deleting $B$, and it loses no shared identifier. Mem0 keeps the exclusive identifier in 2 of 38 events and loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it. Cognee shows neither error at its retrieved level. We found that over-retention and over-redaction are the memory system dependent issues. Hence, we investigate Graphiti's residue and Mem0's over-redaction further in Sections~\ref{sec:graphiti} and~\ref{sec:mem0}.
 
 \subsection{Reader Study (RQ1)}
 \label{sec:reader-study}
@@ -57,15 +57,15 @@ The counts in Table~\ref{tab:reader-study} come from the summary-serving route o
 
 \subsection{Code Trace (RQ2)}
 \label{sec:graphiti}
-Screening and the reader study leave two findings to explain: residue in Graphiti's shared entity summaries and loss in Mem0's deduplicated records. In the code trace (Section~\ref{sec:proc-trace}), we explain the residue.
+In the code trace (Section~\ref{sec:proc-trace}), we investigate why the shared entity summaries keep the residue in Graphiti.
 
-In case \texttt{ir01}, $A$ states the investigation label, whose marker is \texttt{BLUE-\allowbreak IR01-\allowbreak NORTHSTAR}. Before deletion, the label appears in its own entity and in the summary of the shared \texttt{Atlas API} entity, which correctly states that the service has that label. After $A$'s episode is deleted, the label entity and its edge disappear, and the shared summary still holds the assertion: one matching node, zero matching edges.
+Before the code trace, let us pick up an case \texttt{ir01}, $A$ states the investigation label, whose marker is \texttt{BLUE-\allowbreak IR01-\allowbreak NORTHSTAR}. Before deletion, the label appears in its own entity and in the summary of the shared \texttt{Atlas API} entity, which correctly states that the service has that label. After we delete $A$'s episode, the label entity and its edge disappear, and the shared summary still holds the assertion (i.e., one matching node and zero matching edges).
 
-The library's \texttt{remove\_episode} (graphiti-core 0.29.3, unmodified) explains this. It deletes edges anchored to the episode and nodes mentioned by exactly one episode, and it does not regenerate surviving shared summaries. The same procedure also deletes an edge whenever the removed episode is first on the edge's episode list. A later episode whose restatement the extractor resolves to the existing edge is appended to that list and gets no edge of its own.
+The library's \texttt{remove\_episode} (graphiti-core 0.29.3) explains this. It deletes edges anchored to the episode and nodes mentioned by exactly one episode, and it does not regenerate surviving shared summaries. The same procedure also deletes an edge whenever the removed episode is first on the edge's episode list. A later episode whose restatement the extractor resolves to the existing edge is appended to that list and gets no edge of its own.
 
-The trace classifies the surviving occurrences over the screening stores. In 5 of 20 eligible revoke-$A$ events and 1 of 20 revoke-$B$ events, no edge carrying the shared identifier survives, although its node and summary do. In the other 15 revoke-$A$ events, $B$'s restatement had produced an edge of its own, which survives. Whether a reader still asserts the claim from the surviving node and summary was not tested. In the reader study, the carrier is a node summary in all 11 leaking cases and in none an edge. On the same 35 stores, the revoked identifier remains in a node summary after deletion in 20 cases, and the 11 leaking cases are among them.
+In the trace, we classify the surviving occurrences over the screening stores. In 5 of 20 eligible revoke-$A$ events and 1 of 20 revoke-$B$ events, no edge carrying the shared identifier survives, although its node and summary do. In the other 15 revoke-$A$ events, $B$'s restatement had produced an edge of its own, which survives. We did not test whether a reader still asserts the claim from the surviving node and summary. In the reader study, the carrier is a node summary in all 11 leaking cases and in none an edge. On the same 35 stores, the revoked identifier remains in a node summary after deletion in 20 cases, and the 11 leaking cases are among them.
 
-Graphiti's residue has a traced cause and no tested intervention. Regenerating every surviving summary that the episode contributed to would cost one model call per affected node and needs an answer-level check.
+In summary, Graphiti's residue comes from \texttt{remove\_episode}, which never regenerates a shared summary that the revoked episode contributed to. Graphiti does not provide an operation that repairs the store afterward. Regenerating every surviving summary that the episode contributed to would cost one model call per affected node and would need an answer-level check.
 
 \subsection{Mem0 Study (RQ2)}
 \label{sec:mem0}
@@ -97,11 +97,11 @@ The joint identifier sits inside $A$'s conditional rule, so a surviving occurren
 \label{sec:rq3}
 The Mem0 study attributes the shared-claim loss to the store's missing support attribution. In the attribution test, we test whether supplying every sufficient source set and pruning at revocation removes the loss. What the pruning leaves is the second question, and Proposition~\ref{prop:carrier} identifies where to look.
 
-In the intervention, we store each claim with its source sets, $\{\{A\}\}$, $\{\{A\},\{B\}\}$, or $\{\{A,B\}\}$, in place of one tag. At revocation, we remove every clause containing $A$, delete a record only when no clause remains, and serve only records with a clause inside $L$. The intervention uses Mem0's public add, update, delete, and list calls. If every record's stored clause set equals $\mathcal{J}(c)$, pruning clauses containing $A$ and serving records with a clause inside $L$ computes $\operatorname{keep}(c, L \setminus \{A\})$ exactly. The variants below supply or assume this equality rather than infer it. The interpreted outcomes cover single-source clauses only. Table~\ref{tab:variants} lists the three variants.
+In the attribution test, we store each claim with its source sets, $\{\{A\}\}$, $\{\{A\},\{B\}\}$, or $\{\{A,B\}\}$, in place of one tag. At revocation, we remove every clause containing $A$, delete a record only when no clause remains, and serve only records with a clause inside $L$. The test uses Mem0's public add, update, delete, and list calls. If every record's stored clause set equals $\mathcal{J}(c)$, pruning clauses containing $A$ and serving records with a clause inside $L$ computes $\operatorname{keep}(c, L \setminus \{A\})$ exactly. The variants below supply or assume this equality rather than infer it. The interpreted outcomes cover single-source clauses only. Table~\ref{tab:variants} lists the three variants.
 
 \begin{table}[tbp]
   \centering
-  \caption{The intervention's three variants.}
+  \caption{The three variants of the attribution test.}
   \label{tab:variants}
   \footnotesize
   \begin{tabular}{@{}p{0.19\columnwidth}p{0.19\columnwidth}p{0.14\columnwidth}p{0.12\columnwidth}p{0.18\columnwidth}@{}}
