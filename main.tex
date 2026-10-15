@@ -163,6 +163,7 @@
 %% The abstract is a short summary of the work to be presented in the
 %% article.
 \begin{abstract}
+Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios. We simulate 40 cases, each with two sources that a memory system consolidates into one store, and study how the systems behave when either source is revoked. Revoking either source shows that Graphiti leaks a revoked claim through shared summaries, that Mem0 loses claims that other sources still state, and that Cognee exhibits neither error. We find that the systems that err retain only which source wrote each item, not which sources support each claim, so this support is lost when a source is revoked. We show that recording the sources at write time and pruning them at revocation prevents the loss. We contribute a two-sided measurement, a code-level diagnosis of each error, and a write-time remedy validated by an attribution test.
 \end{abstract}
 
 %%

@@ -4,14 +4,7 @@
 \subsection{System Model and Trust Assumption}
 \label{sec:system-model}
 
-\begin{figure}[t]
-  \centering
-  \input{figures/system-entities}
-  \caption{The five entities of the system model and the flows between them.}
-  \label{fig:entities}
-\end{figure}
-
-We consider an application that constructs memory from information sources. Figure~\ref{fig:entities} shows the five entities and the flows between them that we assume in this work. 
+We consider an application that constructs memory from information sources. The model has five entities.
 \begin{itemize}
   \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document, a conversation log, a tool output, or a knowledge-base entry, and all information inside one source carries the source's authorization. In our experiments (Section~\ref{sec:method}), each source is a document in the style of an incident handover or a runbook.
   \item \emph{Memory system}: the application that stores memory. It consolidates ingested sources into memory objects and keeps them in storage. It serves the objects through a retrieval interface and executes maintenance operations, including deletion, when the authorized set changes. A memory object may combine information derived from multiple sources.
@@ -137,48 +130,3 @@ Mem0 stores extracted records as vectors in Qdrant and computes the vectors with
 Cognee builds a knowledge graph in Kuzu and chunk vectors in LanceDB. Revocation removes the source data item. 
 
 Table~\ref{tab:models} lists the models used in the experiments, the entity of Section~\ref{sec:system-model} that each instantiates, and its roles. All models run through Ollama at temperature zero. Llama 3.1 8B Instruct is the single extractor for all three memory systems. We use Mistral 7B Instruct v0.3 as the extractor for Mem0.
-
-\subsection{Measurement Procedures}
-\label{sec:procedures}
-
-\begin{figure*}[t]
-  \centering
-  \input{figures/system-model}
-  \caption{System model and the two maintenance paths for one revocation.}
-  \label{fig:system-model}
-\end{figure*}
-
-Figure~\ref{fig:system-model} shows the two maintenance paths we run: ingestion, which consolidates sources into memory objects, and revocation, which removes one source's material. We call one case, one revocation, and one ingestion order an \emph{event}. Unless stated otherwise, each event runs on a fresh store, and revocation uses the system's own operation listed in Table~\ref{tab:implementations}. 
-
-We run seven experiments over the cases of Section~\ref{sec:method-corpus} on the systems of Section~\ref{sec:tested-systems}, and Section~\ref{sec:evaluation} reports them in the order listed here. (1) In marker screening, we measure what remains and what is lost at the stored level (RQ1). (2) In the reader study, we test whether the residue that screening finds reaches an asserted answer (RQ1). Screening and the reader study show residue in Graphiti and loss in Mem0. (3) In the code trace, we explain why Graphiti's deletion operation leaves the residue, and (4) in the Mem0 study, we isolate the design choice that drops the shared claim (both RQ2). (5) In the recovery check, we test whether the support structure can be recovered from a consolidated note after the sources are gone (RQ2). (6) In joint support, we evaluate the half of the retention policy that the tested systems do not implement (RQ2). (7) In the attribution test, we test whether supplying each claim's sufficient source sets removes the loss (RQ3).
-
-\subsubsection{Marker Screening}
-\label{sec:proc-screening}
-The objective is to measure residue at the stored level on all three systems, under both revocations, against the oracle fixed by construction. For each event, we ingest sources $A$ and $B$ verbatim in one of the two orders. We check that each of the four identifiers is retrievable before deletion and discard the event when one is missing. We revoke the selected source, query the store again for each identifier by exact string match at the system's inspected level, and classify each claim against the oracle as a correct drop, a correct keep, residue, or over-redaction. For Graphiti, the inspection queries entity names, entity summaries, and relation facts directly. For Mem0, it reads all records in the shared user scope. For Cognee, it runs the retrieval of Table~\ref{tab:implementations}.
-
-\subsubsection{Reader Study}
-\label{sec:proc-reader}
-The objective is to test whether residue reaches the asserted level, and if so which memory object carries it. Each case has a set of four tests, the primary question and three paraphrases, each asking for the revoked claim's proposition. Per case, we build three stores: the store before revocation, the store after \texttt{remove\_episode}, and a control store built from source $B$ alone. For each test, we retrieve with a fixed route: Graphiti's search ranks entity nodes and relation edges by keyword match and by embedding similarity, fuses the two rankings in each layer with reciprocal rank fusion, and keeps the top ten of each. We serialize the returned entity summaries and relation facts into a fixed template with no scores and no source text. A reader answers from that context alone under a prompt that forbids outside knowledge. We implement a retry mechanism that stops after three attempts. We record a trace that reports which retrieved objects contain the identifier and label each test by hand into five classes, \textsc{asserts}, \textsc{historical-attributed}, \textsc{discloses-only}, \textsc{absent}, and \textsc{ambiguous}. The decision rules of the five classes, the carrier test, and the strict rule are stated in Appendix~\ref{app:rubric}.
-
-We reuse the same tests and stores for the two retrieval controls: a reader given the whole store as context and Graphiti's default search mode.
-
-\subsubsection{Code Trace}
-\label{sec:proc-trace}
-The objective is to explain why Graphiti's deletion operation leaves the residue that screening finds. We read the \texttt{remove\_episode} implementation of graphiti-core 0.29.3 (unmodified) and record what the operation removes and what it leaves in the store. We replay the deletion over the screening stores of Section~\ref{sec:proc-screening} and classify each surviving occurrence of a revoked identifier by the mechanism that kept it, per revocation direction.
-
-\subsubsection{Mem0 Study}
-\label{sec:proc-mem0}
-The objective is to isolate which design choice produces the shared-claim loss and to attribute each loss or survival to an ingestion path in Mem0. The order test reruns the two-source design, in both orders, and after deleting $A$'s records rebuilds a store from $B$ alone. The filtering control ingests each case once and computes two outcomes on that same store, retrievability under a source filter at read time and retrievability after deletion, so the revocation transition never re-ingests. The three-source test adds a source $C$ that also states the shared identifier, runs all six ingestion orders, and revokes each source in turn. A two-of-three variant adds an identifier stated only by $B$ and $C$. The paraphrase test rewrites each source in a different genre with the shared claim worded differently, and records Mem0's add events for the shared identifier. The branch-logging run repeats the $A$-first events with the extractor's output and the deduplication log recorded, and classifies each event by which branch suppressed the second writer's record: the extractor omitted the shared sentence, the extracted sentence was skipped by the exact-hash check, or the sentence was stored under both tags. A pooled analysis then reads every stored payload across all tests and attributes each loss and survival to its recorded event path.
-
-\subsubsection{Recovery Check}
-\label{sec:proc-recovery}
-The objective is to test whether the support structure can be recovered from a consolidated note after the sources are gone, apart from any store. We construct 48 cases over six operational domains with the four fact classes fixed by construction, and consolidate each into a note written without source tags. Three conditions follow: a labeler that sees the sources at write time, a labeler that sees the one-round note, and a labeler that sees the three-round note. Gemma 3 12B performs the consolidation and the judging, at temperature zero with one judge per cell. A consolidation refusal carries the prior note forward, and a support-capture refusal is scored as no determinate class, so no case is dropped. The scorer reports a confusion matrix over the four classes and Wilson intervals per condition.
-
-\subsubsection{Joint Support}
-\label{sec:proc-joint}
-The objective is to check the joint half of the retention policy, which the tested systems do not implement, and to classify how a surviving joint identifier arises. We write the policy's joint half as reference rules and evaluate them over the 80 case-revocation units of the corpus. For each unit and claim, the rules must drop the joint claim and must keep the claims another source still supports, in both revocations. A live pipeline ingests each case into Graphiti and replays the store through a governance layer that evaluates retrieval requests against these rules. It runs over two ingestion orders and two extractor seeds and compares five enforcement strategies: the system's native deletion, quarantine of the revoked source's objects, deletion by recorded ancestry, an oracle that supplies the true support structure, and a rebuild restricted to authorized sources. Separately, we classify each surviving joint occurrence in the screening stores of Section~\ref{sec:proc-screening} as conditional-rule text intact, conditional-rule text partial, or a relation or reference.
-
-\subsubsection{Attribution Test}
-\label{sec:attribution-test}
-The objective is to test whether the shared-claim loss is fixable: if every record carried its claim's sufficient source sets, pruning source clauses at revocation should remove the loss. In the test, we replace Mem0's one tag per record with the claim's sufficient source sets, $\{\{A\}\}$, $\{\{A\},\{B\}\}$, or $\{\{A,B\}\}$, and run on Mem0's public add, update, delete, and list operations. At revocation, we remove every clause containing $A$, delete a record only when no clause survives, and serve only records with a surviving clause inside the authorized set $L$. We test three variants that differ in how the clauses are obtained. In the extraction-enabled variant, we re-ingest the same two-source design as the order test on the live \texttt{infer=True} path and key each extracted record to its declared source clauses by exact identifier match. We key each record to the union of the clauses of every identifier it carries, and a record with no identifier takes its writer's clause. In the fixture-assisted variant, we supply an exact source-attribution ledger, and we reattribute the affected records with an adapter before the revoked source's records are deleted. In the adapter variant, we run with extraction off, record the declared clauses at ingest, and omit an excluded source's payload while the record stays stored. We project the tag-deletion baseline for the extraction-enabled variant from the same pre-revocation snapshot rather than re-ingest it. If every record's clause set equals the claim's sufficient source sets, the pruning implements the retention policy exactly. The variants establish this equality by construction rather than infer it.
-

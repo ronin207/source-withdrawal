@@ -80,24 +80,8 @@ The library's \texttt{remove\_episode} (graphiti-core 0.29.3) explains this. It 
 \label{sec:mem0}
 The Mem0 study isolates the design choice that produces the shared-claim loss and attributes each loss or survival to an ingestion path in Mem0. The identifier screening of Section~\ref{sec:rq1} found the over-redaction: Mem0 loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it. The candidate cause is the store's attribution: each record carries the tag of the call that wrote it, and deletion acts on that tag, so whether the shared claim keeps a second writer may depend on which source entered the store first. Three runs pursue this cause. The order test re-ingests the two-source design with its three simple claims, the A-only, B-only, and shared claims, once per ingestion order, $A$ before $B$ and $B$ before $A$, with everything else fixed, and after deleting $A$'s records rebuilds a store from $B$ alone. The filtering test ingests each case once and computes two outcomes on that same store, retrievability under a source filter at read time and retrievability after deletion, so the revocation transition never re-ingests. The branch-logging run repeats the $A$-first events with the extractor's output and the deduplication log recorded, and classifies each event by which branch suppressed the second writer's record: the extractor omitted the shared sentence, the extracted sentence was skipped by the exact-hash check, or the sentence was stored under both tags. A pooled analysis then reads every stored payload across all tests and attributes each loss and survival to its recorded event path.
 
-Table~\ref{tab:mem0-order} reports the shared-claim loss for each Mem0 test and revocation. The Lost column counts the valid events that lost the shared identifier, over all valid events in the condition. Deleting $A$ loses the shared claim in 28 of 40 events when $A$ was ingested first and in 0 of 40 events when second. The exclusive identifier is absent in all 80 events, and a rebuild from $B$ keeps the shared and B-only claims in 80 of 80 events. The 28-against-0 asymmetry between the two ingestion orders is the effect that the rest of this study isolates. In all 28 $A$-first losses, the pre-deletion store holds one record of the shared claim, tagged \texttt{source-A} only, and the loss coincides with that condition in all 40 $A$-first events. The memory records therefore never held the second writing.
+In the order test, deleting $A$ loses the shared claim in 28 of 40 events when $A$ was ingested first and in 0 of 40 events when $A$ was ingested second. The exclusive identifier is absent in all 80 events, and a rebuild from $B$ keeps the shared and B-only claims in 80 of 80 events. The 28-against-0 asymmetry between the two ingestion orders is the effect that the rest of this study isolates. In all 28 $A$-first losses, the pre-deletion store holds one record of the shared claim, tagged \texttt{source-A} only, and the loss coincides with that condition in all 40 $A$-first events. The memory records therefore never held the second writing.
 
-
-\begin{table}[t]
-  \centering
-  \caption{Shared-claim loss by ingestion order across the Mem0 tests.}
-  \label{tab:mem0-order}
-  % \resizebox{.95\columnwidth}{!}{
-  \begin{tabular}{@{}llr@{}}
-    \toprule
-    Test & Revocation & Lost \\
-    \midrule
-    Order (40 cases) & $A$ revoked, ingested first & 28/40 \\
-                     & $A$ revoked, ingested second & 0/40 \\
-    \bottomrule
-  \end{tabular}
-  % }
-\end{table}
 
 \subsection{Recovery Check (RQ2)}
 \label{sec:recovery}
