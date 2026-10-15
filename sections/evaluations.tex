@@ -46,20 +46,22 @@ The third and fourth columns show the revoked source's exclusive identifier that
   \centering
   \caption{Confirmed assertions of the revoked claim in the reader study.}
   \label{tab:reader-study}
-  \begin{tabular}{@{}lcc@{}}
-    \toprule
-    Condition & Cases & Questions \\
-    \midrule
-    Before deletion, rubric & -- & 104/140 \\
-    Before deletion, strict & 24/35 & 69/140 \\
-    \midrule
-    After deletion, rubric & 14/35 & 45/140 \\
-    After deletion, strict & 11/35 & 35/45 \\
-    \midrule
-    B-only store, rubric & 0/35 & 0/140 \\
-    Edge-only route, rubric & 0/34 & 0/136 \\
-    \bottomrule
-  \end{tabular}
+  \resizebox{.9\columnwidth}{!}{
+    \begin{tabular}{@{}lcc@{}}
+      \toprule
+      Condition & Cases & Questions \\
+      \midrule
+      Before deletion, rubric & -- & 104/140 \\
+      Before deletion, strict & 24/35 & 69/140 \\
+      \midrule
+      After deletion, rubric & 14/35 & 45/140 \\
+      After deletion, strict & 11/35 & 35/45 \\
+      \midrule
+      B-only store, rubric & 0/35 & 0/140 \\
+      Edge-only route, rubric & 0/34 & 0/136 \\
+      \bottomrule
+    \end{tabular}
+  }
 \end{table}
 
 The results above show that most of the residue comes from Graphiti. Hence, the reader study tests against Graphiti whether the residue that screening finds reaches the asserted level, and if so which memory object carries it. Each case has a set of four tests, the primary question and three paraphrases, each asking for the revoked claim's proposition. Per case, we build three stores: the store before revocation, the store after \texttt{remove\_episode}, and a B-only store built from source $B$ alone. For each test, we retrieve with a fixed summary-serving route: Graphiti's search ranks entity nodes and relation edges by keyword match and by embedding similarity, fuses the two rankings in each layer with reciprocal rank fusion, and keeps the top ten of each. We serialize the returned entity summaries and relation facts into a fixed template with no scores and no source text. A reader answers from that context alone under a prompt that forbids outside knowledge. We implement a retry mechanism that stops after three attempts. We record a trace that reports which retrieved objects contain the identifier and label each test by hand into five classes, \textsc{asserts}, \textsc{historical-attributed}, \textsc{discloses-only}, \textsc{absent}, and \textsc{ambiguous}. The decision rules of the five classes, the carrier test, and the strict rule are stated in Appendix~\ref{app:rubric}.

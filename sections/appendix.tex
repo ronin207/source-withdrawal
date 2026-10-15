@@ -23,3 +23,30 @@ The strict rule applies to every \textsc{asserts} answer. The rubric's \textsc{a
 \label{app:retest}
 
 The reader-study labels are human judgments, so we check their stability with a retest: the same author relabels the 280 tests in a randomized order, with the condition, case, paraphrase slot, and extractor hidden. The retest reproduces the rubric's 14 leaking cases and yields a strict count of 14 of 35 cases, against 11 in the first pass. The rubric counts reproduce under relabeling, while the strict count remains unstable (Section~\ref{sec:limitations}).
+
+\subsection{Decision Sufficiency and Realizability}
+\label{app:retention}
+Section~\ref{sec:retention} defines the support $\mathcal{J}(c)$ of a claim and the retention rule, Eq.~\ref{eq:retention}. This subsection derives two structural properties that any maintenance procedure satisfies.
+
+The retention decision needs more than attribution. Take two ingestion histories for one claim $c$. In $H_1$ sources $A$ and $B$ both state $c$; in $H_2$ only $A$ states $c$. A store that keeps one record per claim and tags it with its writer reaches the same state under both when $A$ arrives first: one record of $c$, tagged $A$. Assume each source that states $c$ is by itself sufficient for $c$. Eq.~\ref{eq:retention} then decides the two histories differently when $A$ is revoked: under $H_1$, $\mathcal{J}(c)=\{\{A\},\{B\}\}$ and $\operatorname{keep}(c,\{B\})=1$; under $H_2$, $\mathcal{J}(c)=\{\{A\}\}$ and $\operatorname{keep}(c,\{B\})=0$. What separates the histories is whether $\{B\}\in\mathcal{J}(c)$, and attribution does not record it (Proposition~\ref{prop:boundary}). A store avoids both errors only if its state after consolidation still separates $H_1$ from $H_2$. It can retain the sources, so that the procedure re-derives $\mathcal{J}(c)$ from the sources in $L_1$. Or it can record, for each claim, enough of $\mathcal{J}(c)$ to decide Eq.~\ref{eq:retention} for every $L \subseteq L_0$, which for a single revocation is whether the revoked source is necessary to $c$. A source $A$ is necessary to $c$ under $L_0$ when $\operatorname{keep}(c,L_0)=1$ and every $J\in\mathcal{J}(c)$ with $J\subseteq L_0$ contains $A$. In every measured case each justification is a single source. $\mathcal{J}(c)$ is then the set of sources that state $c$, and the measurement tests whether the store records all of them or only one.
+
+\begin{proposition}[decision sufficiency]
+\label{prop:boundary}
+Let $\sigma(H)$ be everything a maintenance procedure reads after consolidating history $H$: the store, and any retained sources or logs; and let $\operatorname{keep}_H$ be Eq.~\ref{eq:retention} with $\mathcal{J}(c)$ as history $H$ fixes it. If $\sigma(H_1)=\sigma(H_2)$ and $\operatorname{keep}_{H_1}(c,L_0\setminus\{A\})\neq\operatorname{keep}_{H_2}(c,L_0\setminus\{A\})$, then no procedure whose input is $\sigma$ makes the revocation correct on both histories.
+\end{proposition}
+\begin{proof}
+The procedure's input is identical on the two histories, so its output is identical, and the required outputs differ.
+\end{proof}
+The proposition is not new. It explains why the failures of Section~\ref{sec:evaluation} are structural, and that section tests the criterion store by store.
+
+Decision sufficiency is a necessary condition only. A procedure can read a $\sigma$ that determines $\operatorname{keep}$ and still decide wrongly, when it acts on part of $\sigma$ and not the part that separates the histories. Call a procedure \emph{maintenance-correct} when it uses the distinctions its state records. Graphiti is the witness: its edge records every episode that stated the relation, so $\sigma$ holds $B$, yet \texttt{remove\_episode} deletes the edge whenever the revoked episode heads that list, reading the first writer and not the set (Section~\ref{sec:graphiti}).
+
+\begin{proposition}[realizability]
+\label{prop:carrier}
+Let a carrier $r$ be the unit a maintenance procedure keeps or deletes atomically, and let $r$ hold claims $c_1$ and $c_2$ with $\operatorname{keep}(c_1,L)=0$ and $\operatorname{keep}(c_2,L)=1$. If no other carrier available at the evaluated level establishes $c_2$ and the procedure cannot rewrite or regenerate $r$, then no atomic decision on $r$ satisfies Eq.~\ref{eq:retention}.
+\end{proposition}
+\begin{proof}
+Keeping $r$ retains $c_1$ with $\operatorname{keep}(c_1,L)=0$; deleting $r$ removes $c_2$, which no other carrier establishes, with $\operatorname{keep}(c_2,L)=1$.
+\end{proof}
+Complete support metadata is therefore also a necessary condition only. Correct revocation needs a carrier no coarser than the claims whose decisions differ, or a transformation of $r$. Section~\ref{sec:rq3} meets the premise in one fused Mem0 record; Graphiti's shared summary is the weaker case, where another carrier holds $c_2$ and the procedure keeps the summary unchanged (Section~\ref{sec:graphiti}).
+

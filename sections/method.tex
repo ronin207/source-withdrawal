@@ -13,7 +13,26 @@ We consider an application that constructs memory from information sources. The 
   \item \emph{Reader}: the party that consumes information exposed by the memory system. The reader could be a memory-augmented language-model agent that processes tasks over retrieved content, a human analyst querying the memory, or a downstream application that consumes retrieved objects.
 \end{itemize}
 
-The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host, forged authorization state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorization transitions. 
+The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host, forged authorization state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorization transitions.
+
+\subsection{Claim-Support and Retention Semantics}
+\label{sec:retention}
+The system model fixes the entities and the trust assumption. The errors of Section~\ref{sec:errors} are evaluated at the level of claims, so we first define claims, their support, and the retention rule. A claim is an assertion that a proposition holds. It is distinct from both a storage record and a conditional rule. In particular, the presence of a rule of the form ``if $P$ and $Q$, then $c$'' does not by itself establish the claim $c$.
+
+For a claim $c$, let $\mathcal{J}(c)$ denote the family of source sets that are each sufficient to justify $c$ under the application's semantics. The store's record of which source wrote a memory object is its \emph{attribution}; $\mathcal{J}(c)$ is the claim's \emph{support}.
+
+Three cases recur in this paper. A claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$. A claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$. A claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
+
+Given the currently authorized source set $L$, the retention policy is
+\begin{equation}
+  \operatorname{keep}(c,L)=1
+  \quad\Longleftrightarrow\quad
+  \exists J \in \mathcal{J}(c) \text{ such that } J \subseteq L.
+  \label{eq:retention}
+\end{equation}
+Authorization and support are separate predicates: $A \in L$ states that source $A$ may be used, not that $A$ suffices to justify $c$.
+
+We adopt this predicate from the assumption-based truth maintenance system of de Kleer~\cite{deKleer1986}, with sources in place of assumptions. The minimal elements of $\mathcal{J}(c)$ form the label of $c$, and $\operatorname{keep}$ evaluates it as a positive Boolean provenance expression over $L$~\cite{green2007}. We restrict the formulation to positive, monotone support; negation, overrides and declassification require a richer model.
 
 \subsection{Errors and Influence Levels}
 \label{sec:errors}
