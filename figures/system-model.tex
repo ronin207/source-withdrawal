@@ -94,7 +94,7 @@
 
 
 % ---- native path (top) ----
-\node[hdr, anchor=south] at (14.2,7.42) {Retained · deletion};
+\node[hdr, anchor=south] at (14.2,7.42) {Retained · deletion (wrong)};
 \node[cardhdr=gray, text width=5.0cm] (h2) at (14.2,7.12) {\faDatabase\; Memory system $S$ \hfill {\tiny\mdseries delete records tagged $A$ · after}};
 \node[rowdim, below=0pt of h2] (r2a) {\sout{investigation label BLUE} \hfill {\tiny support $\{A\}$ · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};
 \node[rowlost, below=0pt of r2a] (r2b) {\sout{service id GREEN} \hfill {\tiny support $\{A\}$,$\{B\}$ · attribution \dotA} \;\textcolor{cW!85!black}{\faExclamationTriangle}};
@@ -112,7 +112,7 @@
 \begin{scope}[on background layer]\node[card, fit=(h3)(q1)(a1)(q2)(a2)(chatbot)] (card3) {};\end{scope}
 
 % ---- adapter path (bottom) ----
-\node[hdr, anchor=south] at (14.2,3.12) {Retained · declared support};
+\node[hdr, anchor=south] at (14.2,3.12) {Retained · support-based (correct)};
 \node[cardhdr=gray, text width=5.0cm] (h4) at (14.2,2.82) {\faDatabase\; Memory system $S$ \hfill {\tiny\mdseries prune clauses containing $A$ · after}};
 \node[rowdim, below=0pt of h4] (r4a) {\sout{investigation label BLUE} \hfill {\tiny support $\{A\}$ · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};
 \node[row, below=0pt of r4a] (r4b) {service id \textbf{GREEN} \hfill {\tiny support $\{A\}$,$\{B\}$ $\to$ \textcolor{cB!85!black}{$\{B\}$} · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};

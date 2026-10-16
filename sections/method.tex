@@ -1,27 +1,36 @@
 \section{Methodology}
 \label{sec:method}
 
+\begin{figure*}[t]
+  \centering
+  \resizebox{\linewidth}{!}{
+    \input{figures/system-model}
+  }
+  \caption{System model and the correct and wrong paths for a revocation.}
+  \label{fig:system-model}
+\end{figure*}
+
 \subsection{System Model and Trust Assumption}
 \label{sec:system-model}
 
 We consider an application that constructs memory from information sources. The model has five entities.
 \begin{itemize}
-  \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document, a conversation log, a tool output, or a knowledge-base entry, and all information inside one source carries the source's authorization. In our experiments (Section~\ref{sec:method}), each source is a document in the style of an incident handover or a runbook.
+  \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document or a conversation log, and all information inside one source carries the source's authorization. 
   \item \emph{Memory system}: the application that stores memory. It consolidates ingested sources into memory objects and keeps them in storage. It serves the objects through a retrieval interface and executes maintenance operations, including deletion, when the authorized set changes. A memory object may combine information derived from multiple sources.
-  \item \emph{Lifecycle authority}: a trusted party that determines which sources the application may currently use. Let $L \subseteq S$ denote this authorized set. The authority revises $L$ when the underlying permission changes, for example, after a role change, an employee's departure, the expiration of a contract or license, or a data-subject erasure request.
-  \item \emph{Application operator}: the party that runs the application (not the application itself). It may be a human administrator or an automated service. The operator ingests only authorized sources and invokes the available maintenance operations when $L$ changes.
-  \item \emph{Reader}: the party that consumes information exposed by the memory system. The reader could be a memory-augmented language-model agent that processes tasks over retrieved content, a human analyst querying the memory, or a downstream application that consumes retrieved objects.
+  \item \emph{Authority}: a trusted party that determines which sources the application may currently use. The authority revises the authorized set $L (\subseteq S)$ when the permission changes, e.g., after a role change or an erasure request.
+  \item \emph{Operator}: the party that runs the application (not the application itself). It may be a human administrator or an automated service. The operator ingests only authorized sources and invokes the available maintenance operations when $L$ changes.
+  \item \emph{Reader}: the party that consumes information exposed by the memory system, e.g., a memory-augmented agent, a human analyst, or a downstream application.
 \end{itemize}
 
-The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host, forged authorization state, cryptographic enforcement, adversarial multi-tenant isolation, or concurrent authorization transitions.
+The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host.
 
 \subsection{Claim-Support and Retention Semantics}
 \label{sec:retention}
-The system model fixes the entities and the trust assumption. The errors of Section~\ref{sec:errors} are evaluated at the level of claims, so we first define claims, their support, and the retention rule. A claim is an assertion that a proposition holds. It is distinct from both a storage record and a conditional rule. In particular, the presence of a rule of the form ``if $P$ and $Q$, then $c$'' does not by itself establish the claim $c$.
+The system model fixes the entities and the trust assumption. We first define our terms, namely claim, support, and attribution. A claim is an assertion that a proposition holds. For example, the statement that a service's current change window is open is a claim. For a claim $c$, let $\mathcal{J}(c)$ denote the sets of sources that each establish $c$, and call $\mathcal{J}(c)$ the claim's \emph{support}. 
+We test three types of support in our study: (1) a claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$, (2) a claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$ and a claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
+Finally, the store's record of which source wrote each memory object is that object's \emph{attribution}. 
 
-For a claim $c$, let $\mathcal{J}(c)$ denote the family of source sets that are each sufficient to justify $c$ under the application's semantics. The store's record of which source wrote a memory object is its \emph{attribution}; $\mathcal{J}(c)$ is the claim's \emph{support}.
-
-Three cases recur in this paper. A claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$. A claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$. A claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
+We describe a claim, a support, and an attribution using Figure~\ref{fig:system-model}, which shows an end-to-end example of a revocation with one correct path and one wrong path. First, the memory system consolidates sources $A$ and $B$ into its memory, and each ingested object carries the attribution of the source whose ingestion call wrote it. In the memory system, each row shows the claim, the support that the retention policy requires for it, and the attribution that the store records; the summary row, which the system derives from the ingested objects, shows no support or attribution of its own. Consolidation may merge the sources' material into one object, so the object's attribution names the ingestion that produced it even when several sources state the same claim. On the revocation path, the authority removes source $A$ from $L$ and the system executes its maintenance operation over the stored objects. The deletion path decides on the attribution alone and is the wrong path, whereas the support-based path decides on each claim's recorded support and is the correct path, so the same GREEN record survives there although its attribution is still $A$. 
 
 Given the currently authorized source set $L$, the retention policy is
 \begin{equation}
@@ -37,9 +46,7 @@ We adopt this predicate from the assumption-based truth maintenance system of de
 \subsection{Errors and Influence Levels}
 \label{sec:errors}
 
-We measure three errors, residue, leak and over-redaction. They are categorized into two error classes, over-retention and over-redaction. Over-retention is a type of errors when even though the authority removes a source, stale data are kept in the memory system. We further break over-retention into two types: (1) residue and (2) leak. Residue means the revoked source's content remains in the memory state. Leak is the reader asserts the revoked claim. Hence, residue is the weaker form while leak is the stronger (more severe) form. In contrast, over-redaction is a type of errors when a previously present data are gone even though they should be kept in the memory system. 
-
-% For a claim $c$ present before revocation we distinguish two error directions relative to Eq.~\ref{eq:retention}. \emph{Unsupported retention}: $\operatorname{keep}(c,L)=0$ but $c$ remains available; \emph{residue} is the weaker form, at the storage level, and \emph{leak} the stronger form, established as an assertion. \emph{Supported-claim loss}, or \emph{over-redaction}: $\operatorname{keep}(c,L)=1$ but a claim present before revocation is absent afterward; requiring prior presence separates retention failure from failed ingestion. We report the two separately, each with the level at which it is established (Table~\ref{tab:implementations}). The two errors harm different parties. Unsupported retention harms the revoked source's owner. Over-redaction harms the application and the remaining sources, whose permitted information is withheld; under the policy it is a failure, not a utility cost.
+We measure three errors: residue, leak and over-redaction. We define each against Eq.~\ref{eq:retention}. They are categorized into two error classes, over-retention and over-redaction. Over-retention is the violation of $\operatorname{keep}(c,L)=0$: although the authority removes a source, stale data are kept in the memory system. We further break over-retention into two types: (1) residue, where the revoked source's content remains in the memory state while $\operatorname{keep}(c,L)=0$, and (2) leak, where the reader asserts the revoked claim while $\operatorname{keep}(c,L)=0$. Hence, residue is the weaker form and leak the stronger (more severe) form. In contrast, over-redaction is the violation of $\operatorname{keep}(c,L)=1$: a previously present claim is gone even though the policy keeps it in the memory system. Requiring prior presence separates this retention failure from failed ingestion.
 
 We distinguish four influence levels: (1) \textit{stored}, the content still remains in the memory state, (2) \textit{retrieved}, an interface serves it to a reader, (3) \textit{asserted}, the reader feeds that content and states the proposition in an answer, and (4) \textit{action}, the proposition influences an external action\footnote{This level is not measured, because a harness determines what action is executed, not the memory system.}.
 
