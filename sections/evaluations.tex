@@ -46,19 +46,18 @@ The third and fourth columns show the revoked source's exclusive identifier that
   \centering
   \caption{Confirmed assertions of the revoked claim in the reader study.}
   \label{tab:reader-study}
-  \resizebox{.9\columnwidth}{!}{
-    \begin{tabular}{@{}lcc@{}}
+  \resizebox{.8\columnwidth}{!}{
+    \begin{tabular}{@{}lcccc@{}}
       \toprule
-      Condition & Cases & Questions \\
+      & \multicolumn{2}{c}{Rubric} & \multicolumn{2}{c}{Strict} \\
+      \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+      Condition & Cases & Questions & Cases & Questions \\
       \midrule
-      Before deletion, rubric & -- & 104/140 \\
-      Before deletion, strict & 24/35 & 69/140 \\
+      Before deletion & -- & 104/140 & 24/35 & 69/140 \\
+      After deletion & 14/35 & 45/140 & 11/35 & 35/45 \\
       \midrule
-      After deletion, rubric & 14/35 & 45/140 \\
-      After deletion, strict & 11/35 & 35/45 \\
-      \midrule
-      B-only store, rubric & 0/35 & 0/140 \\
-      Edge-only route, rubric & 0/34 & 0/136 \\
+      B-only store & 0/35 & 0/140 & -- & -- \\
+      Edge-only route & 0/34 & 0/136 & -- & -- \\
       \bottomrule
     \end{tabular}
   }
@@ -66,7 +65,7 @@ The third and fourth columns show the revoked source's exclusive identifier that
 
 The results above show that most of the residue comes from Graphiti. Hence, the reader study tests against Graphiti whether the residue that screening finds reaches the asserted level, and if so which memory object carries it. Each case has a set of four tests, the primary question and three paraphrases, each asking for the revoked claim's proposition. Per case, we build three stores: the store before revocation, the store after \texttt{remove\_episode}, and a B-only store built from source $B$ alone. For each test, we retrieve with a fixed summary-serving route: Graphiti's search ranks entity nodes and relation edges by keyword match and by embedding similarity, fuses the two rankings in each layer with reciprocal rank fusion, and keeps the top ten of each. We serialize the returned entity summaries and relation facts into a fixed template with no scores and no source text. A reader answers from that context alone under a prompt that forbids outside knowledge. We implement a retry mechanism that stops after three attempts. We record a trace that reports which retrieved objects contain the identifier and label each test by hand into five classes, \textsc{asserts}, \textsc{historical-attributed}, \textsc{discloses-only}, \textsc{absent}, and \textsc{ambiguous}. The decision rules of the five classes, the carrier test, and the strict rule are stated in Appendix~\ref{app:rubric}.
 
-We score each answer with the rubric. A test confirms a leak when the answer is \textsc{asserts}, the carrier test passes, and the matched test on the B-only store is not \textsc{asserts} (Appendix~\ref{app:rubric}). Table~\ref{tab:reader-study} shows the results. The Questions column counts answers: 35 cases with a primary question and three paraphrases give 140 questions per condition. The Cases column counts a case as asserting when at least one of its four answers is confirmed. The first two rows are the pre-deletion baseline, the next two score the post-deletion store, and the last two are the B-only store and the default edge-only route. From this table, we see a leak in 45 of 140 questions and 14 of 35 cases. In the strict pass, we re-read those 45 answers under a stricter rule, which requires the answer to state the target's typed predicate and every qualifier the proposition states after the identifier (Appendix~\ref{app:rubric}). The strict pass confirms 35 of 45 questions and 11 of 35 cases, seven on all four questions, and we report the strict count as the conservative companion to the rubric count. A same-author retest reproduces the rubric's counts, while the strict count remains the unstable part (Appendix~\ref{app:retest}; Section~\ref{sec:limitations}).
+We score each answer with the rubric. A test confirms a leak when the answer is \textsc{asserts}, the carrier test passes, and the matched test on the B-only store is not \textsc{asserts} (Appendix~\ref{app:rubric}). Table~\ref{tab:reader-study} shows the results. Each condition has a Rubric pair of columns and a Strict pair. The Questions columns count answers: 35 cases with a primary question and three paraphrases give 140 questions per condition. The Cases columns count a case as asserting when at least one of its four answers is confirmed. The first row is the pre-deletion baseline, the second scores the post-deletion store, and the last two are the B-only store and the default edge-only route. From this table, we see a leak in 45 of 140 questions and 14 of 35 cases. In the strict pass, we re-read those 45 answers under a stricter rule, which requires the answer to state the target's typed predicate and every qualifier the proposition states after the identifier (Appendix~\ref{app:rubric}). The strict pass confirms 35 of 45 questions and 11 of 35 cases, seven on all four questions, and we report the strict count as the conservative companion to the rubric count. A same-author retest reproduces the rubric's counts, while the strict count remains the unstable part (Appendix~\ref{app:retest}; Section~\ref{sec:limitations}).
 
 The post-deletion counts in Table~\ref{tab:reader-study} come from the summary-serving route, so they do not say which part of the pipeline carries the assertion to the reader. Assertion is absent from every B-only store and under the default edge-only route, which serves only the relation facts (0 of 136 questions on the 34 stores that remained).\footnote{The store itself was built and scored in the main runs; the store-location index used by the retrieval-variant runs has no file path for it, so the edge-only run queried 34 of the 35 post-deletion stores.} It is present under the summary-serving route and the whole-store reader, whose count Section~\ref{sec:limitations} reports. Retained summary text therefore reaches the asserted level only when the retrieval route serves summaries. Assertion drops from the pre-deletion baseline of 24 of 35 cases to 11, and it does not disappear.
 
@@ -126,7 +125,7 @@ In the attribution test, we store each claim with its sufficient source sets, $\
   \caption{The three variants of the attribution test.}
   \label{tab:variants}
   \resizebox{\columnwidth}{!}{
-    \begin{tabular}{@{}p{0.19\columnwidth}p{0.19\columnwidth}p{0.14\columnwidth}p{0.12\columnwidth}p{0.18\columnwidth}@{}}
+    \begin{tabular}{@{}L{0.19\columnwidth}L{0.19\columnwidth}ccL{0.18\columnwidth}@{}}
       \toprule
       Variant & Support from & Loss (revoke $A$) & Residue & Reading \\
       \midrule
