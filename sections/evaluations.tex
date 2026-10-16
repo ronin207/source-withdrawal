@@ -1,20 +1,11 @@
 \section{Evaluation}
 \label{sec:evaluation}
 
-We evaluate the systems of Section~\ref{sec:tested-systems} on the cases of Section~\ref{sec:method-corpus} and answer the three research questions with the outcomes. Figure~\ref{fig:system-model} shows the two maintenance paths we run: ingestion, which consolidates sources into memory objects, and revocation, which removes one source's material. We call one case, one revocation, and one ingestion order an \emph{event}. Unless stated otherwise, each event runs on a fresh store, and revocation uses the system's own operation listed in Table~\ref{tab:implementations}. Identifier screening and the reader study answer RQ1, what remains and what is lost when revocation is implemented by the available deletion operation. The code trace, the Mem0 study, the recovery check, and joint support answer RQ2, which consolidation, attribution, and maintenance choices produce those outcomes. The attribution test answers RQ3, whether recording every sufficient source set removes the loss.
-
-\begin{figure*}[t]
-  \centering
-  \resizebox{\linewidth}{!}{
-    \input{figures/system-model}
-  }
-  \caption{System model and the two maintenance paths for one revocation.}
-  \label{fig:system-model}
-\end{figure*}
+We evaluate the systems of Section~\ref{sec:tested-systems} on the cases of Section~\ref{sec:dataset} and answer the three research questions with the outcomes. 
 
 \subsection{RQ1: What Remains and What Is Lost}
 \label{sec:rq1-group}
-RQ1 asks which claims that should be removed remain and which claims that should remain are lost, when revocation is implemented by the available deletion operation. Identifier screening answers it at the stored and retrieved levels, and the reader study answers it at the asserted level.
+RQ1 asks which claims that should be removed remain and which claims that should remain are lost, for a revocation. Identifier screening answers it at the stored and retrieved levels, and the reader study answers it at the asserted level.
 
 \subsubsection{Identifier Screening}
 \label{sec:rq1}
@@ -40,7 +31,7 @@ Identifier screening measures residue and over-redaction on all three systems, u
   }
 \end{table}
 
-Table~\ref{tab:screening} shows identifier screening on the common corpus, the 40 cases of Section~\ref{sec:method-corpus} with each source's text as written, ingested $A$-first and read at each system's inspected level. The Eligible column's denominator is 80 events per system, the 40 cases under two revocations $A$ and $B$ at this fixed order. An event is eligible when the eligibility gate passes: we require every identifier to be retrievable before deletion, so the gate removes events whose ingestion or extraction failed, and it runs before any revocation. A case that fails the gate is therefore ineligible in both directions. The denominators differ by system because ingestion and extraction fail at different rates. Graphiti passes 40 of 80 events, the same 20 cases in both directions: in the 40 ineligible events, the extractor's JSON output fails to decode in 38, and the B-only identifier is missing before deletion in 2. Mem0 passes 76 of 80 events, with two cases failing ingestion. Cognee passes 78 of 80 events because one case never ingests. The outcome columns therefore report, per direction, 20 eligible events for Graphiti, 38 for Mem0, and 39 for Cognee. Because eligibility reflects ingestion and extraction, we compare each system's rates only within its own denominator. 
+Table~\ref{tab:screening} shows identifier screening on the common corpus, the 40 cases of Section~\ref{sec:dataset} with each source's text as written, ingested $A$-first and read at each system's inspected level. The Eligible column's denominator is 80 events per system, the 40 cases under two revocations $A$ and $B$ at this fixed order. An event is eligible when the eligibility gate passes: we require every identifier to be retrievable before deletion, so the gate removes events whose ingestion or extraction failed, and it runs before any revocation. A case that fails the gate is therefore ineligible in both directions. The denominators differ by system because ingestion and extraction fail at different rates. Graphiti passes 40 of 80 events, the same 20 cases in both directions: in the 40 ineligible events, the extractor's JSON output fails to decode in 38, and the B-only identifier is missing before deletion in 2. Mem0 passes 76 of 80 events, with two cases failing ingestion. Cognee passes 78 of 80 events because one case never ingests. The outcome columns therefore report, per direction, 20 eligible events for Graphiti, 38 for Mem0, and 39 for Cognee. Because eligibility reflects ingestion and extraction, we compare each system's rates only within its own denominator. 
 
 The third and fourth columns show the revoked source's exclusive identifier that remains (residue). The fifth and sixth report the shared identifier that is lost (over-redaction). Graphiti keeps the revoked source's exclusive identifier in 15 of 20 events after deleting $A$ and 12 of 20 after deleting $B$, and it loses no shared identifier. Mem0 keeps the exclusive identifier in 2 of 38 events after deleting $A$ and in none after deleting $B$, and it loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it, and in none when $B$ is revoked. Cognee shows neither error at its retrieved level. Which error a system shows therefore depends on how it consolidates. We investigate Graphiti's residue in Section~\ref{sec:graphiti} and Mem0's over-redaction in Section~\ref{sec:mem0}.
 
@@ -75,9 +66,9 @@ The post-deletion counts in Table~\ref{tab:reader-study} come from the summary-s
 
 \finding{In answer to RQ1:
 \begin{itemize}[nosep,leftmargin=*]
-  \item A revoked source's content survives in shared carriers. A reader asserts it when retrieval serves the carriers, so the residue becomes a leak.
-  \item A claim another source still supports disappears when the store deletes by the first writer's tag, which is over-redaction.
-  \item Which error a system shows depends on how it consolidates. The tested system that merges neither summaries nor provenance shows neither error.
+  \item A revoked source's content survives in shared carriers (Graphiti). A reader asserts it when retrieval serves the carriers, so the residue becomes a leak.
+  \item A claim another source still supports disappears when the store deletes by the first writer's tag, which is over-redaction (Mem0).
+  \item Which error a system shows depends on how it consolidates. Cognee merges neither summaries nor provenance and shows neither error.
 \end{itemize}}
 
 \subsection{RQ2: Which Choices Produce the Outcomes}
@@ -101,7 +92,7 @@ In the order test, deleting $A$ loses the shared claim in 28 of 40 events when $
 
 \subsubsection{Recovery Check}
 \label{sec:recovery}
-The Mem0 study locates the shared-claim loss in the store's records, which never held the second writing. This leaves open whether the support information survives in the consolidated content itself, so that a reader could reconstruct which sources support which claim after the sources are gone. The recovery check tests this possibility apart from any store. The reader under test sees only a consolidated note and must recover the support structure, that is, which sources establish each claim as given by the clause structure $\mathcal{J}(c)$ of the four fact classes (Section~\ref{sec:method-corpus}). We construct 48 cases over six operational domains, such as incident response and finance close, with the four fact classes fixed by construction. For each case, we consolidate the two sources into a single note of three to five sentences, written without source tags, and call this note the one-round note. We then run the same consolidation over the note itself twice more and call the result the three-round note. Three conditions follow: a judge that sees the sources at write time, a judge that sees the one-round note, and a judge that sees the three-round note. In the two note conditions the sources are unavailable, so the judge must classify from the note alone. Gemma 3 12B is both consolidator and judge, at temperature zero with one judge per cell. The judge labels each claim as A-only, B-only, shared, joint, or no determinate class. A first consolidation refusal is retried, and a second falls back to the unconsolidated concatenation of the two sources. A refusal in a re-consolidation round carries the prior note forward. A judge refusal or unparseable reply is scored as no determinate class, so no case is dropped. Table~\ref{tab:recovery} reports the resulting confusion matrix over the four classes for each condition.
+The Mem0 study locates the shared-claim loss in the store's records, which never held the second writing. This leaves open whether the support information survives in the consolidated content itself, so that a reader could reconstruct which sources support which claim after the sources are gone. The recovery check tests this possibility apart from any store. The reader under test sees only a consolidated note and must recover the support structure, that is, which sources establish each claim as given by the clause structure $\mathcal{J}(c)$ of the four fact classes (Section~\ref{sec:dataset}). We construct 48 cases over six operational domains, such as incident response and finance close, with the four fact classes fixed by construction. For each case, we consolidate the two sources into a single note of three to five sentences, written without source tags, and call this note the one-round note. We then run the same consolidation over the note itself twice more and call the result the three-round note. Three conditions follow: a judge that sees the sources at write time, a judge that sees the one-round note, and a judge that sees the three-round note. In the two note conditions the sources are unavailable, so the judge must classify from the note alone. Gemma 3 12B is both consolidator and judge, at temperature zero with one judge per cell. The judge labels each claim as A-only, B-only, shared, joint, or no determinate class. A first consolidation refusal is retried, and a second falls back to the unconsolidated concatenation of the two sources. A refusal in a re-consolidation round carries the prior note forward. A judge refusal or unparseable reply is scored as no determinate class, so no case is dropped. Table~\ref{tab:recovery} reports the resulting confusion matrix over the four classes for each condition.
 
 With the sources visible, the judge recovered the support class exactly in 184 of 192 claims, 46 of 48 in each class. The reference condition therefore shows that the judge can perform the classification when the support information is present, so the note conditions measure the note rather than the judge. From the one-round note, the judge recovered 11 of 192 claims and returned no determinate class for 102 of 192. From the three-round note, it recovered 12 and returned no determinate class for 104. Re-consolidation does not restore what the first consolidation lost. In both note conditions, the judge never recovered the shared claim. The joint claim received no determinate class in 28 and 44 of 48 cases. Across all claims, the judge read 79 and 84 of 192 as $A$-only. The comparison locates the loss. The gap between the reference and note conditions shows that the consolidated text does not state which sources support which claim. The persistence of the gap across rounds shows that re-consolidation cannot restore it. Support is therefore recoverable only while the sources are present, which is the premise of the attribution test in Section~\ref{sec:rq3}.
 
@@ -127,13 +118,13 @@ With the sources visible, the judge recovered the support class exactly in 184 o
 \label{sec:joint}
 In the experiments so far, we measure the singleton and alternative fragments of the policy. We check the joint fragment, which none of the three tested systems implements. We write the policy for the corpus as reference rules that restate the retention policy on each claim's recorded support, and we evaluate them over 80 case-revocation units, the 40 cases under both revocations with the ingestion order ignored. In each unit, the rules must drop the revoked source's exclusive claim and the joint claim, and must keep the shared claim and the other exclusive claim.
 
-Because the reference rules restate the support sets that Section~\ref{sec:method-corpus} fixes by construction, the check holds by construction: 0 of 160 must-drop and 0 of 160 must-keep opportunities. Its role is to state the joint fragment in executable form, not to measure a system. What the native runs do show is joint-identifier residue. The joint identifier sits inside $A$'s conditional rule, so a surviving occurrence after $B$'s revocation is not a violation: $A$ may remain authorized to supply the rule without establishing its conclusion, and the rule itself is $A$'s text. After $A$'s revocation, the joint identifier remains in 14 of 20 Graphiti events, 0 of 38 Mem0 events, and 1 of 39 Cognee events, which is residue of the same kind as the $A$-only identifier. A joint-conclusion violation would require showing that a system establishes the conclusion from both sources, and the native runs do not provide that evidence. The residue and the reference rules point in the same direction: evaluating the joint rule requires each claim's sufficient source sets, which the attribution test of Section~\ref{sec:rq3} supplies at write time.
+Because the reference rules restate the support sets that Section~\ref{sec:dataset} fixes by construction, the check holds by construction: 0 of 160 must-drop and 0 of 160 must-keep opportunities. Its role is to state the joint fragment in executable form, not to measure a system. What the native runs do show is joint-identifier residue. The joint identifier sits inside $A$'s conditional rule, so a surviving occurrence after $B$'s revocation is not a violation: $A$ may remain authorized to supply the rule without establishing its conclusion, and the rule itself is $A$'s text. After $A$'s revocation, the joint identifier remains in 14 of 20 Graphiti events, 0 of 38 Mem0 events, and 1 of 39 Cognee events, which is residue of the same kind as the $A$-only identifier. A joint-conclusion violation would require showing that a system establishes the conclusion from both sources, and the native runs do not provide that evidence. The residue and the reference rules point in the same direction: evaluating the joint rule requires each claim's sufficient source sets, which the attribution test of Section~\ref{sec:rq3} supplies at write time.
 
 \finding{In answer to RQ2:
 \begin{itemize}[nosep,leftmargin=*]
-  \item The tested stores record which call wrote an object, not which sources support a claim.
-  \item After consolidation, support is not recoverable from the content.
-  \item Deletion acts on the carrier and the writing call, so later writers' support is invisible.
+  \item The tested stores record which call wrote an object, not which sources support a claim (Graphiti and Mem0).
+  \item After consolidation, support is not recoverable from the content (recovery check, apart from any store).
+  \item Deletion acts on the carrier and the writing call, so later writers' support is invisible (Graphiti and Mem0).
   \item No tested system implements the joint fragment.
 \end{itemize}}
 
@@ -172,8 +163,8 @@ The fixture-assisted variant changes the revocation step instead of the stored s
 
 \finding{In answer to RQ3:
 \begin{itemize}[nosep,leftmargin=*]
-  \item Recording removes the loss when the recorded sets are complete and pruning acts on them.
-  \item At record granularity, a record carrying claims with opposite decisions keeps the dropped claim, and no variant splits it.
+  \item Recording removes the loss when the recorded sets are complete and pruning acts on them (Mem0).
+  \item At record granularity, a record carrying claims with opposite decisions keeps the dropped claim, and no variant splits it (Mem0).
   \item The test is a diagnosis, not a repair: a deployment needs the source sets at write time, keyed by exact identifiers.
   \item The retention policy is decidable only from each claim's sufficient source sets, which no tested store keeps (Section~\ref{sec:limitations}).
 \end{itemize}}
