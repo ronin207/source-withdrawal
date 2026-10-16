@@ -111,6 +111,12 @@
 %% Left-aligned variant of a p{} column: ragged right, no hyphenation.
 \usepackage{array}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+%% Light-gray, borderless box for the RQ finding summaries in the Evaluation section.
+\newcommand{\finding}[1]{%
+  \par\medskip\noindent
+  {\setlength{\fboxsep}{8pt}%
+  \colorbox{gray!12}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}}%
+  \par\medskip}
 
 
 %%
