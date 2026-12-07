@@ -1,0 +1,37 @@
+% figures/system-entities.tex: generic system model for Section sec:system-model.
+% Requires pipeline-preamble.tex (\input in main.tex preamble).
+% Palette: spine stageQ -> stageR -> stageC -> stageO; authority stageV.
+\begin{tikzpicture}[font=\sffamily\small, node distance=0.8cm]
+
+  % spine: sources -> operator -> memory -> reader (one shared width)
+  \node[bigboxW=2.5cm, draw=stageQ!90!black, fill=stageQ!18] (src) {%
+    {\textcolor{stageQ!85!black}{\faFile}\;\textbf{Sources $S$}}\\[2pt]
+    {\scriptsize distinguishable\\ information sources}};
+  \node[bigboxW=2.5cm, below=0.8cm of src, draw=stageR!90!black, fill=stageR!18] (op) {%
+    {\textcolor{stageR!85!black}{\faCogs}\;\textbf{Application operator}}\\[2pt]
+    {\scriptsize ingests authorised sources; invokes maintenance when $L$ changes}};
+  \node[bigboxW=2.5cm, below=0.8cm of op, draw=stageC!90!black, fill=stageC!18] (mem) {%
+    {\textcolor{stageC!85!black}{\faDatabase}\;\textbf{Memory system}}\\[2pt]
+    {\scriptsize objects may combine information from several sources}};
+  \node[bigboxW=2.5cm, below=0.8cm of mem, draw=stageO!90!black, fill=stageO!18] (rdr) {%
+    {\textcolor{stageO!85!black}{\faRobot}\;\textbf{Reader}}\\[2pt]
+    {\scriptsize consumes the\\ exposed information}};
+
+  % authority: control entity beside the operator
+  \node[bigboxW=2.5cm, right=1.5cm of op, draw=stageV!90!black, fill=stageV!18] (auth) {%
+    {\textcolor{stageV!85!black}{\faScroll}\;\textbf{Lifecycle authority}}\\[2pt]
+    {\scriptsize sets the authorised\\ set $L \subseteq S$}};
+
+  % edges: solid content spine, dashed grant
+  \draw[flowthick] (src.south) -- (op.north)
+    node[midway, right=3pt, font=\scriptsize\sffamily, text=txtdark] {ingests};
+  \draw[flowthick] (op.south) -- (mem.north)
+    node[midway, right=3pt, font=\scriptsize\sffamily, text=txtdark] {maintains};
+  \draw[flowthick] (mem.south) -- (rdr.north)
+    node[midway, right=3pt, font=\scriptsize\sffamily, text=txtdark] {exposes to};
+  \draw[flowdash] (auth.west) -- (op.east)
+    node[midway, above=2pt, font=\scriptsize\sffamily, text=txtdark] {grants $L$};
+  \node[font=\scriptsize\sffamily, text=txtdark, align=center, anchor=north]
+    at ($(auth.west)!0.5!(op.east) + (0, -0.12cm)$) {revocation:\\ $L_0 \to L_1$};
+
+\end{tikzpicture}

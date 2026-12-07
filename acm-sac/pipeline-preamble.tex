@@ -1,0 +1,89 @@
+% =========================================================================
+% pipeline-preamble.tex
+% House style for TikZ pipeline / architecture / flow diagrams.
+% Extracted from Fig. 1 (method pipeline) of the workshop manuscript
+% (src/Fig_NIPS_tab/fig_method_pipeline.tex).
+%
+% USAGE
+%   * Standalone figure (recommended; the source figure does this):
+%       \documentclass[border=8pt]{standalone}
+%       \usepackage{tikz,amsmath,amssymb,xcolor}
+%       \input{pipeline-preamble.tex}
+%     then \begin{tikzpicture}[font=\sffamily\small, node distance=1.4cm] ...
+%     Compile with:  latexmk -pdf <file>   (or pdflatex)
+%   * Icons: if a figure uses Twemoji icons, also \usepackage{twemojis} in
+%     the document preamble (this file does not load it), then
+%     \texttwemoji{...} inline or \twemoji{...} for a standalone, scaled icon.
+%   * Inline in a paper whose class already loads tikz/xcolor/amsmath
+%     (e.g. acmart): add the \usetikzlibrary line below if the paper does not
+%     already load it, then \input this file once in the preamble. Do NOT
+%     re-paste the block into every figure.
+%
+% This file sets ONLY: the tikzlibraries, the stage colour palette, the
+% neutral text/background colours, and the named \tikzset styles. It does not
+% load tikz/xcolor/amsmath or choose a document class, so it is safe to
+% \input under either a standalone class or an existing paper preamble.
+%
+% The named styles are the single source of truth. Use them; do not redefine
+% them per-figure, and do not hand-roll draw=/fill=/line width on nodes.
+% =========================================================================
+
+\usetikzlibrary{positioning,arrows.meta,backgrounds,fit,calc}
+
+% --- Conference-style stage palette --------------------------------------
+% One colour per pipeline stage. Assign in pipeline order; do not reuse a
+% colour across two sibling stages. If you need more stages than colours
+% here, ask the user before adding one.
+\definecolor{stageQ}{HTML}{2E5A88}   % deep blue    - input / question
+\definecolor{stageR}{HTML}{5B8DBE}   % steel blue   - reasoning / sampling
+\definecolor{stageC}{HTML}{7BAE7F}   % green        - extraction / decomposition
+\definecolor{stageV}{HTML}{D78A3F}   % orange       - verification branch
+\definecolor{stageF}{HTML}{B45D7E}   % mauve        - consistency branch
+\definecolor{stageA}{HTML}{8E5BAE}   % purple       - aggregation / mixing
+\definecolor{stageO}{HTML}{C13A3A}   % crimson      - output / decision
+
+% --- Neutrals ------------------------------------------------------------
+\definecolor{bgsoft}{HTML}{F5F5F5}   % card background behind the whole figure
+\definecolor{txtdark}{HTML}{1F2A37}  % all text and default arrow ink
+
+% --- Named styles --------------------------------------------------------
+% Tint scheme used at the call site of bigbox / bigboxW / smallbox:
+%   stage box : draw=<colour>!90!black, fill=<colour>!18
+%   small chip: draw=<colour>!90!black, fill=<colour>!10
+% (branchbox bakes its own draw/fill in from its colour argument.)
+\tikzset{
+  % A pipeline stage box, fixed default width.
+  bigbox/.style={
+    very thick, rounded corners=4pt,
+    text width=2.7cm, text centered, inner sep=6pt,
+    text=txtdark,
+    minimum height=1.25cm
+  },
+  % A pipeline stage box, custom width:  bigboxW=3.0cm
+  bigboxW/.style={
+    very thick, rounded corners=4pt,
+    text width=#1, text centered, inner sep=6pt,
+    text=txtdark,
+    minimum height=1.25cm
+  },
+  % A small example/output chip hanging off a stage:  smallbox=2.4cm
+  smallbox/.style={
+    rounded corners=2pt,
+    text width=#1,
+    font=\scriptsize\sffamily,
+    inner sep=3pt
+  },
+  % A parallel branch box, parameterised by width and stage colour:
+  %   branchbox={3.9cm}{stageV}
+  branchbox/.style 2 args={
+    very thick, rounded corners=4pt,
+    text width=#1, text centered, inner sep=6pt,
+    text=txtdark,
+    minimum height=2.45cm,
+    fill=#2!18, draw=#2!90!black
+  },
+  % Arrow weights. All Latex-tipped; all in a darkened text colour by default.
+  flow/.style={->, >=Latex, line width=0.9pt, draw=txtdark!75},      % standard edge
+  flowthick/.style={->, >=Latex, line width=1.3pt, draw=txtdark!85}, % spine / final edge
+  flowdash/.style={->, >=Latex, line width=0.7pt, draw=txtdark!55, dashed} % auxiliary / evidence
+}

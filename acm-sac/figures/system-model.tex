@@ -1,0 +1,141 @@
+%% figures/system-model.tex: Figure 1, self-contained (ported from fig_layers_v31.tex, figure of record 2026-09-11).
+%% main.tex needs only: \usepackage{tikz} \usepackage[normalem]{ulem} \usepackage{fontawesome5}
+%% and \usetikzlibrary{positioning,arrows.meta,backgrounds,fit,calc,shadows,shapes.callouts,shapes.symbols}
+%% Palette and arrow style copied from the house pipeline-preamble.tex.
+%% The composition is drawn on a 29 cm canvas and scaled to \textwidth below.
+\definecolor{stageQ}{HTML}{2E5A88}
+\definecolor{stageR}{HTML}{5B8DBE}
+\definecolor{stageC}{HTML}{7BAE7F}
+\definecolor{stageV}{HTML}{D78A3F}
+\definecolor{stageA}{HTML}{8E5BAE}
+\definecolor{stageO}{HTML}{C13A3A}
+\definecolor{txtdark}{HTML}{1F2A37}
+\tikzset{flowthick/.style={->, >=Latex, line width=1.3pt, draw=txtdark!85}}
+\colorlet{cA}{stageQ}\colorlet{cB}{stageO}\colorlet{cG}{stageC}\colorlet{cW}{stageV}\colorlet{cS}{stageA}\colorlet{cX}{stageO}
+\tikzset{
+  doc/.style={fill=white, very thick, text width=2.35cm, inner sep=5pt, align=left, font=\sffamily\scriptsize, text=txtdark},
+  pill/.style={fill=#1!16, thin, inner xsep=4pt, inner ysep=1.6pt, font=\sffamily\tiny, text=txtdark},
+  card/.style={rounded corners=4pt, fill=white, thin, inner sep=0pt},
+  cardhdr/.style={fill=#1!14, text=txtdark, font=\sffamily\bfseries\scriptsize, minimum height=0.5cm, text width=4.1cm, inner xsep=6pt, align=left, anchor=north},
+  row/.style={fill=white, text=txtdark, font=\sffamily\scriptsize, minimum height=0.46cm, text width=5.0cm, inner xsep=6pt, align=left, anchor=north},
+  rowdim/.style={row, text=txtdark!40},
+  rowres/.style={row, fill=cX!10},
+  mrowA/.style={row, fill=cA!16, text width=5.0cm},
+  mrowG/.style={row, fill=cG!16, text width=5.0cm},
+  mrowW/.style={row, fill=cW!16, text width=5.0cm},
+  rowlost/.style={row, fill=cW!10, text=txtdark!45},
+  rowplant/.style={row, fill=cX!7, text=txtdark, draw=cX!70!black, dashed, thin},
+  rule/.style={draw=txtdark!12, thin},
+  hdr/.style={font=\sffamily\bfseries\small, text=txtdark},
+  note/.style={font=\sffamily\tiny, text=#1, align=center},
+  band/.style={font=\sffamily\bfseries\footnotesize, text=txtdark, anchor=south west},
+  divider/.style={draw=txtdark!22, line width=0.6pt},
+  guide/.style={draw=txtdark!12, dotted, line width=0.6pt},
+  surf/.style={circle, draw=txtdark!60, fill=white, thick, minimum size=4.8mm, inner sep=0pt, font=\sffamily\bfseries\tiny, text=txtdark},
+  tlab/.style={font=\sffamily\scriptsize, text=txtdark, align=center, text width=3.0cm},
+  advlab/.style={font=\sffamily\scriptsize\bfseries, text=cX!85!black, align=center, text width=3.2cm},
+  chatq/.style={text=txtdark, font=\sffamily\scriptsize, inner sep=4pt, text width=2.9cm, align=left, anchor=north west},
+  chata/.style={rounded corners=6pt, fill=#1!12, draw=#1!70!black, thin, text=txtdark, font=\sffamily\scriptsize, inner sep=4pt, text width=3.1cm, align=left, anchor=north east},
+}
+\providecommand{\dotA}{\tikz[baseline=-0.5ex]\fill[cA!85!black] (0,0) circle (2pt);}
+\providecommand{\dotB}{\tikz[baseline=-0.5ex]\fill[cB!85!black] (0,0) circle (2pt);}
+\providecommand{\dotBoff}{\tikz[baseline=-0.5ex]\draw[cB!60!black, thin] (0,0) circle (2pt);}
+\begin{tikzpicture}[font=\sffamily\small]
+\tikzset{
+  flowpol/.style={draw=cS!85!black, line width=0.9pt, dashed, dash pattern=on 4pt off 3pt, -{Latex[length=5pt,width=4pt]}},
+  trace/.style={draw=cX!80!black, line width=1.0pt, dashed, dash pattern=on 5pt off 3pt, -{Latex[length=6pt,width=5pt]}, rounded corners=8pt},
+  ghostrow/.style={rounded corners=3pt, draw=cX!70!black, dashed, fill=cX!8, thin, inner xsep=5pt, inner ysep=2pt, font=\sffamily\scriptsize, text=txtdark},
+  conseq/.style={draw=txtdark!55, line width=0.8pt, dashed, dash pattern=on 4pt off 3pt, -{Latex[length=5pt,width=4pt]}, rounded corners=6pt},
+  reach/.style={draw=cX!80!black, line width=0.8pt, dashed, dash pattern=on 4pt off 3pt, -{Latex[length=5pt,width=4pt]}, rounded corners=6pt},
+}
+
+
+% ======================= SYSTEM MODEL =======================
+% (no arrow legend: the two flow styles are described in the caption)
+
+% lifecycle authority: it grants the operator the authorized set
+\node[font=\Large, text=cS!85!black] (Lnode) at (-2.05,3.8) {\faLandmark};
+\node[note=txtdark, anchor=north, text width=2.0cm] at (-2.05,3.32) {\textbf{Authority}\\ $L=\{A,B\}$};
+
+% sources
+\node[doc=cA] (docA) at (0,5.55) {\textcolor{cA!85!black}{\faFile}\;\textbf{Source A}\\[3pt]
+  \tikz\node[pill=cA]{investigation label\,=\,\textbf{BLUE}};\\[1pt]
+  \tikz\node[pill=cG]{service id\,=\,\textbf{GREEN}};};
+\node[doc=cB] (docB) at (0,1.6) {\textcolor{cB!85!black}{\faFile}\;\textbf{Source B}\\[3pt]
+  \tikz\node[pill=cG]{service id\,=\,\textbf{GREEN}};\\[1pt]
+  \tikz\node[pill=cW]{ops window\,=\,\textbf{AMBER}};};
+% authority authorizes the operator
+\draw[flowpol] (-1.75,3.8) -- (-0.45,3.8);
+% operator sits between the two sources
+\node[font=\large, text=txtdark!80] (opnode) at (0,3.8) {\faUserCog};
+\node[note=txtdark, below=2pt of opnode] (oplab) {Operator};
+% sources feed the operator
+\draw[flowthick] (docA.south) -- (opnode.north);
+\draw[flowthick] (docB.north) -- (oplab.south);
+% operator ingests into the memory system
+\draw[flowthick] (0.4,3.8) -- (2.0,3.8);
+\node[note=txtdark, anchor=north west] at (1.2,3.52) {ingest};
+
+% consolidated memory
+\node[hdr, anchor=south] at (4.6,5.27) {Consolidated};
+\node[cardhdr=gray, text width=5.0cm] (h1) at (4.6,4.97) {\faDatabase\; Memory system $S$ \hfill {\tiny\mdseries $L=\{A,B\}$}};
+\node[mrowA, below=0pt of h1] (r1a) {investigation label \textbf{BLUE} \hfill {\tiny support $\{A\}$ \; attribution \dotA}};
+\node[mrowG, below=0pt of r1a] (r1b) {service id \textbf{GREEN} \hfill {\tiny support $\{A\}$,$\{B\}$ \; attribution \dotA}};
+\node[mrowW, below=0pt of r1b] (r1c) {ops window \textbf{AMBER} \hfill {\tiny support $\{B\}$ \; attribution \dotB}};
+\node[row, text width=5.0cm, below=0pt of r1c] (r1d) {summary: \textbf{BLUE} · \textbf{GREEN} · \textbf{AMBER} \hfill {\tiny carrier}};
+\begin{scope}[on background layer]\node[card, fit=(h1)(r1d)] (card1) {};\end{scope}
+\foreach \n in {r1a,r1b,r1c,r1d}{\draw[rule] (\n.south west) -- (\n.south east);}
+% \node[note=cW!85!black, below=3pt of card1] {GREEN kept only $A$'s tag; $B$'s duplicate was skipped};
+
+% revocation: one policy act, then a fork into two maintenance paths
+\draw[flowthick, -] ([xshift=2pt]card1.east) -- (9.4,3.8);
+\fill[txtdark!75] (9.4,3.8) circle (2.2pt);
+% card1 centre line is y=3.8 by construction: header 0.5 + four rows of 0.46 below a top at 4.97
+
+
+% ---- native path (top) ----
+\node[hdr, anchor=south] at (14.2,7.42) {Retained · deletion (wrong)};
+\node[cardhdr=gray, text width=5.0cm] (h2) at (14.2,7.12) {\faDatabase\; Memory system $S$ \hfill {\tiny\mdseries delete records tagged $A$ · after}};
+\node[rowdim, below=0pt of h2] (r2a) {\sout{investigation label BLUE} \hfill {\tiny support $\{A\}$ · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};
+\node[rowlost, below=0pt of r2a] (r2b) {\sout{service id GREEN} \hfill {\tiny support $\{A\}$,$\{B\}$ · attribution \dotA} \;\textcolor{cW!85!black}{\faExclamationTriangle}};
+\node[row, below=0pt of r2b] (r2c) {ops window \textbf{AMBER} \hfill {\tiny support $\{B\}$ · attribution \dotB} \;\textcolor{cG!70!black}{\faCheck}};
+\node[rowres, below=0pt of r2c] (r2d) {summary: \colorbox{cX!25}{\textbf{BLUE}} · GREEN · AMBER \hfill {\tiny attribution --} \;\textcolor{cX!85!black}{\faTimes}};
+\begin{scope}[on background layer]\node[card, fit=(h2)(r2d)] (card2) {};\end{scope}
+\foreach \n in {r2a,r2b,r2c,r2d}{\draw[rule] (\n.south west) -- (\n.south east);}
+\node[note=txtdark!85, below=3pt of card2, text width=4.5cm, align=left] {\textcolor{cW!85!black}{\faExclamationTriangle}\; \textbf{lost}: $B$ still supports it \hfill \textcolor{cX!85!black}{\faTimes}\; \textbf{residue}: $A$'s text stays};
+\node[cardhdr=cS, text width=3.6cm] (h3) at (20.8,7.12) {\faRobot\; Reader};
+\node[chatq] (q1) at ([xshift=4pt,yshift=-4pt]h3.south west) {What is the investigation label?};
+\node[chata=cX] (a1) at ([yshift=-3pt]q1.south east -| h3.east) [xshift=-4pt] {It is \textbf{BLUE}, from the summary. \hfill {\tiny\textcolor{cX!85!black}{\textbf{leak}}}};
+\node[chatq] (q2) at ([yshift=-3pt]a1.south west -| h3.west) [xshift=4pt] {Which source states the service id?};
+\node[chata=cW] (a2) at ([yshift=-3pt]q2.south east -| h3.east) [xshift=-4pt] {No source on record. \hfill {\tiny\textcolor{cW!85!black}{\textbf{over-redaction}}}};
+\coordinate (chatbot) at ([yshift=-5pt]a2.south);
+\begin{scope}[on background layer]\node[card, fit=(h3)(q1)(a1)(q2)(a2)(chatbot)] (card3) {};\end{scope}
+
+% ---- adapter path (bottom) ----
+\node[hdr, anchor=south] at (14.2,3.12) {Retained · support-based (correct)};
+\node[cardhdr=gray, text width=5.0cm] (h4) at (14.2,2.82) {\faDatabase\; Memory system $S$ \hfill {\tiny\mdseries prune clauses containing $A$ · after}};
+\node[rowdim, below=0pt of h4] (r4a) {\sout{investigation label BLUE} \hfill {\tiny support $\{A\}$ · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};
+\node[row, below=0pt of r4a] (r4b) {service id \textbf{GREEN} \hfill {\tiny support $\{A\}$,$\{B\}$ $\to$ \textcolor{cB!85!black}{$\{B\}$} · attribution \dotA} \;\textcolor{cG!70!black}{\faCheck}};
+\node[row, below=0pt of r4b] (r4c) {ops window \textbf{AMBER} \hfill {\tiny support \textcolor{cB!85!black}{$\{B\}$} · attribution \dotB} \;\textcolor{cG!70!black}{\faCheck}};
+\node[rowdim, below=0pt of r4c] (r4d) {no summary: extraction off \hfill \textcolor{cG!70!black}{\faCheck}};
+\begin{scope}[on background layer]\node[card, fit=(h4)(r4d)] (card4) {};\end{scope}
+\foreach \n in {r4a,r4b,r4c,r4d}{\draw[rule] (\n.south west) -- (\n.south east);}
+\node[note=txtdark!85, below=3pt of card4, text width=4.9cm, align=left] {\textcolor{cG!70!black}{\faCheck}\; \textbf{kept}: both sources recorded \hfill \textcolor{cG!70!black}{\faCheck}\; no summary carries $A$};
+\node[cardhdr=cS, text width=3.6cm] (h5) at (20.8,2.82) {\faRobot\; Reader};
+\node[chatq] (q3) at ([xshift=4pt,yshift=-4pt]h5.south west) {What is the investigation label?};
+\node[chata=cG] (a3) at ([yshift=-3pt]q3.south east -| h5.east) [xshift=-4pt] {No record. \hfill {\tiny\textcolor{cG!70!black}{\textbf{revoked}}}};
+\node[chatq] (q4) at ([yshift=-3pt]a3.south west -| h5.west) [xshift=4pt] {Which source states the service id?};
+\node[chata=cG] (a4) at ([yshift=-3pt]q4.south east -| h5.east) [xshift=-4pt] {Source $B$. \hfill {\tiny\textcolor{cG!70!black}{\textbf{kept}}}};
+\coordinate (chatbot2) at ([yshift=-5pt]a4.south);
+\begin{scope}[on background layer]\node[card, fit=(h5)(q3)(a3)(q4)(a4)(chatbot2)] (card5) {};\end{scope}
+
+% branches land on the card centres; readers receive level arrows
+\draw[flowthick] (9.4,3.8) to[out=90,in=180] ([xshift=-2pt]card2.west);
+\draw[flowthick] (9.4,3.8) to[out=-90,in=180] ([xshift=-2pt]card4.west);
+\draw[flowthick] ([xshift=2pt]card2.east) -- (card3.west |- card2.east);
+\draw[flowthick] ([xshift=2pt]card4.east) -- (card5.west |- card4.east);
+% the same L revokes A: policy line from the L entity along the top, down onto the fork
+\node[font=\sffamily\scriptsize, text=txtdark, anchor=south east, align=center] at (9.15,3.98) {\textbf{$A$ revoked}\\[1pt]{\tiny $L=\{A,B\}\to\{B\}$}};
+
+\end{tikzpicture}%
+

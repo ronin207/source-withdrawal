@@ -1,0 +1,22 @@
+\section{Introduction}
+\label{sec:intro}
+Agent memory systems extract, merge, and summarize information from many sources into one persistent store, and an agent later answers from that store. Compared with the basic file-based memory management that an agent writes its own notes to files and reads them back, a memory system consolidates content across sources and sessions: it deduplicates restatements, merges related facts into shared objects, and serves content through retrieval on demand. Consolidation therefore turns many scattered inputs into fewer objects.
+
+However, consolidation also makes revocation hard. Permission to use a source can end after its content has been merged, e.g., when a source's owner revokes consent, a contract ends, or an erasure request arrives. As consolidation mixes content from several sources into shared objects, the memory systems have to remember the content provenance and identify which objects should be revoked. Except for one product\footnote{Microsoft's Copilot can delete a chat-history detail only when every chat that shared or referenced it is deleted~\cite{ms2026copilotmemory}.}, most of the existing memory systems cannot handle revocation well, because they typically offer only a delete-record operation for it. Deletion acts on which source wrote an object, whereas revocation needs to know which sources suffice for each claim. Although prior work studies source revocation from several directions, no study executes source revocation on the off-the-shelf memory systems and measures both what wrongly remains (over-retention) and what is wrongly lost (over-redaction) against a stated retention policy. An operator needs this measurement before trusting revocation in a deployed system.
+
+To close this gap, we study what source revocation does to the claims stored in consolidating memory systems. We ask three research questions.
+\begin{enumerate}[label=\textbf{RQ\arabic*.},leftmargin=*,nosep]
+ \item When revocation is implemented by the available deletion operation, which claims that should be removed remain, and which claims that should remain are lost?
+ \item Which consolidation, attribution, and maintenance choices produce those outcomes?
+ \item Is the loss fixable by recording every claim's evidence sources at ingest and pruning them at revocation?
+\end{enumerate}
+To answer them, we build a dataset of 40 cases from ten realistic domains, with two sources each, in which the claims that each revocation must remove or keep are fixed by construction. With this dataset, we revoke either source on three open-source memory systems: Graphiti, Mem0, and Cognee, and measure which claims remain or disappear.
+
+Our measurements show that both errors occur on Graphiti and Mem0. Graphiti keeps a revoked source's text in shared summaries, and a reader asserts the revoked claim when retrieval serves those summaries. Mem0 loses claims that another authorized source still states when the first writer is revoked, and the loss follows the ingestion order. Cognee, which merges neither summaries nor writer records, shows neither error at the level our retrieval reaches. We find that the cause is common to the systems that err: they record which call wrote each object, not which sources provide the evidence for each claim, so the evidence cannot be recovered after the sources are gone. Hence, a remedy is to record every claim's evidence sources at write time and prune them at revocation. In our attribution test, this prevents the loss, although a single record that fuses claims needing different decisions still survives. We make the following contributions:
+\begin{enumerate}
+ \item a two-sided measurement of source revocation on three memory systems;
+ \item a code-level diagnosis that attributes each error to a specific design choice;
+ \item a write-time remedy for the loss: recording which sources provide the evidence and pruning them at revocation.
+\end{enumerate}
+
+The remainder of this paper is organized as follows. Section~\ref{sec:related} discusses related work. Section~\ref{sec:method} presents the system model, the errors, the dataset, and the tested systems. Section~\ref{sec:evaluation} reports the evaluation. Section~\ref{sec:limitations} states the limitations. Section~\ref{sec:conclusion} concludes.

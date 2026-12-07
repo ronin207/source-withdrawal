@@ -1,0 +1,50 @@
+\section{Related Work}
+\label{sec:related}
+Prior work bears on the measurement from four directions: (1) provenance and truth maintenance, (2) authorization and repair in agent memory, (3) deletion semantics in deployed systems, and (4) machine unlearning and memory poisoning. The Positioning subsection at the end contrasts the measurement with the agent-memory work and with the concepts from the other directions.
+
+\subsection{Provenance and truth maintenance}
+\label{sec:rw-provenance-and-truth-maintenance}
+This direction records provenance that it tracks the inputs or assumptions that produce and justify a proposition, so that conclusions can be explained and audited. Assumption-based truth maintenance labels each proposition with the sets of assumptions under which the proposition holds~\cite{deKleer1986}. Why-provenance characterizes a query result by its minimal witnesses, the input combinations that suffice to produce it~\cite{buneman2001why}, and a positive Boolean provenance expression combines witnesses with conjunction and disjunction~\cite{green2007}. Provenance data models such as PROV record which entity was derived from which, but they do not record which subsets of the inputs suffice for the output~\cite{provdm2013}. For incremental view maintenance, the counting algorithm tracks how many views depend on each base item and triggers recomputation when the count reaches zero~\cite{gupta1993maintaining}. Delete-and-rederive removes every derivation that touches a deleted item and recomputes the remaining data from the surviving inputs.
+
+\subsection{Authorization and repair in agent memory}
+\label{sec:rw-authorization-and-repair-in-agent-memory}
+This direction governs what agent memory may serve and repairs it when the permission behind its content changes. Collaborative Memory serves a fragment only when every source in its provenance set is permitted~\cite{rezazadeh2025collaborative}. Each fragment therefore carries one conjunctive clause with joint support and no alternative clause. AuthMem-Bench measures authority collapse at the consolidation boundary, before any revocation~\cite{zhan2026authmem}. MemoRepair defines cascade withdrawal and audits six systems, Mem0 and Graphiti among them, for leak and stale use~\cite{zhao2026memorepair}. On ToolBench deletion, invalidated content stays servable in Mem0 and Zep/Graphiti queries~\cite{zhao2026memorepair}. RECON scores reasoning over a provenance DAG of events, asking which survive invalidation through independent support, on Mem0, Mem0-Graph, Supermemory, and Hindsight~\cite{arya2026recon}. Revoked but Still Authoritative measures soft revocation on Graphiti, Zep, Mem0, LangMem, and Cognee~\cite{shen2026revoked}. It studies whether a fact marked invalid is still returned at retrieval and acted on, and it finds that no system enforces the mark by default. Governed Persistent Memory states a design contract that include five clauses for a governed view~\cite{xu2026governed}. Dependency-Guided Rollback preserves independently supported candidates during fault rollback~\cite{yu2026rollback}.
+
+\subsection{Deletion semantics in deployed systems}
+\label{sec:rw-deletion-semantics-in-deployed-systems}
+This direction specifies when an existing deployment removes stored content. Deployed systems document deletion rules at element level. Microsoft Copilot deletes a chat-history detail only when every chat that shared or referenced it is deleted~\cite{ms2026copilotmemory}. Zep deletes an edge only if no other episode is associated with it~\cite{zep2026deleting}; graphiti-core, the library Zep is built on~\cite{rasmussen2025zep}, deletes an entity only when a single episode mentions it (\texttt{remove\_episode}, Section~\ref{sec:graphiti}). A reported case shows this cleanup failing~\cite{graphitiissue1083}. Cognee's \texttt{delete\_data} removes the item's nodes and edges, and a reported cache path still asserts deleted data~\cite{cogneeissue4030}. Mem0~\cite{chhikara2025mem0, mem0issue7002} has no source-level rule.
+
+\subsection{Machine unlearning and memory poisoning}
+\label{sec:rw-machine-unlearning-and-memory-poisoning}
+This direction removes or corrupts the influence of data from a trained model via machine unlearning, and offensive poisoning studies show how content from an untrusted contributor enters and persists. Exact unlearning retrains the model from the retained data~\cite{bourtoule2021unlearning}. Forgetting Without Restarting formalizes execution-state unlearning as provenance-guided selective replay with a counterfactual runtime-equivalence objective for a target~\cite{yao2026forgetting}. Thudi et al.\ show that unlearning cannot be audited from the final model alone~\cite{thudi2022auditable}. Memory provenance laundering is the inverse problem~\cite{xu2026laundering}: consolidation rewrites an untrusted observation as user history, and a firewall keeps a derived claim's authority at or below the authority of its sources. Memory-poisoning attacks assume an untrusted contributor, writing directly~\cite{chen2024agentpoison} or through queries~\cite{dong2025minja}.
+
+\subsection{Positioning}
+\label{sec:positioning}
+\begin{table}[t]
+  \centering
+  \providecommand{\ocirc}{\tikz[baseline=-0.55ex]\draw[line width=0.5pt] (0,0) circle (0.55ex);}
+  \providecommand{\dcirc}{\tikz[baseline=-0.55ex]{\draw[line width=0.5pt] (0,0) circle (0.55ex); \draw[line width=0.5pt] (0,0) circle (0.25ex);}}
+  \providecommand{\tri}{$\triangle$}
+  \providecommand{\cross}{$\times$}
+  \caption{Comparison of prior work and ours. \protect\ocirc\ addresses it; \protect\tri\ addresses it in a restricted form; \protect\cross\ does not.}
+  \label{tab:positioning}
+  \setlength{\tabcolsep}{3pt}
+  %% Marks: \dcirc primary focus or fully addressed; \ocirc addressed; \tri partial; \cross not addressed.
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    Work & Multi-src. & Withdr. & Altern. & Joint & Residue & Over-red. \\
+    \midrule
+    Collaborative Memory & \tri & \ocirc & \cross & \ocirc & \cross & \cross \\
+    AuthMem-Bench & \ocirc & \cross & \cross & \cross & \cross & \cross \\
+    MemoRepair & \ocirc & \ocirc & \tri & \ocirc & \ocirc & \tri \\
+    Revoked but Still Auth. & \cross & \tri & \cross & \cross & \ocirc & \cross \\
+    Dependency-Guided Rollback & \tri & \tri & \ocirc & \cross & \tri & \tri \\
+    \textbf{This study}$^{\dagger}$ & \ocirc & \ocirc & \ocirc & \tri & \ocirc & \ocirc \\
+    \bottomrule
+  \end{tabular}
+  }
+\end{table}
+Table~\ref{tab:positioning} summarizes the contrast with the agent-memory work on six dimensions. 
+% Collaborative Memory evaluates revocation as access-matrix adherence, not residue or loss; MemoRepair repairs rather than states a retention rule, and its model preserves derived content whose retained support suffices; Revoked but Still Authoritative revokes a fact by supersession, not a source; Dependency-Guided Rollback acts on faults over memory dependencies, not source authorization; this study specifies joint support without measuring it. 
+Our literature review reveals that none of them measures both error directions under a fixed retention policy on shipped stores. The two directions matter because a single delete operation can commit either error: over-retention exposes revoked content to readers, and over-redaction silently withholds information that the remaining authorized sources still support.

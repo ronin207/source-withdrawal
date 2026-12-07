@@ -1,0 +1,149 @@
+\section{Methodology}
+\label{sec:method}
+
+\begin{figure*}[t]
+  \centering
+  \resizebox{\linewidth}{!}{
+    \input{figures/system-model}
+  }
+  \caption{System model and the correct and wrong paths for a revocation.}
+  \label{fig:system-model}
+\end{figure*}
+
+\subsection{System Model and Trust Assumption}
+\label{sec:system-model}
+
+We consider an application that constructs memory from information sources. The model has five entities.
+\begin{itemize}
+  \item \emph{Sources} $S$: providers of the information to the memory system. A source is any unit of data, such as a document or a conversation log, and all information inside one source carries the source's authorization. 
+  \item \emph{Memory system}: the application that stores memory. It consolidates ingested sources into memory objects and keeps them in storage. It serves the objects through a retrieval interface and executes maintenance operations, including deletion, when the authorized set changes. A memory object may combine information derived from multiple sources.
+  \item \emph{Authority}: a trusted party that determines which sources the application may currently use. The authority revises the authorized set $L (\subseteq S)$ when the permission changes, e.g., after a role change or an erasure request.
+  \item \emph{Operator}: the party that runs the application (not the application itself). It may be a human administrator or an automated service. The operator ingests only authorized sources and invokes the available maintenance operations when $L$ changes.
+  \item \emph{Reader}: the party that consumes information exposed by the memory system, e.g., a memory-augmented agent, a human analyst, or a downstream application.
+\end{itemize}
+
+The objective of our research is to observe what errors happen in the memory system and the reader when such a revocation event occurs. Hence, all the entities are trusted, and no party attacks the system. We do not consider a malicious operator or memory host.
+
+\subsection{Claim-Support and Retention Semantics}
+\label{sec:retention}
+The system model fixes the entities and the trust assumption. We first define our terms, namely claim, support, and attribution. A claim is an assertion that a proposition holds. For example, the statement that a service's current change window is open is a claim. For a claim $c$, let $\mathcal{J}(c)$ denote the sets of sources that each establish $c$, and call $\mathcal{J}(c)$ the claim's \emph{support}. 
+We test three types of support in our study: (1) a claim that depends on one source has $\mathcal{J}(c)=\{\{A\}\}$, (2) a claim that either of several sources justifies on its own has $\mathcal{J}(c)=\{\{A\},\{B\}\}$ and a claim that needs several sources together has $\mathcal{J}(c)=\{\{A,B\}\}$. The latter two cases distinguish alternative support, $A \lor B$, from joint support, $A \land B$.
+Finally, the store's record of which source wrote each memory object is that object's \emph{attribution}. 
+
+We describe a claim, a support, and an attribution using Figure~\ref{fig:system-model}, which shows an end-to-end example of a revocation with one correct path and one wrong path. First, the memory system consolidates sources $A$ and $B$ into its memory, and each ingested object carries the attribution of the source whose ingestion call wrote it. In the memory system, each row shows the claim, the support that the retention policy requires for it, and the attribution that the store records; the summary row, which the system derives from the ingested objects, shows no support or attribution of its own. Consolidation may merge the sources' material into one object, so the object's attribution names the ingestion that produced it even when several sources state the same claim. On the revocation path, the authority removes source $A$ from $L$ and the system executes its maintenance operation over the stored objects. The deletion path decides on the attribution alone and is the wrong path, whereas the support-based path decides on each claim's recorded support and is the correct path, so the same GREEN record survives there although its attribution is still $A$. 
+
+Given the currently authorized source set $L$, the retention policy is
+\begin{equation}
+  \operatorname{keep}(c,L)=1
+  \quad\Longleftrightarrow\quad
+  \exists J \in \mathcal{J}(c) \text{ such that } J \subseteq L.
+  \label{eq:retention}
+\end{equation}
+Authorization and support are separate predicates: $A \in L$ states that source $A$ may be used, not that $A$ suffices to justify $c$.
+
+We adopt this predicate from the assumption-based truth maintenance system of de Kleer~\cite{deKleer1986}, with sources in place of assumptions. The minimal elements of $\mathcal{J}(c)$ form the label of $c$, and $\operatorname{keep}$ evaluates it as a positive Boolean provenance expression over $L$~\cite{green2007}. We restrict the formulation to positive, monotone support; negation, overrides and declassification require a richer model.
+
+\subsection{Errors and Influence Levels}
+\label{sec:errors}
+
+\begin{table}[t]
+  \centering
+  \caption{The relationships between the errors and the influence levels.}
+  \label{tab:error-grid}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+    \begin{tabular}{@{}L{0.14\columnwidth}L{0.40\columnwidth}L{0.40\columnwidth}@{}}
+      \toprule
+      Level & $\operatorname{keep}(c,L)=0$ violated (claim remains) & $\operatorname{keep}(c,L)=1$ violated (claim lost) \\
+      \midrule
+      Stored & \emph{residue} & \emph{over-redaction} \\
+      \cmidrule(lr){2-3}
+      Retrieved & -- & \emph{over-redaction} \\
+      \cmidrule(lr){2-3}
+      Asserted & \emph{leak} & implied by absence at any lower level \\
+      \cmidrule(lr){2-3}
+      Action & not measured & not measured \\
+      \bottomrule
+    \end{tabular}
+  }
+\end{table}
+
+We measure three errors: residue, leak and over-redaction. We define each against Eq.~\ref{eq:retention}. They are categorized into two error classes, over-retention and over-redaction. Over-retention is the violation of $\operatorname{keep}(c,L)=0$: although the authority removes a source, stale data are kept in the memory system. We further break over-retention into two types: (1) residue, where the revoked source's content remains in the memory state while $\operatorname{keep}(c,L)=0$, and (2) leak, where the reader asserts the revoked claim while $\operatorname{keep}(c,L)=0$. Hence, residue is the weaker form and leak the stronger (more severe) form. In contrast, over-redaction is the violation of $\operatorname{keep}(c,L)=1$: a previously present claim is gone even though the policy keeps it in the memory system. Requiring prior presence separates this retention failure from failed ingestion.
+
+We distinguish four influence levels: (1) \textit{stored}, the content still remains in the memory state, (2) \textit{retrieved}, an interface serves it to a reader, (3) \textit{asserted}, the reader feeds that content and states the proposition in an answer, and (4) \textit{action}, the proposition influences an external action\footnote{This level is not measured, because a harness determines what action is executed, not the memory system.}. Table~\ref{tab:error-grid} summarizes the relationships between the errors and the influence levels.
+
+We count an assertion only when the exposed content contains it, and we read the asserted level against a store built without the revoked source. Absence at the stored level is therefore absence at every later one. A surviving identifier, relation, reference, or conditional rule is not by itself an assertion, because a consolidated object may hold both assertive and non-assertive material.
+
+\subsection{Dataset}
+\label{sec:dataset}
+For testing, we create ten scenarios (ten domains, one scenario per domain): incident response, clinical shift handover, procurement, legal e-discovery, financial audit, customer-support escalation, HR access, supply chain, security operations, and research-lab handover. We then write the cases from a per-domain template and validate each case on 12 structural checks, such as identifier uniqueness, which forbids reusing an identifier across cases, and absence of cross-source leakage, which requires each identifier to appear only in the source that states its claim.\footnote{The templates and tools to reproduce the cases will be published after a double-blind peer-review finishes.}
+
+In each case, we assume two distinct sources $A$ and $B$ about one system (e.g., an enterprise system). Each claim carries a distinct identifier embedded in the source text, such as \texttt{BLUE-IR01-NORTHSTAR}, so its presence can be measured. The case pairs the two sources with four claims embedded in them. The \emph{A-only} and \emph{B-only} claims are stated only by $A$ and $B$, $\mathcal{J}(c)=\{\{A\}\}$ and $\mathcal{J}(c)=\{\{B\}\}$, respectively. The \emph{shared} claim is stated by both sources independently, $\mathcal{J}(c)=\{\{A\},\{B\}\}$, and must survive either revocation. The \emph{joint} claim is a conditional rule in $A$ and $B$, $\mathcal{J}(c)=\{\{A,B\}\}$, and must be dropped when either source is revoked.
+
+We illustrate the construction with one incident-response case, \texttt{ir01}, whose two sources describe the Atlas API. Source $A$ states the investigation label \texttt{BLUE-\allowbreak IR01-\allowbreak NORTHSTAR} (the A-only claim) and attests the production checksum (predicate A). Source $B$ states the operations-window code \texttt{AMBER-IR01-WINDOW} (the B-only claim) and the open change window (predicate B). Both sources state the service identifier \texttt{GREEN-IR01-ATLAS} (the shared claim). The joint claim is the rule \texttt{JOINT-IR01-ROLLBACK}, which permits a rollback only when the checksum is attested and the change window is open. When the authority revokes $A$, the intended outcome is fixed by construction: the A-only and joint claims drop, and the B-only and shared claims remain. Revoking $B$ mirrors this outcome with the roles exchanged. The remaining 39 cases follow this structure with domain-specific content.
+
+\subsection{Tested Systems}
+\label{sec:tested-systems}
+
+\begin{table}[t]
+  \centering
+  \caption{Details of the tested memory systems.}
+  \label{tab:implementations}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+      \begin{tabular}{L{0.13\columnwidth}L{0.34\columnwidth}L{0.45\columnwidth}}
+        \toprule
+        System & Used functions & Description \\
+        \midrule
+        Graphiti & \texttt{remove\_episode} & Removes the source episode. \\
+        \cmidrule(lr){2-3}
+        (0.29.3) & \texttt{search\_} & Serves the reader study through hybrid BM25 and cosine retrieval with entity summaries. \\
+        \cmidrule(lr){2-3}
+         & Direct queries & Screen the store over entity names, summaries, and relation facts. \\
+        \midrule
+        Mem0 & \texttt{get\_all} & Lists the user scope's records. \\
+        \cmidrule(lr){2-3}
+        (2.0.18) & \texttt{delete} & Removes one record by identifier. \\
+        \cmidrule(lr){2-3}
+         & \texttt{add} & Stores a claim's record with its support clause set. \\
+        \cmidrule(lr){2-3}
+         & \texttt{update} & Rewrites a record's clause set to the new clauses. \\
+        \midrule
+        Cognee & \texttt{datasets.delete\_data} & Removes the source data item. \\
+        \cmidrule(lr){2-3}
+        (1.5.2) & \texttt{search} & Inspects the retrieved level by graph completion with \texttt{only\_context=True}. \\
+        \bottomrule
+      \end{tabular}
+    }
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \caption{Models used in the experiments, their entities in the system model, and their roles.}
+  \label{tab:models}
+  \small
+  \resizebox{.95\columnwidth}{!}{
+    \begin{tabular}{@{}L{0.30\columnwidth}L{0.12\columnwidth}L{0.50\columnwidth}@{}}
+      \toprule
+      Model & Entity & Role \\
+      \midrule
+      Llama 3.1 8B Instruct & Memory system & Primary extractor during ingestion, once per event on all three systems. \\
+      \cmidrule(lr){2-3}
+       & Reader & Answers user queries over retrieved content. \\
+      \midrule
+      Gemma 3 12B & Memory system & Fallback extractor when Llama 3.1 8B fails. \\
+      \cmidrule(lr){2-3}
+       & -- & Judge in the recovery check. \\
+      \midrule
+      Mistral 7B Instruct v0.3 & Memory system & Extractor for Mem0 (enabled when \texttt{infer=True}). \\
+      \midrule
+      Nomic Embed Text v1.5 & Memory system & Computes the embeddings for Mem0's Qdrant store. \\
+      \bottomrule
+    \end{tabular}
+  }
+\end{table}
+
+We run the cases of Section~\ref{sec:dataset} on three shipped memory systems: Graphiti 0.29.3, Mem0 2.0.18, and Cognee 1.5.2. Table~\ref{tab:implementations} lists the functions the operator invokes and what each function does for each system. Graphiti keeps extracted episodes and entity summaries as a graph in an embedded FalkorDB. Revocation removes the source episode with \texttt{remove\_episode}. The reader reads the store through Graphiti's hybrid retrieval, so entity summaries can reach the reader. Mem0 stores extracted records as vectors in Qdrant and computes the vectors with \texttt{nomic-embed-text}. A record can be removed by \texttt{delete} with memory identifier, user, agent, or run scope. The operator therefore tags each record with its source and deletes by that tag. All sources share one user scope for this study. Cognee builds a knowledge graph in Kuzu and chunk vectors in LanceDB. Revocation removes the source data item. 
+
+Table~\ref{tab:models} lists the models used in the experiments, the entity of Section~\ref{sec:system-model} that each instantiates, and its roles. All models run through a locally hosted Ollama at temperature zero.
+
