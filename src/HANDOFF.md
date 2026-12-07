@@ -1,10 +1,20 @@
 # HANDOFF for the next Claude session
 
-Written 2026-10-07 by the previous Claude Code session. INTERNAL: exclude from any anonymised artifact (CLAUDE.md R7).
-Read `CLAUDE.md` first (standing rules R1 to R14). This file is the state and the plan. Where this file and the user's latest message disagree, the user wins.
+Written 2026-10-07, updated 2026-10-08. INTERNAL: exclude from any anonymised artifact (CLAUDE.md R7).
+Read `CLAUDE.md` first (standing rules R1 to R16). This file is the state and the plan. Where this file and the user's latest message disagree, the user wins.
 Memory under `~/.claude/` is machine-local and may not exist where you are; treat this file as the source of truth for what was done.
 
-## 0. First ten minutes (do in this order)
+## CURRENT STATE (updated 2026-10-08, end of the long session). READ THIS FIRST; it supersedes sections 0, 3, 5 and 6 below, which describe the finished home-run plan.
+- Phase: paper final polish. All experiments are done and nothing is left to run. Branch: `main` (the work branch `prep/home-run` is fully merged and pushed; it still exists on the remote and is safe to delete). Remote: `https://github.com/ronin207/source-withdrawal.git`. Last commits: `67fa2a3` (merge), `a0221f9` (src reorganised into `src/runs/`, `src/tools/`, `src/analysis/`; `src/prep/` no longer exists).
+- UPDATE 2026-12-07: `acm-sac/` is now Kentaroh's repo imported by `git subtree` on branch `kentaroh-version` (root `acm-sac/main.tex`, sections without number prefixes, no tracked-change macros, title "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems"). The rest of this bullet describes the old folder (history at 9fd1bc8). See STATE.md.
+- Paper (OLD, before 2026-12-07): `acm-sac/ACM SAC template.tex` is the root and `\input`s `acm-sac/sections/01..07`. Clean build is 10 pages with almost no slack (SAC: 8 plus up to 2). Abstract 236 words (the user's target is about 220 plus or minus 10, never above 250). Markup switch is OFF (`\showchangesfalse`, template line 116) but red/blue tracked changes are still in the sources; accept them with `python3 src/tools/accept_changes.py` only when the user says. The marked PDF `ACM SAC template (changes).pdf` is git-ignored. Count checker: 79 PASS, 2 NOT-COMPUTABLE. Kit self-test: 32 pass. The paper contains NO artifact sentence and NO link (the user removed them).
+- Done: Mem0 window sweep (400 events) and the paired causal intervention (440 events, `src/mem0-cohorts/results/causal/`, report `src/analysis/out/CAUSAL-REPORT.md`); related work verified against full texts twice (independent verifiers) and restructured; neighbours Chu 2610.03902, He and Yu 2609.02127 and Wang et al. 2602.17692 read and cited, novelty scoped to shipped stores; final audits of Mem0 (code and docs), Graphiti, Zep, Cognee, GDPR, Copilot and Gemini documentation; Table 7 (positioning) uses only half circles with a hedged 'Scope qualifications' paragraph; kit has a causal replay (replay only, no live runner); page cuts rounds 1 and 2.
+- Still open before submission (the user's): regenerate the CCS concepts block (the template has a note); decide when to accept the tracked changes; final read of the PDF; deadline 16 October 2026 (EST). Optional: delete the merged `prep/home-run` branch; add Buneman, Khanna, Tan PODS 2002 to the provenance paragraph if page room appears.
+- Decisions the user made (do not reopen): cite 'Revoked but Still Authoritative' normally in the third person despite the author overlap; no artifact or link in the paper; the GDPR is mentioned only as 'not a test of legal erasure obligations'; keep the Mem0 issue 7002 clause (neutral wording); the causal result sits in the abstract and intro with the 'required for almost all of it, not sufficient' wording; 'initial pass' means the initial strict pass.
+- Working standards the user set (also CLAUDE.md R16): edit the paper source directly (the template and its `\input` sections), create no extra documents; paper edits are red/blue tracked changes; each sentence must follow from the previous one, no repetition, and a repeat needs a stated reason; data that is in a table is not restated in text; text about other work is hedged and scoped ('as we read', 'as far as we can tell'), never stronger than the source; use only verified sources (peer-reviewed work, standards and regulation, vendor documentation, source code); nothing from video or comment threads; code runs are sequential and need the run policy; commit and push only when asked, no Claude co-author.
+- Sections 7, 8, 10, 11 and 13 below remain valid. Section 13 is the long log of this session's findings.
+
+## 0. First ten minutes (HISTORICAL, home-run session; superseded by CURRENT STATE above)
 1. Read `CLAUDE.md`, then this file. Do not start work from memory of earlier chats; you have none.
 2. `git status -sb && git log --oneline -12` (expect branch `prep/home-run` with the work; `main` untouched until the user merges).
 3. Ask the user which machine this is and whether Ollama and Python 3.12 are available. This laptop-side machine had no Ollama, no `src/envs/`, Python 3.14.
@@ -15,15 +25,16 @@ Memory under `~/.claude/` is machine-local and may not exist where you are; trea
 ```yaml
 handoff_version: 1
 written_utc_date: 2026-10-08
-phase: pre-run            # next phase: home session runs the Mem0 window sweep, then paper revision
-branch_with_work: prep/home-run   # created by the previous session; main left untouched; remote is private
+phase: paper-final-polish   # 2026-10-08: experiments done; see CURRENT STATE at the top
+branch_with_work: main   # prep/home-run was merged into main on 2026-10-08 and pushed; remote https://github.com/ronin207/source-withdrawal.git
 real_stack_runs_done: smoke_and_full_sweep_and_causal_test   # 2026-10-08: the 400-event window sweep finished on real Mem0/Ollama (0 errors; sweep script unchanged; baseline reproduced). Nothing else was run.
 tested_on_stub_only: [run_sequence.py gate FAIL/STOP paths and exit codes 2-5]   # preflight, vector-store capture, smoke gate OK path and the sweep itself have now run on real Mem0 (smoke scale)
 tested_on_stored_data: [src/analysis/run_all.py]   # result now: 78 PASS, 0 MISMATCH, 0 ERROR, 2 NOT-COMPUTABLE (5 causal-test claims added 2026-10-08)
+graphiti_screening_clarification_2026_10_16: "Added tracked table caption/note distinguishing 80 attempted events (40 cases, two directions), 40 eligible events, and exclusions: 38 JSONDecodeError events plus two cs01 events missing the B-only identifier before deletion. Verified directly from frozen JSON; no experiments rerun. Methods now points to the table for the breakdown. Claude check attempted but unavailable: Peerbridge reports an unhealthy Codex thread, Claude CLI reports not logged in. Clean PDF rebuilt successfully (10 pages); stored-data analysis: 79 PASS, 0 MISMATCH, 0 ERROR, 2 existing NOT-COMPUTABLE checks. In this checkout the screening table is Table 2, not the external Table 5 numbering."
 paper:
   title: "Source Withdrawal in Consolidated Agent Memory"
   venue: "ACM SAC 2027 (April 5-9, 2027, Gwangju). CORRECTED 2026-10-08: the official SAC 2027 page (sigapp.org/sac/sac2027) says submission deadline EXTENDED from 2 Oct to 16 Oct 2026 (EST) (announcement dated 30 Sep 2026); paper acceptance 13-20 Nov 2026; camera-ready 28 Nov to 11 Dec 2026. An earlier version of this file wrongly said the deadline had passed (it came from search summaries of stale pages: the track CFP page still shows 2 Oct). Confirm the exact cutoff time and your track on the official page. Pages: 8 included plus up to 2 extra (max 10, fee); whether the extra pages are allowed at SUBMISSION time is unverified. UNKNOWN: whether the user already submitted"
-  main_tex: "acm-sac/ACM SAC template.tex"
+  main_tex: "acm-sac/main.tex"   # 2026-12-07: advisor's repo via git subtree (was "acm-sac/ACM SAC template.tex")
   last_compiled_pages: 10          # verified 2026-10-08 by compiling: the committed HEAD is 10 pages clean, and so is the marked-edit version (the earlier '9' was a stale compile); SAC regular papers: 8 pages included, 10 maximum with a fee (per search; track may differ)
   abstract_words: 236              # 2026-10-08; the user's target is about 220 plus or minus 10, never above 250 (clarity over squeezing)
   documentclass_anonymous_option: true
@@ -67,7 +78,7 @@ open_decisions_for_user:
 3. Previous session proposed nine commit batches for the user's manuscript edits (the user ran them; messages `add:` / `refactor:`), then audited `src/`, found it is an evidence package not a runnable kit, and built: `src/runs/` (preflight, driver, setup, runbook, checklist; formerly `src/prep/`), `src/mem0-cohorts/run_sweep_window.py`, `src/analysis/` (stored-data checks), a root `.gitignore`, this handoff, `CLAUDE.md`.
 4. User decided to stay on the same local setup (no LiteLLM / org key).
 
-## 3. NEXT ACTIONS (ordered; every code execution is sequential and gated)
+## 3. NEXT ACTIONS (HISTORICAL, the finished home-run plan; superseded by CURRENT STATE above; every code execution is sequential and gated)
 Home machine, repo root, branch `prep/home-run`:
 1. `bash src/runs/setup_home.sh`   (mem0 env + `mistral:latest` + `nomic-embed-text`; `--all` adds graphiti/cognee envs and llama/gemma).
    Gate: no error; `ollama list` shows the two models.
@@ -88,7 +99,7 @@ Home machine, repo root, branch `prep/home-run`:
 | 4 | STOP: neither `near` nor `clone` pushed A's record out of what Mem0 retrieved at N=30 | this is a possible finding (the duplicate is always the nearest neighbour); show the user; `--full-anyway` only if they say so |
 | 5 | estimate exceeds `--max-hours` (default 8) | reduce scope via `SWEEP_N`, `SWEEP_KINDS`, `SWEEP_CASES` or get consent for `--force` |
 
-## 5. MASTER TASK LIST (status at handoff). Execution tasks are sequential; all others are parallel.
+## 5. MASTER TASK LIST (HISTORICAL status at the 2026-10-07 handoff; superseded by CURRENT STATE above). Execution tasks are sequential; all others are parallel.
 Execution queue:
 - A0 envs and models (`setup_home.sh`): DONE 2026-10-07. A1 preflight: DONE (PASS). A2 stored-data report: DONE (re-run after any paper change; RUN-POLICY R2).
 - A3 sweep smoke: DONE (gate passed 2026-10-07). A4: not needed. A5 full sweep (RUN-POLICY R1): DONE 2026-10-08. A8 optional follow-ups (B-A order control, larger N, `llama3.1:8b` rerun in a copied folder): DEFERRED (RUN-POLICY D2 to D5); do not run unless the user says there is time.
