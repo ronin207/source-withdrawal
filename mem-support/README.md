@@ -12,3 +12,10 @@ Quick check, no models and no installation beyond Python 3:
     python3 dataset/validate_cases.py
     python3 kit/run_kit.py selftest
     python3 kit/run_kit.py replay --check
+
+## Licence
+
+These terms cover this `mem-support/` folder only.
+
+- Code (`kit/` except `kit/data/`, and `dataset/validate_cases.py`): MIT, see `LICENSE`.
+- Data (`dataset/*.json` and `kit/data/`): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-DATA`.
