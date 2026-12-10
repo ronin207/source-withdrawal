@@ -1,0 +1,29 @@
+[
+ {
+  "id": "xx01",
+  "domain": "xx",
+  "service": "NAME OF THE SYSTEM BOTH SOURCES DESCRIBE",
+  "sources": {
+   "A": "Text of source A. It states BLUE-XX01-WORD (the A-only claim) and GREEN-XX01-WORD (the shared claim). It establishes predicate A and states the joint rule: record JOINT-XX01-WORD only when both predicate A and predicate B hold.",
+   "B": "Text of source B. It states GREEN-XX01-WORD (the shared claim) and AMBER-XX01-WORD (the B-only claim). It establishes predicate B."
+  },
+  "claims": {
+   "a_only": {
+    "id": "BLUE-XX01-WORD",
+    "support_dnf": [["A"]]
+   },
+   "alternative": {
+    "id": "GREEN-XX01-WORD",
+    "support_dnf": [["A"], ["B"]]
+   },
+   "b_only": {
+    "id": "AMBER-XX01-WORD",
+    "support_dnf": [["B"]]
+   },
+   "joint": {
+    "id": "JOINT-XX01-WORD",
+    "support_dnf": [["A", "B"]]
+   }
+  }
+ }
+]

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the data files of the reusable withdrawal kit (artifact/withdrawal-kit/data) from the repository's stored files.
+"""Build the data files of the reusable withdrawal kit (mem-support/kit/data) from the repository's stored files.
 
 INTERNAL: reads src/common-corpus; the kit itself is self-contained and does not need this script or the repository.
 Everything is derived, nothing typed:
@@ -25,7 +25,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent.parent
 REPO = SRC.parent
 CC = SRC / "common-corpus"
-KIT = REPO / "artifact" / "withdrawal-kit"
+KIT = REPO / "mem-support" / "kit"
 DATA = KIT / "data"
 COLOR_TO_CLASS = {"blue": "a_only", "amber": "b_only", "green": "alternative", "joint": "joint"}
 
@@ -137,6 +137,10 @@ def main() -> int:
     (DATA / "sweep_cases.json").write_text(json.dumps(json.loads((SRC / "mem0-cohorts" / "offboarding_corpus_v3.json").read_text()), indent=1) + "\n")
     files = sorted(p for p in DATA.rglob("*.json") if p.name != "MANIFEST.json")
     (DATA / "MANIFEST.json").write_text(json.dumps({str(p.relative_to(DATA)): sha(p) for p in files}, indent=1) + "\n")
+    # the published dataset folder carries byte-identical copies of the two case files (mem-support/dataset/validate_cases.py checks the hashes)
+    DATASET = REPO / "mem-support" / "dataset"; DATASET.mkdir(parents=True, exist_ok=True)
+    for name in ("cases.json", "expected_decisions.json"):
+        (DATASET / name).write_bytes((DATA / name).read_bytes())
     print(f"cases {len(cases)}; replay events " + ", ".join(f"{k} {len(v['events'])}" for k, v in runs.items()))
     return 0
 
