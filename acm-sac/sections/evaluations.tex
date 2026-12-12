@@ -7,8 +7,6 @@ We evaluate the systems of Section~\ref{sec:tested-systems} on the cases of Sect
 \label{sec:rq1-group}
 RQ1 asks which claims that should be removed remain and which claims that should remain are lost, for a revocation. Identifier screening answers it at the stored and retrieved levels, and the reader study answers it at the asserted level.
 
-\subsubsection{Identifier Screening}
-\label{sec:rq1}
 \begin{table}[t]
   \centering
   \caption{Identifier screening on the common corpus, $A$-first ingestion, at each system's inspected level.}
@@ -29,11 +27,16 @@ RQ1 asks which claims that should be removed remain and which claims that should
   }
 \end{table}
 
+\subsubsection{Identifier Screening}
+\label{sec:rq1}
 Identifier screening measures residue and over-redaction on all three systems, under both revocations (i.e., $A$ and $B$). For each test in the dataset, we ingest sources $A$ and $B$ and revoke either source, query the store again for each identifier (e.g., \texttt{BLUE-IR01-NORTHSTAR}), and classify each claim as a correct drop, a correct keep, residue, or over-redaction. For Graphiti, the inspection queries entity names, entity summaries, and relation facts directly. For Mem0, it reads all records in the shared user scope. For Cognee, it runs the retrieval of Table~\ref{tab:implementations}.
 
-Table~\ref{tab:screening} shows identifier screening ingested $A$-first and read at each system's inspected level. The Eligible column's denominator is 80 events per system, the 40 cases under two revocations $A$ and $B$ in this order. An event is eligible when every identifier is retrievable before deletion. A case that fails the gate is therefore ineligible in both directions. The denominators differ by system because ingestion and extraction fail at different rates. Graphiti passes 40 of 80 events, the same 20 cases in both directions: in the 40 ineligible events, the extractor's JSON output fails to decode in 38, and the B-only identifier is missing before deletion in 2. Mem0 passes 76 of 80 events, with two cases failing ingestion. Cognee passes 78 of 80 events because one case never ingests. The outcome columns therefore report, per direction, 20 eligible events for Graphiti, 38 for Mem0, and 39 for Cognee. Because eligibility reflects ingestion and extraction, we compare each system's rates only within its own denominator. 
+Table~\ref{tab:screening} shows identifier screening ingested $A$-first and read at each system's inspected level. The Eligible column's denominator is 80 events per system, the 40 cases under two revocations $A$ and $B$ in this order. An event is eligible when every identifier is retrievable before deletion. A case that fails the gate is therefore ineligible in both directions. The denominators differ by system because ingestion and extraction fail at different rates. Graphiti passes 40 of 80 events\fb{R3.2, R3.5}{half excluded; small extractors}, the same 20 cases in both directions: in the 40 ineligible events, the extractor's JSON output fails to decode in 38, and the B-only identifier is missing before deletion in 2. Mem0 passes 76 of 80 events, with two cases failing ingestion. Cognee passes 78 of 80 events because one case never ingests. \strike{The outcome columns therefore report, per direction, 20 eligible events for Graphiti, 38 for Mem0, and 39 for Cognee. }Because eligibility reflects ingestion and extraction, we compare each system's rates only within its own denominator.\fb{R3.4}{no intervals or repeats}
 
-The third and fourth columns show the revoked source's exclusive identifier that remains (residue). The fifth and sixth report the shared identifier that is lost (over-redaction). Graphiti keeps the revoked source's exclusive identifier in 15 of 20 events after deleting $A$ and 12 of 20 after deleting $B$, and it loses no shared identifier. Mem0 keeps the exclusive identifier in 2 of 38 events after deleting $A$ and in none after deleting $B$, and it loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it, and in none when $B$ is revoked. Cognee shows neither error at its retrieved level. Which error a system shows therefore depends on how it consolidates. We investigate Graphiti's residue in Section~\ref{sec:graphiti} and Mem0's over-redaction in Section~\ref{sec:mem0}.
+The third and fourth columns show the revoked source's exclusive identifier that remains (residue). The fifth and sixth report the shared identifier that is lost (over-redaction). Graphiti keeps the revoked source's exclusive identifier in 15 of 20 events after deleting $A$ and 12 of 20 after deleting $B$, and it loses no shared identifier. Mem0 keeps the exclusive identifier in 2 of 38 events after deleting $A$ and in none after deleting $B$, and it loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it, and in none when $B$ is revoked.\fb{R3.3}{few events, one direction} Cognee shows neither error at its retrieved level. Which error a system shows therefore depends on how it consolidates. We investigate Graphiti's residue in Section~\ref{sec:graphiti} and Mem0's over-redaction in Section~\ref{sec:mem0}.
+
+\update{The screening uses Llama 3.1 8B as its extractor, so we repeat it with 12 extractors, one run each (Appendix~\ref{app:larger}). Graphiti's eligibility reaches 72 to 80 of 80 events with eight of the 12, against 40 of 80 in Table~\ref{tab:screening}. Its residue appears with every extractor that yields eligible events, which is consistent with a cause in how the system stores and deletes.\fb{R3.2, R3.5}{larger extractors}
+}
 
 \subsubsection{Reader Study with Graphiti}
 \label{sec:reader-study}
@@ -64,12 +67,15 @@ We score each answer with the rubric. A test confirms a leak when the answer is 
 
 The post-deletion counts in Table~\ref{tab:reader-study} come from the summary-serving route, so they do not say which part of the pipeline carries the assertion to the reader. Assertion is absent from every B-only store and under the default edge-only route, which serves only the relation facts (0 of 136 questions on the 34 stores that remained).\footnote{The store itself was built and scored in the main runs; the store-location index used by the retrieval-variant runs has no file path for it, so the edge-only run queried 34 of the 35 post-deletion stores.} It is present under the summary-serving route and under the whole-store reader, which serves every entity node and relation fact in the store (42 of 136 questions on the same 34 post-deletion stores, 37 of the 42 rubric-confirmed under the strict rule). Retained summary text therefore reaches the asserted level only when the retrieval route serves summaries. Assertion drops from the pre-deletion baseline of 33 of 35 cases under the rubric and 24 under the strict rule to 14 and 11 after deletion, and it does not disappear.
 
+%
 \finding{In answer to RQ1:
 \begin{itemize}[nosep,leftmargin=*]
   \item A revoked source's content survives in shared carriers (Graphiti). A reader asserts it when retrieval serves the carriers, so the residue becomes a leak.
   \item A claim another source still supports disappears when the store deletes by the first writer's tag, which is over-redaction (Mem0).
   \item Which error a system shows depends on how it consolidates. Cognee merges neither summaries nor provenance and shows neither error at its retrieved level.
+  \item Graphiti's residue appears with every extractor that yields eligible events (Table~\ref{tab:larger}).
 \end{itemize}}
+
 
 \subsection{RQ2: Which Choices Produce the Outcomes}
 \label{sec:rq2-group}
@@ -77,7 +83,7 @@ RQ2 asks which consolidation, attribution, and maintenance choices produce the o
 
 \subsubsection{Graphiti Code Trace}
 \label{sec:graphiti}
-The code trace explains why Graphiti's deletion operation leaves the residue that screening finds. We read the \texttt{remove\_episode} implementation of graphiti-core 0.29.3 (unmodified) and record what the operation removes and what it leaves in the store. We replay the deletion over the screening stores of Section~\ref{sec:rq1} and classify each surviving occurrence of a revoked identifier by the mechanism that kept it, per revocation direction.
+The code trace explains why Graphiti's deletion operation leaves the residue that screening finds. We read the \texttt{remove\_episode} implementation of graphiti-core 0.29.3 (unmodified) and record what the operation removes and what it leaves in the store. We replay the deletion over the screening stores of Section~\ref{sec:rq1}\strike{and classify each surviving occurrence of a revoked identifier by the mechanism that kept it, per revocation direction}.
 
 Before the trace, consider case \texttt{ir01}: source $A$ states the investigation label, whose identifier is \texttt{BLUE-\allowbreak IR01-\allowbreak NORTHSTAR}. Before deletion, the label appears in its own entity and in the summary of the shared \texttt{Atlas API} entity, which correctly states that the service has that label. After we delete $A$'s episode, the label entity and its edge disappear, and the shared summary still holds the assertion (i.e., one matching node and zero matching edges).
 
@@ -85,9 +91,17 @@ The library's \texttt{remove\_episode} (graphiti-core 0.29.3) explains this. It 
 
 \subsubsection{Mem0 Study}
 \label{sec:mem0}
-The Mem0 study isolates the design choice that produces the shared-claim loss and attributes each loss or survival to an ingestion path in Mem0. The identifier screening of Section~\ref{sec:rq1} found the over-redaction: Mem0 loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it. The candidate cause is the store's attribution: each record carries the tag of the call that wrote it, and deletion acts on that tag, so whether the shared claim keeps a second writer may depend on which source entered the store first. Three runs pursue this cause. The order test re-ingests the two-source design with its three simple claims, the A-only, B-only, and shared claims, once per ingestion order, $A$ before $B$ and $B$ before $A$, with everything else fixed, and after deleting $A$'s records rebuilds a store from $B$ alone. The order test does not replicate the screening's rate, because the two runs use different ingestion designs: the screening ingests each case's written sources, which carry all four claims in domain prose, with Llama 3.1 8B as the extractor (Table~\ref{tab:models}), whereas the order test ingests rebuilt source texts that carry exactly the three simple claims, with Mistral 7B Instruct v0.3 as the extractor under an explicit per-fact extraction prompt. The screening's 5 of 38 and the order test's 28 of 40 therefore measure different ingestion designs and are not comparable; the order test supplies the tag-deletion baseline that the attribution test of Section~\ref{sec:rq3} projects. The filtering test ingests each case once and computes two outcomes on that same store, retrievability under a source filter at read time and retrievability after deletion, so the revocation transition never re-ingests. The branch-logging run repeats the $A$-first events with the extractor's output and the deduplication log recorded, and classifies each event by which branch suppressed the second writer's record: the extractor omitted the shared sentence, the extracted sentence was skipped by the exact-hash check, or the sentence was stored under both tags. A pooled analysis then reads every stored payload across all tests and attributes each loss and survival to its recorded event path.
+The Mem0 study isolates the design choice that produces the shared-claim loss\strike{ and attributes each loss or survival to an ingestion path in Mem0}. The identifier screening of Section~\ref{sec:rq1} found the over-redaction: Mem0 loses the shared identifier in 5 of 38 events when $A$ is revoked, although $B$ states it. The candidate cause is the store's attribution: each record carries the tag of the call that wrote it, and deletion acts on that tag, so whether the shared claim keeps a second writer may depend on which source entered the store first.\strike{ Three runs pursue this cause. }
 
-In the order test, deleting $A$ loses the shared claim in 28 of 40 events when $A$ was ingested first and in 0 of 40 events when $A$ was ingested second. The exclusive identifier is absent in all 80 events, and a rebuild from $B$ keeps the shared and B-only claims in 80 of 80 events. The 28-against-0 asymmetry between the two ingestion orders is the effect that the rest of this study isolates. In all 28 $A$-first losses, the pre-deletion store holds one record of the shared claim, tagged \texttt{source-A} only, and the loss coincides with that condition in all 40 $A$-first events. The memory records therefore never held the second writing.
+The order test re-ingests the two-source design with its three simple claims, the A-only, B-only, and shared claims, once per ingestion order, $A$ before $B$ and $B$ before $A$, with everything else fixed, and after deleting $A$'s records rebuilds a store from $B$ alone.
+
+
+The order test does not replicate the screening's rate, because the two runs use different ingestion designs: the screening ingests each case's written sources, which carry all four claims in domain prose, with Llama 3.1 8B as the extractor (Table~\ref{tab:models}), whereas the order test ingests rebuilt source texts that carry exactly the three simple claims, with Mistral 7B Instruct v0.3 as the extractor under an explicit per-fact extraction prompt.\strike{ The screening's 5 of 38 and the order test's 28 of 40 therefore measure different ingestion designs and are not comparable; the order test supplies the tag-deletion baseline that the attribution test of Section~\ref{sec:rq3} projects. The filtering test ingests each case once and computes two outcomes on that same store, retrievability under a source filter at read time and retrievability after deletion, so the revocation transition never re-ingests. The branch-logging run repeats the $A$-first events with the extractor's output and the deduplication log recorded, and classifies each event by which branch suppressed the second writer's record: the extractor omitted the shared sentence, the extracted sentence was skipped by the exact-hash check, or the sentence was stored under both tags. A pooled analysis then reads every stored payload across all tests and attributes each loss and survival to its recorded event path.
+}
+
+
+
+In the order test, deleting $A$ loses the shared claim in 28 of 40 events when $A$ was ingested first and in 0 of 40 events when $A$ was ingested second. \strike{The }\update{Repeating the $A$-first arm of the order test with each of the 12 extractors of Section~\ref{sec:rq1} loses the shared claim in at least 16 of the 39 or 40 eligible events. $A$'s }exclusive identifier is absent in all 80 events, and a rebuild from $B$ keeps the shared and B-only claims in 80 of 80 events. \strike{The 28-against-0 asymmetry between the two ingestion orders is the effect that the rest of this study isolates. }In all 28 $A$-first losses, the pre-deletion store holds one record of the shared claim, tagged \texttt{source-A} only, and the loss coincides with that condition in all 40 $A$-first events. \strike{The memory }\update{In the loss events, the }records therefore never held the second writing.
 
 
 \subsubsection{Recovery Check}
@@ -120,34 +134,39 @@ In the experiments so far, we measure the singleton and alternative fragments of
 
 Because the reference rules restate the support sets that Section~\ref{sec:dataset} fixes by construction, the check holds by construction: 0 of 160 must-drop and 0 of 160 must-keep opportunities. Its role is to state the joint fragment in executable form, not to measure a system. What the native runs do show is joint-identifier residue. The joint identifier sits inside $A$'s conditional rule, so a surviving occurrence after $B$'s revocation is not a violation: $A$ may remain authorized to supply the rule without establishing its conclusion, and the rule itself is $A$'s text. After $A$'s revocation, the joint identifier remains in 14 of 20 Graphiti events, 0 of 38 Mem0 events, and 1 of 39 Cognee events, which is residue of the same kind as the $A$-only identifier. A joint-conclusion violation would require showing that a system establishes the conclusion from both sources, and the native runs do not provide that evidence. The residue and the reference rules point in the same direction: evaluating the joint rule requires each claim's sufficient source sets, which the attribution test of Section~\ref{sec:rq3} supplies at write time.
 
+%
 \finding{In answer to RQ2:
 \begin{itemize}[nosep,leftmargin=*]
   \item The tested stores record writing provenance: Mem0's records carry only the writing call's tag, and Graphiti's objects carry episode lists.
   \item After consolidation, support is not recoverable from the content (recovery check).
-  \item Deletion reads the first writer: Mem0 deletes records tagged with the revoked call, and Graphiti deletes an edge whenever the revoked episode heads its episode list, so the later writers are not consulted.
+  \item Deletion reads the first writer: Mem0 deletes records tagged with the revoked call, and Graphiti deletes an edge whenever the revoked episode heads its episode list, so the later writers are not consulted. Mem0's loss appears with all 12 extractors in the order test.
   \item No tested system implements the joint fragment: deciding it requires the sufficient source sets that none keeps.
 \end{itemize}}
 
+
 \subsection{RQ3: Fixing the Loss at Write Time}
 \label{sec:rq3-group}
-RQ3 asks whether recording every claim's evidence sources at ingest and pruning them at revocation fixes the loss. The attribution test answers it over Mem0's API.
+RQ3 asks whether recording every claim's evidence sources at ingest and pruning them at revocation fixes the loss. The attribution test answers it over Mem0's API\strike{.
+}\update{, with the source sets supplied by the dataset's construction. It therefore does not test whether a system can obtain them.\fb{R3.1, R1.2}{remedy assumed; only on Mem0}
+}
 
 \subsubsection{Attribution Test}
 \label{sec:rq3}
 The Mem0 study located the shared-claim loss in the store's missing support record. What the pruning leaves is decided by record granularity: one stored record can carry claims with opposite decisions.
 
-In the attribution test, we store each claim with its sufficient source sets, $\{\{A\}\}$, $\{\{B\}\}$, $\{\{A\},\{B\}\}$, or $\{\{A,B\}\}$, in place of one tag, and we call each sufficient set a clause. At revocation, we remove every clause containing $A$, delete a record only when no clause remains in it, and serve only records with a clause inside $L$. The test uses Mem0's public add, update, delete, and list calls. If every stored clause set equals $\mathcal{J}(c)$, this pruning computes $\operatorname{keep}(c, L \setminus \{A\})$ exactly. The variants below supply or assume this equality rather than infer it. The reported outcomes cover the A-only, B-only, and shared claims. Both sources state the joint identifier as a plain string, so no variant interprets the joint clause. Table~\ref{tab:variants} lists the three variants, and the Loss and Residue columns count events under the variant against the projected tag-deletion baseline.
+In the attribution test, we store each claim with its sufficient source sets, $\{\{A\}\}$, $\{\{B\}\}$, $\{\{A\},\{B\}\}$, or $\{\{A,B\}\}$, in place of one tag, and we call each sufficient set a clause. At revocation, we remove every clause containing $A$, delete a record only when no clause remains in it, and serve only records with a clause inside $L$. The test uses Mem0's public add, update, delete, and list calls. If every stored clause set equals $\mathcal{J}(c)$, this pruning computes $\operatorname{keep}(c, L \setminus \{A\})$ exactly. The variants below supply or assume this equality rather than infer it. The reported outcomes cover the A-only, B-only, and shared claims. \strike{Both sources state the joint identifier as a plain string, so no variant interprets the joint clause. }Table~\ref{tab:variants} lists the three variants, and the Loss and Residue columns count events under the variant against the \strike{projected }tag-deletion baseline\update{, which we project from the same store before revocation}.
 
 \begin{table}[tbp]
   \centering
   \caption{The three variants of the attribution test.}
   \label{tab:variants}
-  \resizebox{\columnwidth}{!}{
-    \begin{tabular}{@{}L{0.19\columnwidth}L{0.19\columnwidth}ccL{0.18\columnwidth}@{}}
+  %
+\resizebox{\columnwidth}{!}{
+    \begin{tabular}{@{}L{0.21\columnwidth}L{0.18\columnwidth}ccL{0.24\columnwidth}@{}}
       \toprule
       Variant & Support from & Loss (revoke $A$) & Residue & Reading \\
       \midrule
-      Extraction-enabled, 80 events & exact identifier match & 0/78 vs.\ 28/78 & 1/78 vs.\ 2/78 & loss repaired, fused record remains \\
+      Extraction-enabled, 80 events & exact identifier match & 0/78 vs.\ 28/78 & 1/78 vs.\ 2/78 & shared claim kept, fused record remains \\
       Fixture-assisted, 40 events & fixture ledger & 0/40 & 0/40 & relabels before delete \\
       Adapter, extraction off & declared clauses & n/a & stored & gates at serving \\
       \bottomrule
@@ -155,12 +174,14 @@ In the attribution test, we store each claim with its sufficient source sets, $\
   }
 \end{table}
 
-The extraction-enabled variant differs from the native path in the support the records carry, and it adds the joint identifier to the ingested corpus. In this variant, we re-ingest the order-test design a third time, after the screening run and the order test. We enable \texttt{infer=True}, use Mistral 7B Instruct v0.3 as the extractor, and key each extracted record to its support map by exact identifier match, with the map fixed by the construction rather than inferred by the extractor. The executed store matches the clause projection in all 80 extracted events, and 78 of the 80 events ingest cleanly and are scored. The extractor omits claims in the other two. The projection is the one the filtering test supports from the same pre-revocation snapshot, and the shared-claim loss is repaired.
+The extraction-enabled variant differs from the native path in the support the records carry\strike{, and it adds the joint identifier to the ingested corpus}. In this variant, we re-ingest the order-test design\strike{ a third time, after the screening run and the order test}\update{ in a run of its own}\fb{link}{separate ingestion}. We enable \texttt{infer=True}, use Mistral 7B Instruct v0.3 as the extractor, and key each extracted record to its support map by exact identifier match, with the map fixed by the construction rather than inferred by the extractor. The executed store matches the clause projection in all 80 extracted events, and 78 of the 80 events ingest cleanly and are scored. The extractor omits claims in the other two. \strike{The projection is the one the filtering test supports from the same pre-revocation snapshot, and the shared-claim loss is repaired}\update{Under the variant, the shared claim is kept in all 78 events}.
 
-Residue changes in both directions. In the two events where the tag-deletion baseline leaves the A-only identifier inside a record tagged \texttt{source-B}, the stored clause set of the A-only claim contains only $A$, so pruning empties it and the record is deleted. In one further event, \texttt{rl01} with $B$ ingested first, a record fuses $A$'s label with the shared identifier. The shared claim's clause set retains $\{B\}$ after the clauses containing $A$ are removed, so the record survives and carries the A-only identifier with it. The one residue event lies outside the loss events. A record carries fused claims in 27 of the 78 events. In 26 of those 27, the fused claims that pruning decides on require the same decision, and the joint identifier remains in exactly those 27 events.
+Residue changes in both directions. In the two events where the tag-deletion baseline leaves the A-only identifier inside a record tagged \texttt{source-B}, the stored clause set of the A-only claim contains only $A$, so pruning empties it and the record is deleted. In one further event, \texttt{rl01} with $B$ ingested first, a record fuses $A$'s label with the shared identifier. The shared claim's clause set retains $\{B\}$ after the clauses containing $A$ are removed, so the record survives and carries the A-only identifier with it. The one residue event lies outside the loss events. A record carries fused claims in 27 of the 78 events. In 26 of those 27, the fused claims that pruning decides on require the same decision\strike{, and the joint identifier remains in exactly those 27 events}.
 
 The fixture-assisted variant changes the revocation step instead of the stored support. An application adapter reads the exact fact-support ledger from the construction fixture and reattributes the 28 surviving records before $A$'s records are deleted, and it covers the revoke-$A$ direction only. The adapter variant turns extraction off and takes the clause sets as declared by the caller. At revocation it deletes nothing and gates at serving, so a revoked payload stays stored. Loss is therefore not measured in this variant.
 
+%% Column break: the answer box cannot split, so end the left column here and leave its slack at the bottom, not under Table 8.
+\newpage
 \finding{In answer to RQ3:
 \begin{itemize}[nosep,leftmargin=*]
   \item Recording removes the loss when the recorded sets are complete and pruning acts on them (Mem0).

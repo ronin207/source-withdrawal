@@ -1,14 +1,14 @@
 \section{Related Work}
 \label{sec:related}
-Prior work bears on the measurement from four directions: (1) provenance and truth maintenance, (2) authorization and repair in agent memory, (3) deletion semantics in deployed systems, and (4) machine unlearning and memory poisoning. The Positioning subsection at the end contrasts the measurement with the agent-memory work and with the concepts from the other directions.
+Prior work bears on the measurement from four directions: (1) provenance and truth maintenance, (2) authorization and repair in agent memory, (3) deletion semantics in deployed systems, and (4) machine unlearning and memory poisoning. The Positioning subsection at the end contrasts the measurement with the agent-memory work\strike{ and with the concepts from the other directions}.
 
 \subsection{Provenance and truth maintenance}
 \label{sec:rw-provenance-and-truth-maintenance}
-This direction records provenance that it tracks the inputs or assumptions that produce and justify a proposition, so that conclusions can be explained and audited. Assumption-based truth maintenance labels each proposition with the sets of assumptions under which the proposition holds~\cite{deKleer1986}. Why-provenance characterizes a query result by its minimal witnesses, the input combinations that suffice to produce it~\cite{buneman2001why}, and a positive Boolean provenance expression combines witnesses with conjunction and disjunction~\cite{green2007}. Provenance data models such as PROV record which entity was derived from which, but they do not record which subsets of the inputs suffice for the output~\cite{provdm2013}. For incremental view maintenance, the counting algorithm tracks how many views depend on each base item and triggers recomputation when the count reaches zero~\cite{gupta1993maintaining}. Delete-and-rederive removes every derivation that touches a deleted item and recomputes the remaining data from the surviving inputs.
+This direction \strike{records provenance that it }tracks the inputs or assumptions that produce and justify a proposition, so that conclusions can be explained and audited. Assumption-based truth maintenance labels each proposition with the sets of assumptions under which the proposition holds~\cite{deKleer1986}. Why-provenance characterizes a query result by its minimal witnesses, the input combinations that suffice to produce it~\cite{buneman2001why}, and a positive Boolean provenance expression combines witnesses with conjunction and disjunction~\cite{green2007}. Provenance data models such as PROV record which entity was derived from which, but they do not record which subsets of the inputs suffice for the output~\cite{provdm2013}. For incremental view maintenance, the counting algorithm tracks how many views depend on each base item and triggers recomputation when the count reaches zero~\cite{gupta1993maintaining}. Delete-and-rederive removes every derivation that touches a deleted item and recomputes the remaining data from the surviving inputs.
 
 \subsection{Authorization and repair in agent memory}
 \label{sec:rw-authorization-and-repair-in-agent-memory}
-This direction governs what agent memory may serve and repairs it when the permission behind its content changes. Collaborative Memory serves a fragment only when every source in its provenance set is permitted~\cite{rezazadeh2025collaborative}. Each fragment therefore carries one conjunctive clause with joint support and no alternative clause. AuthMem-Bench measures authority collapse at the consolidation boundary, before any revocation~\cite{zhan2026authmem}. MemoRepair defines cascade withdrawal and audits six systems, Mem0 and Graphiti among them, for leak and stale use~\cite{zhao2026memorepair}. On ToolBench deletion, invalidated content stays servable in Mem0 and Zep/Graphiti queries~\cite{zhao2026memorepair}. RECON scores reasoning over a provenance DAG of events, asking which survive invalidation through independent support, on Mem0, Mem0-Graph, Supermemory, and Hindsight~\cite{arya2026recon}. Revoked but Still Authoritative measures soft revocation on Graphiti, Zep, Mem0, LangMem, and Cognee~\cite{shen2026revoked}. It studies whether a fact marked invalid is still returned at retrieval and acted on, and it finds that no system enforces the mark by default. Governed Persistent Memory states a design contract that include five clauses for a governed view~\cite{xu2026governed}. Dependency-Guided Rollback preserves independently supported candidates during fault rollback~\cite{yu2026rollback}.
+This direction governs what agent memory may serve and repairs it when the permission behind its content changes. Collaborative Memory serves a fragment only when every source in its provenance set is permitted~\cite{rezazadeh2025collaborative}. Each fragment therefore carries one conjunctive clause with joint support and no alternative clause. AuthMem-Bench measures authority collapse at the consolidation boundary, before any revocation~\cite{zhan2026authmem}. MemoRepair defines cascade withdrawal and audits six systems, Mem0 and Graphiti among them, for leak and stale use~\cite{zhao2026memorepair}. On ToolBench deletion, invalidated content stays servable in Mem0 and Zep/Graphiti queries~\cite{zhao2026memorepair}. RECON scores reasoning over a provenance DAG of events, asking which survive invalidation through independent support, on Mem0, Mem0-Graph, Supermemory, and Hindsight~\cite{arya2026recon}. Revoked but Still Authoritative measures soft revocation on Graphiti, Zep, Mem0, LangMem, and Cognee~\cite{shen2026revoked}. It studies whether a fact marked invalid is still returned at retrieval and acted on, and it finds that no system enforces the mark by default. Governed Persistent Memory states a design contract that include\update{s} five clauses for a governed view~\cite{xu2026governed}. Dependency-Guided Rollback preserves independently supported candidates during fault rollback~\cite{yu2026rollback}.
 
 \subsection{Deletion semantics in deployed systems}
 \label{sec:rw-deletion-semantics-in-deployed-systems}
@@ -26,11 +26,12 @@ This direction removes or corrupts the influence of data from a trained model vi
   \providecommand{\dcirc}{\tikz[baseline=-0.55ex]{\draw[line width=0.5pt] (0,0) circle (0.55ex); \draw[line width=0.5pt] (0,0) circle (0.25ex);}}
   \providecommand{\tri}{$\triangle$}
   \providecommand{\cross}{$\times$}
-  \caption{Comparison of prior work and ours. \protect\ocirc\ addresses it; \protect\tri\ addresses it in a restricted form; \protect\cross\ does not.}
+  \caption{Comparison of prior work and ours. \protect\ocirc\ addresses it; \protect\tri\ addresses it in a restricted form; \protect\cross\ does not. \update{$^{\dagger}$This study reports only joint-identifier residue (Section~\ref{sec:joint}).}}
   \label{tab:positioning}
   \setlength{\tabcolsep}{3pt}
   %% Marks: \dcirc primary focus or fully addressed; \ocirc addressed; \tri partial; \cross not addressed.
-  \resizebox{\columnwidth}{!}{
+  %
+\resizebox{\columnwidth}{!}{
   \begin{tabular}{@{}lcccccc@{}}
     \toprule
     Work & Multi-src. & Withdr. & Altern. & Joint & Residue & Over-red. \\
@@ -40,11 +41,11 @@ This direction removes or corrupts the influence of data from a trained model vi
     MemoRepair & \ocirc & \ocirc & \tri & \ocirc & \ocirc & \tri \\
     Revoked but Still Auth. & \cross & \tri & \cross & \cross & \ocirc & \cross \\
     Dependency-Guided Rollback & \tri & \tri & \ocirc & \cross & \tri & \tri \\
-    \textbf{This study}$^{\dagger}$ & \ocirc & \ocirc & \ocirc & \tri & \ocirc & \ocirc \\
+    \textbf{This study} & \ocirc & \ocirc & \ocirc & \tri$^{\dagger}$ & \ocirc & \ocirc \\
     \bottomrule
   \end{tabular}
   }
 \end{table}
-Table~\ref{tab:positioning} summarizes the contrast with the agent-memory work on six dimensions. 
+Table~\ref{tab:positioning} summarizes the contrast with the agent-memory work on six dimensions\update{: several sources per claim (Multi-src.), source withdrawal (Withdr.), alternative (Altern.) and joint (Joint) support, and revoked content that remains (Residue) or supported content that is lost (Over-red.)\fb{R1.3b}{elaborate 2.5 and Table 1}}.
 % Collaborative Memory evaluates revocation as access-matrix adherence, not residue or loss; MemoRepair repairs rather than states a retention rule, and its model preserves derived content whose retained support suffices; Revoked but Still Authoritative revokes a fact by supersession, not a source; Dependency-Guided Rollback acts on faults over memory dependencies, not source authorization; this study specifies joint support without measuring it. 
-Our literature review reveals that none of them measures both error directions under a fixed retention policy on shipped stores. The two directions matter because a single delete operation can commit either error: over-retention exposes revoked content to readers, and over-redaction silently withholds information that the remaining authorized sources still support.
+Our literature review reveals that none of them measures both error directions under a fixed retention policy on shipped stores\strike{. The two directions matter because a single delete operation can commit either error: over-retention exposes revoked content to readers, and over-redaction silently withholds information that the remaining authorized sources still support}. 

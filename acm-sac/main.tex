@@ -118,6 +118,29 @@
   \colorbox{gray!12}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}}%
   \par\medskip}
 
+%% Camera-ready revision marks. Each takes a phrase, a sentence, or whole paragraphs.
+%%   \hide{old text}       keeps the old text in the source and prints nothing.
+%%   \update{new text}     prints the new text in green.
+%%   \fb{R3.2}{short note} prints a small reviewer tag where the comment applies.
+%% For the final PDF, change \revmarkstrue to \revmarksfalse: updates print in black and tags disappear.
+%% Space between a table or figure at the top of a column and the text below it (LaTeX default 20pt).
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{10pt plus 2pt minus 2pt}
+\newif\ifrevmarks \revmarksfalse
+\definecolor{updategreen}{HTML}{1B7F3B}
+\definecolor{fbpurple}{HTML}{7A3E9D}
+\newcommand{\hide}[1]{\ignorespaces}
+\newcommand{\update}[1]{\ifrevmarks{\color{updategreen}#1}\else#1\fi}
+\newcommand{\fb}[2]{\ifrevmarks{\footnotesize\sffamily\color{fbpurple}[#1: #2]}\fi}
+%%   \strike{old text}     prints the old text in red with a line through it: marked for removal. Hidden in the final PDF.
+%%                         Keep it to running text within one paragraph (no blank lines, lists or tables inside).
+%%   \rewritten{text}      prints the text in red: marked to be rewritten. Black in the final PDF.
+\definecolor{markred}{HTML}{C0392B}
+\newcommand{\strike}[1]{\ifrevmarks{\color{markred}\sout{#1}}\fi}
+\newcommand{\rewritten}[1]{\ifrevmarks{\color{markred}#1}\else#1\fi}
+%% A build started with \def\finalmarks{1} turns every mark off without editing this file.
+\ifdefined\finalmarks\revmarksfalse\fi
+
 
 %%
 %% end of the preamble, start of the body of the document source.
@@ -136,6 +159,7 @@
 %% Of note is the shared affiliation of the first two authors, and the
 %% "authornote" and "authornotemark" commands
 %% used to denote shared contribution to the research.
+\settopmatter{authorsperrow=4}
 \author{Takumi Otsuka}
 \email{takumi.otsuka@aift.io}
 \affiliation{%
@@ -161,6 +185,13 @@
   \country{\unskip}
 }
 
+\author{Bhuvaneswari U}
+\email{Bhuvaneswari.1@sc.com}
+\affiliation{%
+  \institution{Standard Chartered, Singapore}
+  \country{\unskip}
+}
+
 
 %This command displays author info in page headers
 % Please use the following convention:
@@ -173,7 +204,7 @@
 %% The abstract is a short summary of the work to be presented in the
 %% article.
 \begin{abstract}
-Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios. We simulate 40 cases, each with two sources that a memory system consolidates into one store, and study how the systems behave when either source is revoked. Revoking either source shows that Graphiti leaks a revoked claim through shared summaries, that Mem0 loses claims that other sources still state, and that Cognee exhibits neither error at the level our retrieval reaches. We find that the systems that err retain only which source wrote each item, not which sources support each claim, so this support is lost when a source is revoked. We show that recording the sources at write time and pruning them at revocation prevents the loss. These findings help agent builders recognize which consolidation choices lose source support under revocation and how a write-time support record prevents both errors.
+Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios. We simulate 40 cases, each with two sources that a memory system consolidates into one store, and\strike{ study how the systems behave when either source is revoked. Revoking either source shows that}\update{ revoke either source.} Graphiti leaks a revoked claim through shared summaries,\strike{ that} Mem0 loses claims that other sources still state, and\strike{ that} Cognee exhibits neither error at the level our retrieval reaches. We find that the systems that err retain only which source wrote each item, not which sources support each claim, so this support is lost when a source is revoked. \strike{We show that recording the }\update{In a test on Mem0, supplying dataset-defined support sets\fb{R3.1}{sets are supplied}}\strike{sources} at write time and pruning them at revocation \strike{prevents the loss. }\update{removes the loss. However, a record that fuses claims needing different decisions keeps the revoked claim.\fb{R2.1, R3.1}{``prevents the loss'' too strong} }These findings help agent builders recognize which consolidation choices lose source support under revocation\strike{ and how a write-time support record prevents both errors}.
 \end{abstract}
 
 %%

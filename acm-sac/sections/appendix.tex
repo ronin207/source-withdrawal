@@ -50,3 +50,37 @@ Decision sufficiency is a necessary condition only. A procedure can read a $\sig
 \end{proof}
 Complete support metadata is therefore also a necessary condition only. Correct revocation needs a carrier no coarser than the claims whose decisions differ, or a transformation of $r$. Section~\ref{sec:rq3} meets the premise in one fused Mem0 record; Graphiti's shared summary is the weaker case, where another carrier holds $c_2$ and the procedure keeps the summary unchanged (Section~\ref{sec:graphiti}).
 
+\section{\update{Identifier Screening with 12 Extractors}}
+\label{app:larger}
+
+\begin{table}[h]
+  \centering
+  \caption{\update{Identifier screening repeated with 12 extractors.}}
+  \label{tab:larger}
+  \footnotesize
+  \resizebox{\columnwidth}{!}{
+  \begin{tabular}{@{}lccccccccc@{}}
+    \toprule
+    & \multicolumn{3}{c}{Graphiti} & \multicolumn{3}{c}{Mem0} & \multicolumn{3}{c}{Cognee} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+    Extractor & Elig. & Rem. & Lost & Elig. & Rem. & Lost & Elig. & Rem. & Lost \\
+    \midrule
+    Gemma 3 4B      & --  & --  & --  & 76  & 13  & 1  & 78  & 0   & 0  \\
+    Ministral 3 8B  & 20  & 12  & 0  & 72  & 2   & 1  & --  & --  & --  \\
+    Gemma 3 12B     & 80  & 32  & 0  & 78  & 0   & 4  & 80  & 0   & 0  \\
+    gpt-oss 20B     & --  & --  & --  & 58  & 0   & 6  & 80  & 0   & 0  \\
+    Gemma 3 27B     & 76  & 46  & 0  & 78  & 1   & 1  & 68  & 1   & 0  \\
+    Qwen3 32B       & 74  & 44  & 0  & 80  & 0   & 0  & 80  & 0   & 0  \\
+    gpt-oss 120B    & --  & --  & --  & 50  & 0   & 5  & 80  & 1   & 0  \\
+    Qwen3 235B      & 78  & 40  & 0  & 40  & 0   & 1  & 80  & 0   & 0  \\
+    Mistral Large 3 & 80  & 35  & 0  & 76  & 0   & 0  & 80  & 0   & 0  \\
+    DeepSeek V3.2   & 78  & 39  & 0  & 80  & 0   & 0  & 80  & 1   & 0  \\
+    GLM-5           & 80  & 18  & 0  & 74  & 0   & 1  & 80  & 0   & 0  \\
+    Kimi K2.5       & 72  & 38  & 0  & 80  & 0   & 1  & 80  & 1   & 0  \\
+    \bottomrule
+  \end{tabular}
+  }
+\end{table}
+
+\update{Table~\ref{tab:larger} repeats the identifier screening of Section~\ref{sec:rq1} with 12 extractors. For each system, the table gives the eligible events of 80 under the eligibility rule of Table~\ref{tab:screening} (Elig.) and, among them, the events in which the revoked exclusive identifier remains (Rem.) and in which the shared identifier is lost (Lost), with both revocations pooled. A dash marks a run that failed or did not finish: Graphiti's requests failed with Gemma 3 4B and gpt-oss 120B, its output did not decode with gpt-oss 20B, and the Cognee run with Ministral 3 8B did not finish. Mem0 loses the shared identifier in at most six events. In the 13 Mem0 events with Gemma 3 4B, a second record of $A$'s exclusive identifier sits under $B$'s tag, and deleting $A$'s records leaves it in place. Cognee loses the shared identifier in none and keeps a revoked exclusive identifier in at most one.
+ }
